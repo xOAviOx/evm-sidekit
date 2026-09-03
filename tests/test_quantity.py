@@ -11,3 +11,7 @@ class TestQuantity(unittest.TestCase):
     def test_bits(self):
         result = quantity.bits("0xff")
         self.assertEqual(result, 8)
+
+    def test_data(self):
+        result = quantity.data("0xff")
+        self.assertEqual(result, "0xff")
