@@ -13,3 +13,15 @@ python3 run.py quantity integer '"0x5208"'
 ```json
 21000
 ```
+
+## `bits`
+
+Count significant bits.
+
+```sh
+python3 run.py quantity bits '"0x5208"'
+```
+
+```json
+15
+```
