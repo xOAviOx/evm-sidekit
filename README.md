@@ -18,6 +18,21 @@ These utilities are for small, well-formed inputs. Check the guides for units an
 
 Amounts in base units are integers. Estimates use the inputs you provide and omit unlisted fees. No transactions are signed or sent.
 
+## Example library
+
+Run `python3 examples.py` to browse projects and `python3 examples.py PROJECT`
+to list named inputs and compatible commands. For example, try the following
+from the repository root.
+
+```sh
+python3 examples.py quantity zero
+python3 examples.py quantity zero --input-only | python3 run.py quantity integer
+```
+
+The [JSON fixtures](examples/) contain sample inputs and recorded outputs.
+The test suite replays these snapshots to catch changes in behavior. They
+supplement the independently specified unit tests.
+
 ## History
 
 This collection was generated with Codex on December 17, 2026. Earlier Git author
