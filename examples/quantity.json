@@ -1,0 +1,10 @@
+{
+  "zero": {
+    "input": "0x0",
+    "output": {
+      "integer": 0,
+      "bits": 0,
+      "data": "0x00"
+    }
+  }
+}
