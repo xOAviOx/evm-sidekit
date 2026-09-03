@@ -14,5 +14,13 @@
       "bits": 1,
       "data": "0x01"
     }
+  },
+  "odd": {
+    "input": "0xf",
+    "output": {
+      "integer": 15,
+      "bits": 4,
+      "data": "0x0f"
+    }
   }
 }
