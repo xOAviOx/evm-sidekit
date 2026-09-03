@@ -15,3 +15,10 @@ def integer(value):
 def bits(value):
     """Count significant bits."""
     return integer(value).bit_length()
+
+
+def data(value):
+    """Convert quantity to whole byte hex including zero."""
+    return "0x" + format(
+        integer(value), "0" + str(max(2, ((len(value) - 1) // 2) * 2)) + "x"
+    )
