@@ -59,6 +59,13 @@ spread across earlier calendar dates for the profile graph. These dates
 do not represent separate work sessions. The committer timestamps record
 the actual import date.
 
+### Reverse lookup by coin type
+
+Run `python3 reference.py --coin 60` to list networks reporting SLIP-44
+coin type 60 in the bundled snapshot. The argument is a decimal coin type.
+Multiple networks can share a type. Networks without an explicit
+`slip44` field are excluded. Use the ordinary lookup for a chain ID.
+
 ## History
 
 This collection was generated with Codex on December 17, 2026. Earlier Git author
