@@ -15,3 +15,8 @@ def octets(data):
 def zeros(data):
     """Count zero bytes."""
     return octets(data).count(0)
+
+
+def size(data):
+    """Measure byte length."""
+    return len(octets(data))
