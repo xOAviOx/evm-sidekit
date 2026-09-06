@@ -1,0 +1,10 @@
+{
+  "empty": {
+    "input": "0x",
+    "output": {
+      "octets": [],
+      "zeros": 0,
+      "size": 0
+    }
+  }
+}
