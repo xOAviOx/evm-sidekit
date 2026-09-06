@@ -13,3 +13,15 @@ python3 run.py payload octets '"0x00ff01"'
 ```json
 [0, 255, 1]
 ```
+
+## `zeros`
+
+Count zero bytes.
+
+```sh
+python3 run.py payload zeros '"0x00ff01"'
+```
+
+```json
+1
+```
