@@ -32,3 +32,4 @@
 {"index": "14100-14199", "entries": [{"id": 14149, "hex_id": "0x3745", "name": "Bitharvest Chain Mainnet", "short_name": "BitharvestMainnet", "symbol": "BTH", "decimals": 18, "status": "unspecified"}]}
 {"index": "14200-14299", "entries": [{"id": 14235, "hex_id": "0x379b", "name": "Bitlazer", "short_name": "bitlazer", "symbol": "lzrBTC", "decimals": 18, "status": "unspecified"}]}
 {"index": "14300-14399", "entries": [{"id": 14324, "hex_id": "0x37f4", "name": "EVOLVE Testnet", "short_name": "evo", "symbol": "EVO", "decimals": 18, "status": "unspecified"}, {"id": 14333, "hex_id": "0x37fd", "name": "Vitruveo Testnet", "short_name": "vitruveo-test", "symbol": "tVTRU", "decimals": 18, "status": "unspecified"}]}
+{"index": "14600-14699", "entries": [{"id": 14601, "hex_id": "0x3909", "name": "Sonic Testnet", "short_name": "sonic-testnet", "symbol": "S", "decimals": 18, "status": "unspecified"}]}
