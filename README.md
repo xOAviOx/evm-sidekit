@@ -29,3 +29,4 @@ when the commits were created.
 | Project | Purpose |
 | --- | --- |
 | [quantity](guides/quantity.md) | Inspect JSON RPC hex quantities |
+| [payload](guides/payload.md) | Inspect a hex data field |
