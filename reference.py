@@ -30,17 +30,37 @@ def find(query):
             yield row
 
 
+def related(query):
+    """Find networks with this explicit SLIP-44 coin type."""
+    code = int(query, 10)
+    if code < 0:
+        raise ValueError("Expected a nonnegative coin type")
+    with (SOURCE.parent / "coin-types.jsonl").open(encoding="utf-8") as stream:
+        for line in stream:
+            row = json.loads(line)
+            if row["code"] == code:
+                ids = set(row["members"])
+                yield from (r for r in records() if r["id"] in ids)
+                return
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("query", nargs="+", help="chain ID, name or symbol")
     parser.add_argument(
         "--limit", type=int, default=10, help="Maximum results (default 10)"
     )
+    parser.add_argument(
+        "--coin",
+        action="store_true",
+        help="Find networks with this explicit SLIP-44 coin type",
+    )
     args = parser.parse_args()
     if args.limit < 1:
         parser.error("Expected a positive limit")
     try:
-        result = list(find(" ".join(args.query)))
+        lookup = related if args.coin else find
+        result = list(lookup(" ".join(args.query)))
     except ValueError as error:
         parser.error(str(error))
     print(
