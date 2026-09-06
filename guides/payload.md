@@ -25,3 +25,15 @@ python3 run.py payload zeros '"0x00ff01"'
 ```json
 1
 ```
+
+## `size`
+
+Measure byte length.
+
+```sh
+python3 run.py payload size '"0x00ff01"'
+```
+
+```json
+3
+```
