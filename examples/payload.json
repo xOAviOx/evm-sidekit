@@ -16,5 +16,15 @@
       "zeros": 1,
       "size": 1
     }
+  },
+  "high-bit": {
+    "input": "0x80",
+    "output": {
+      "octets": [
+        128
+      ],
+      "zeros": 0,
+      "size": 1
+    }
   }
 }
