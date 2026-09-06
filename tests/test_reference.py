@@ -1,6 +1,6 @@
 import unittest
 
-from reference import find, records
+from reference import find, records, related
 
 
 class ReferenceTests(unittest.TestCase):
@@ -20,3 +20,8 @@ class ReferenceTests(unittest.TestCase):
         self.assertEqual(next(find("1"))["name"], "Ethereum Mainnet")
         self.assertTrue(list(find("arbitrum one")))
         self.assertEqual(list(find("9999999999999999999999")), [])
+
+    def test_coin_type(self):
+        rows = list(related("60"))
+        self.assertIn(1, [r["id"] for r in rows])
+        self.assertEqual(list(related("999999999999")), [])
