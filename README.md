@@ -30,3 +30,4 @@ when the commits were created.
 | --- | --- |
 | [quantity](guides/quantity.md) | Inspect JSON RPC hex quantities |
 | [payload](guides/payload.md) | Inspect a hex data field |
+| [addresses](guides/addresses.md) | Format account identifiers without checksum validation |
