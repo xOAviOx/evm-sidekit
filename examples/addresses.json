@@ -6,5 +6,13 @@
       "short": "0x0000…0001",
       "zero": false
     }
+  },
+  "all-ones": {
+    "input": "0xffffffffffffffffffffffffffffffffffffffff",
+    "output": {
+      "valid": true,
+      "short": "0xffff…ffff",
+      "zero": false
+    }
   }
 }
