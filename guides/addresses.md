@@ -25,3 +25,15 @@ python3 run.py addresses short '"0x1111111111111111111111111111111111111111"'
 ```json
 "0x1111…1111"
 ```
+
+## `zero`
+
+Detect the all zero address.
+
+```sh
+python3 run.py addresses zero '"0x1111111111111111111111111111111111111111"'
+```
+
+```json
+false
+```
