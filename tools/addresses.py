@@ -13,3 +13,10 @@ def short(address):
     if not (valid(address)):
         raise ValueError("Expected valid(address)")
     return address[:6] + "…" + address[-4:]
+
+
+def zero(address):
+    """Detect the all zero address."""
+    if not (valid(address)):
+        raise ValueError("Expected valid(address)")
+    return int(address, 16) == 0
