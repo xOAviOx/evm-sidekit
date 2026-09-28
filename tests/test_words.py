@@ -11,3 +11,7 @@ class TestWords(unittest.TestCase):
     def test_octets(self):
         result = words.octets(42)
         self.assertEqual(result, [0] * 31 + [42])
+
+    def test_signed(self):
+        result = words.signed(42)
+        self.assertEqual(result, 42)
