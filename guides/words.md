@@ -25,3 +25,15 @@ python3 run.py words octets 65535
 ```json
 [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 255, 255]
 ```
+
+## `signed`
+
+Interpret as signed two complement.
+
+```sh
+python3 run.py words signed 65535
+```
+
+```json
+65535
+```
