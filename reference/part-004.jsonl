@@ -14,3 +14,4 @@
 {"index": "19600-19699", "entries": [{"id": 19600, "hex_id": "0x4c90", "name": "LBRY Mainnet", "short_name": "LBRY", "symbol": "LBC", "decimals": 8, "status": "unspecified"}]}
 {"index": "19700-19799", "entries": [{"id": 19777, "hex_id": "0x4d41", "name": "Astra Sepolia", "short_name": "astra-sepolia", "symbol": "ATX", "decimals": 18, "status": "unspecified"}]}
 {"index": "19800-19899", "entries": [{"id": 19845, "hex_id": "0x4d85", "name": "BTCIX Network", "short_name": "btcix", "symbol": "BTCIX", "decimals": 18, "status": "unspecified"}]}
+{"index": "19900-19999", "entries": [{"id": 19991, "hex_id": "0x4e17", "name": "Ultra EVM Network", "short_name": "ultra", "symbol": "UOS", "decimals": 18, "status": "unspecified"}, {"id": 19998, "hex_id": "0x4e1e", "name": "SuperAIChain Mainnet", "short_name": "sup", "symbol": "SUP", "decimals": 18, "status": "unspecified"}]}
