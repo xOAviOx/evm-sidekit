@@ -6,3 +6,9 @@ def encode(value):
     if not (type(value) is int and 0 <= value < 2**256):
         raise ValueError("Expected type(value) is int and 0<=value<2**256")
     return "0x" + format(value, "064x")
+
+
+def octets(value):
+    """Export big endian bytes."""
+    encode(value)
+    return list(value.to_bytes(32, "big"))
