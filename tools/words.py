@@ -1,0 +1,8 @@
+"""Format unsigned 256 bit integers."""
+
+
+def encode(value):
+    """Produce an ABI word."""
+    if not (type(value) is int and 0 <= value < 2**256):
+        raise ValueError("Expected type(value) is int and 0<=value<2**256")
+    return "0x" + format(value, "064x")
