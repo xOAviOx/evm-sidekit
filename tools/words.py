@@ -12,3 +12,9 @@ def octets(value):
     """Export big endian bytes."""
     encode(value)
     return list(value.to_bytes(32, "big"))
+
+
+def signed(value):
+    """Interpret as signed two complement."""
+    encode(value)
+    return value - 2**256 if value >= 2**255 else value
