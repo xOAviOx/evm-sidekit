@@ -1,0 +1,22 @@
+{
+  "error": {
+    "input": [
+      {
+        "id": 2,
+        "error": {
+          "code": -32601
+        }
+      }
+    ],
+    "output": {
+      "successes": [],
+      "failures": [
+        [
+          2,
+          -32601
+        ]
+      ],
+      "duplicate_ids": []
+    }
+  }
+}
