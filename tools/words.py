@@ -24,3 +24,9 @@ def halves(value):
     """Split into high and low 128 bit limbs."""
     encode(value)
     return [value >> 128, value % 2**128]
+
+
+def flags(value):
+    """List enabled bit positions from least significant."""
+    encode(value)
+    return [i for i in range(256) if value & (1 << i)]
