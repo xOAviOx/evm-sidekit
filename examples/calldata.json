@@ -37,5 +37,15 @@
         "0x4100000000000000000000000000000000000000000000000000000000000000"
       ]
     }
+  },
+  "maximal": {
+    "input": "0xffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+    "output": {
+      "selector": "0xffffffff",
+      "arguments": "0xffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "words": [
+        "0xffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+      ]
+    }
   }
 }
