@@ -26,5 +26,17 @@
       "zeros": 0,
       "size": 1
     }
+  },
+  "ascii": {
+    "input": "0x666f6f",
+    "output": {
+      "octets": [
+        102,
+        111,
+        111
+      ],
+      "zeros": 0,
+      "size": 3
+    }
   }
 }
