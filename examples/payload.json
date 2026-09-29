@@ -103,5 +103,17 @@
       "zeros": 0,
       "size": 32
     }
+  },
+  "leading": {
+    "input": "0x0000f0",
+    "output": {
+      "octets": [
+        0,
+        0,
+        240
+      ],
+      "zeros": 2,
+      "size": 3
+    }
   }
 }
