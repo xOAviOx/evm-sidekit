@@ -14,5 +14,13 @@
       "short": "0xffff…ffff",
       "zero": false
     }
+  },
+  "mixed": {
+    "input": "0xaBaBaBaBaBaBaBaBaBaBaBaBaBaBaBaBaBaBaBaB",
+    "output": {
+      "valid": true,
+      "short": "0xaBaB…aBaB",
+      "zero": false
+    }
   }
 }
