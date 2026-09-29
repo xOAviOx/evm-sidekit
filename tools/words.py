@@ -30,3 +30,9 @@ def flags(value):
     """List enabled bit positions from least significant."""
     encode(value)
     return [i for i in range(256) if value & (1 << i)]
+
+
+def minimal(value):
+    """Trim leading zero bytes."""
+    encode(value)
+    return "0x" + value.to_bytes((value.bit_length() + 7) // 8, "big").hex()
