@@ -432,5 +432,18 @@
       ],
       "minimal": "0x01"
     }
+  },
+  "halves-byte-edge": {
+    "input": 128,
+    "output": {
+      "halves": [
+        0,
+        128
+      ],
+      "flags": [
+        7
+      ],
+      "minimal": "0x80"
+    }
   }
 }
