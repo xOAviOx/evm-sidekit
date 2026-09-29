@@ -46,5 +46,13 @@
       "short": "0xff00…0000",
       "zero": false
     }
+  },
+  "alternating": {
+    "input": "0x0101010101010101010101010101010101010101",
+    "output": {
+      "valid": true,
+      "short": "0x0101…0101",
+      "zero": false
+    }
   }
 }
