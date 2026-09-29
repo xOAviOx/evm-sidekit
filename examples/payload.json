@@ -115,5 +115,17 @@
       "zeros": 2,
       "size": 3
     }
+  },
+  "trailing": {
+    "input": "0xf00000",
+    "output": {
+      "octets": [
+        240,
+        0,
+        0
+      ],
+      "zeros": 2,
+      "size": 3
+    }
   }
 }
