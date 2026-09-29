@@ -22,5 +22,13 @@
       "bits": 4,
       "data": "0x0f"
     }
+  },
+  "uppercase": {
+    "input": "0xFF",
+    "output": {
+      "integer": 255,
+      "bits": 8,
+      "data": "0xff"
+    }
   }
 }
