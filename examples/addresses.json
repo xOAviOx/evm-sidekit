@@ -22,5 +22,13 @@
       "short": "0xaBaB…aBaB",
       "zero": false
     }
+  },
+  "uppercase": {
+    "input": "0xBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB",
+    "output": {
+      "valid": true,
+      "short": "0xBBBB…BBBB",
+      "zero": false
+    }
   }
 }
