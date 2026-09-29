@@ -62,5 +62,13 @@
       "bits": 32,
       "data": "0xffffffff"
     }
+  },
+  "long": {
+    "input": "0xde0b6b3a7640000",
+    "output": {
+      "integer": 1000000000000000000,
+      "bits": 60,
+      "data": "0x0de0b6b3a7640000"
+    }
   }
 }
