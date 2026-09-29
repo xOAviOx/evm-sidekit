@@ -15,3 +15,7 @@ class TestWords(unittest.TestCase):
     def test_signed(self):
         result = words.signed(42)
         self.assertEqual(result, 42)
+
+    def test_halves(self):
+        result = words.halves(513)
+        self.assertEqual(result, [0, 513])
