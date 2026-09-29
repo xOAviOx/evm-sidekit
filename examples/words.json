@@ -879,5 +879,19 @@
       ],
       "minimal": "0xffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
     }
+  },
+  "halves-sparse": {
+    "input": 1606938044258990275541962092341162602522202993782792835301380,
+    "output": {
+      "halves": [
+        4722366482869645213696,
+        4
+      ],
+      "flags": [
+        2,
+        200
+      ],
+      "minimal": "0x0100000000000000000000000000000000000000000000000004"
+    }
   }
 }
