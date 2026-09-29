@@ -19,3 +19,7 @@ class TestWords(unittest.TestCase):
     def test_halves(self):
         result = words.halves(513)
         self.assertEqual(result, [0, 513])
+
+    def test_flags(self):
+        result = words.flags(513)
+        self.assertEqual(result, [0, 9])
