@@ -30,5 +30,13 @@
       "short": "0xBBBB…BBBB",
       "zero": false
     }
+  },
+  "prefix-zeros": {
+    "input": "0x00000000000000000000000000000000deadbeef",
+    "output": {
+      "valid": true,
+      "short": "0x0000…beef",
+      "zero": false
+    }
   }
 }
