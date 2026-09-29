@@ -70,5 +70,13 @@
       "short": "0x0000…00ab",
       "zero": false
     }
+  },
+  "sample": {
+    "input": "0x1234567890123456789012345678901234567890",
+    "output": {
+      "valid": true,
+      "short": "0x1234…7890",
+      "zero": false
+    }
   }
 }
