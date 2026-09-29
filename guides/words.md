@@ -49,3 +49,15 @@ python3 run.py words halves 258
 ```json
 [0, 258]
 ```
+
+## `flags`
+
+List enabled bit positions from least significant.
+
+```sh
+python3 run.py words flags 258
+```
+
+```json
+[1, 8]
+```
