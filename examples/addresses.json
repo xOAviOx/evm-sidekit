@@ -62,5 +62,13 @@
       "short": "0x8000…0000",
       "zero": false
     }
+  },
+  "low-byte": {
+    "input": "0x00000000000000000000000000000000000000ab",
+    "output": {
+      "valid": true,
+      "short": "0x0000…00ab",
+      "zero": false
+    }
   }
 }
