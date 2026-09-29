@@ -585,5 +585,18 @@
       ],
       "minimal": "0xffffffffffffffffffffffffffffffff"
     }
+  },
+  "halves-second-limb": {
+    "input": 340282366920938463463374607431768211456,
+    "output": {
+      "halves": [
+        1,
+        0
+      ],
+      "flags": [
+        128
+      ],
+      "minimal": "0x0100000000000000000000000000000000"
+    }
   }
 }
