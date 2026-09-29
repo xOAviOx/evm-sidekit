@@ -61,3 +61,15 @@ python3 run.py words flags 258
 ```json
 [1, 8]
 ```
+
+## `minimal`
+
+Trim leading zero bytes.
+
+```sh
+python3 run.py words minimal 258
+```
+
+```json
+"0x0102"
+```
