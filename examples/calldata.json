@@ -1,0 +1,10 @@
+{
+  "uppercase": {
+    "input": "0xDEADBEEF",
+    "output": {
+      "selector": "0xdeadbeef",
+      "arguments": "0x",
+      "words": []
+    }
+  }
+}
