@@ -18,5 +18,33 @@
       ],
       "duplicate_ids": []
     }
+  },
+  "duplicate": {
+    "input": [
+      {
+        "id": 1,
+        "result": 0
+      },
+      {
+        "id": 1,
+        "result": 2
+      }
+    ],
+    "output": {
+      "successes": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "failures": [],
+      "duplicate_ids": [
+        1
+      ]
+    }
   }
 }
