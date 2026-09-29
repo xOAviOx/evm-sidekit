@@ -38,5 +38,13 @@
       "bits": 9,
       "data": "0x0100"
     }
+  },
+  "two-bytes": {
+    "input": "0xffff",
+    "output": {
+      "integer": 65535,
+      "bits": 16,
+      "data": "0xffff"
+    }
   }
 }
