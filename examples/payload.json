@@ -127,5 +127,18 @@
       "zeros": 2,
       "size": 3
     }
+  },
+  "selector": {
+    "input": "0x18160ddd",
+    "output": {
+      "octets": [
+        24,
+        22,
+        13,
+        221
+      ],
+      "zeros": 0,
+      "size": 4
+    }
   }
 }
