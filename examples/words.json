@@ -80,5 +80,16 @@
       ],
       "signed": 1
     }
+  },
+  "halves-empty": {
+    "input": 0,
+    "output": {
+      "halves": [
+        0,
+        0
+      ],
+      "flags": [],
+      "minimal": "0x"
+    }
   }
 }
