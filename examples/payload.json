@@ -50,5 +50,17 @@
       "zeros": 2,
       "size": 3
     }
+  },
+  "mixed": {
+    "input": "0xff00ff",
+    "output": {
+      "octets": [
+        255,
+        0,
+        255
+      ],
+      "zeros": 1,
+      "size": 3
+    }
   }
 }
