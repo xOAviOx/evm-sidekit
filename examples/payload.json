@@ -38,5 +38,17 @@
       "zeros": 0,
       "size": 3
     }
+  },
+  "consecutive": {
+    "input": "0x000001",
+    "output": {
+      "octets": [
+        0,
+        0,
+        1
+      ],
+      "zeros": 2,
+      "size": 3
+    }
   }
 }
