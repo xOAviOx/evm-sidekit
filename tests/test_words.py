@@ -23,3 +23,7 @@ class TestWords(unittest.TestCase):
     def test_flags(self):
         result = words.flags(513)
         self.assertEqual(result, [0, 9])
+
+    def test_minimal(self):
+        result = words.minimal(513)
+        self.assertEqual(result, "0x0201")
