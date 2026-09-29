@@ -18,3 +18,9 @@ def signed(value):
     """Interpret as signed two complement."""
     encode(value)
     return value - 2**256 if value >= 2**255 else value
+
+
+def halves(value):
+    """Split into high and low 128 bit limbs."""
+    encode(value)
+    return [value >> 128, value % 2**128]
