@@ -62,5 +62,46 @@
       "zeros": 1,
       "size": 3
     }
+  },
+  "word": {
+    "input": "0xabababababababababababababababababababababababababababababababab",
+    "output": {
+      "octets": [
+        171,
+        171,
+        171,
+        171,
+        171,
+        171,
+        171,
+        171,
+        171,
+        171,
+        171,
+        171,
+        171,
+        171,
+        171,
+        171,
+        171,
+        171,
+        171,
+        171,
+        171,
+        171,
+        171,
+        171,
+        171,
+        171,
+        171,
+        171,
+        171,
+        171,
+        171,
+        171
+      ],
+      "zeros": 0,
+      "size": 32
+    }
   }
 }
