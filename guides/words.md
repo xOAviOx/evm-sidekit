@@ -37,3 +37,15 @@ python3 run.py words signed 65535
 ```json
 65535
 ```
+
+## `halves`
+
+Split into high and low 128 bit limbs.
+
+```sh
+python3 run.py words halves 258
+```
+
+```json
+[0, 258]
+```
