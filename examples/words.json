@@ -937,5 +937,19 @@
       ],
       "minimal": "0x5555555555555555"
     }
+  },
+  "halves-adjacent": {
+    "input": 12,
+    "output": {
+      "halves": [
+        0,
+        12
+      ],
+      "flags": [
+        2,
+        3
+      ],
+      "minimal": "0x0c"
+    }
   }
 }
