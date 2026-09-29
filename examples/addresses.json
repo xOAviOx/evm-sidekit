@@ -38,5 +38,13 @@
       "short": "0x0000…beef",
       "zero": false
     }
+  },
+  "trailing-zeros": {
+    "input": "0xff00000000000000000000000000000000000000",
+    "output": {
+      "valid": true,
+      "short": "0xff00…0000",
+      "zero": false
+    }
   }
 }
