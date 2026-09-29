@@ -30,5 +30,13 @@
       "bits": 8,
       "data": "0xff"
     }
+  },
+  "byte-boundary": {
+    "input": "0x100",
+    "output": {
+      "integer": 256,
+      "bits": 9,
+      "data": "0x0100"
+    }
   }
 }
