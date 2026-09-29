@@ -72,5 +72,37 @@
       "failures": [],
       "duplicate_ids": []
     }
+  },
+  "repeated-error": {
+    "input": [
+      {
+        "id": 3,
+        "error": {
+          "code": -32601
+        }
+      },
+      {
+        "id": 3,
+        "error": {
+          "code": -32601
+        }
+      }
+    ],
+    "output": {
+      "successes": [],
+      "failures": [
+        [
+          3,
+          -32601
+        ],
+        [
+          3,
+          -32601
+        ]
+      ],
+      "duplicate_ids": [
+        3
+      ]
+    }
   }
 }
