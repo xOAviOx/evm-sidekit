@@ -46,5 +46,31 @@
         1
       ]
     }
+  },
+  "reversed": {
+    "input": [
+      {
+        "id": 2,
+        "result": "a"
+      },
+      {
+        "id": 1,
+        "result": "b"
+      }
+    ],
+    "output": {
+      "successes": [
+        [
+          2,
+          "a"
+        ],
+        [
+          1,
+          "b"
+        ]
+      ],
+      "failures": [],
+      "duplicate_ids": []
+    }
   }
 }
