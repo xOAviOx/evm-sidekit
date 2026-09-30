@@ -16,3 +16,11 @@ def arguments(data):
     """Remove the selector."""
     selector(data)
     return "0x" + data[10:]
+
+
+def words(data):
+    """Split ABI aligned arguments into words."""
+    s = arguments(data)[2:]
+    if not (len(s) % 64 == 0):
+        raise ValueError("Expected len(s)%64==0")
+    return ["0x" + s[i : i + 64] for i in range(0, len(s), 64)]
