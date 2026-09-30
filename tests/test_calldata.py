@@ -9,3 +9,9 @@ class TestCalldata(unittest.TestCase):
             "0x70a082310000000000000000000000000000000000000000000000000000000000000001"
         )
         self.assertEqual(result, "0x70a08231")
+
+    def test_arguments(self):
+        result = calldata.arguments(
+            "0x70a082310000000000000000000000000000000000000000000000000000000000000001"
+        )
+        self.assertEqual(result, "0x" + "0" * 63 + "1")
