@@ -47,5 +47,13 @@
         "0xffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
       ]
     }
+  },
+  "empty": {
+    "input": "0x00000000",
+    "output": {
+      "selector": "0x00000000",
+      "arguments": "0x",
+      "words": []
+    }
   }
 }
