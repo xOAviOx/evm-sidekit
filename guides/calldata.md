@@ -13,3 +13,15 @@ python3 run.py calldata selector '"0x18160ddd"'
 ```json
 "0x18160ddd"
 ```
+
+## `arguments`
+
+Remove the selector.
+
+```sh
+python3 run.py calldata arguments '"0x18160ddd"'
+```
+
+```json
+"0x"
+```
