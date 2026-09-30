@@ -10,3 +10,4 @@
 {"index": "39600-39699", "entries": [{"id": 39656, "hex_id": "0x9ae8", "name": "PRM Mainnet", "short_name": "prm", "symbol": "PRM", "decimals": 18, "status": "unspecified"}]}
 {"index": "39700-39799", "entries": [{"id": 39797, "hex_id": "0x9b75", "name": "Energi Mainnet", "short_name": "nrg", "symbol": "NRG", "decimals": 18, "status": "unspecified"}]}
 {"index": "39800-39899", "entries": [{"id": 39815, "hex_id": "0x9b87", "name": "OHO Mainnet", "short_name": "oho", "symbol": "OHO", "decimals": 18, "status": "unspecified"}]}
+{"index": "40000-40099", "entries": [{"id": 40000, "hex_id": "0x9c40", "name": "DIV Chain", "short_name": "divc", "symbol": "DIVC", "decimals": 18, "status": "unspecified"}]}
