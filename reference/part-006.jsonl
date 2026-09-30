@@ -12,3 +12,4 @@
 {"index": "39800-39899", "entries": [{"id": 39815, "hex_id": "0x9b87", "name": "OHO Mainnet", "short_name": "oho", "symbol": "OHO", "decimals": 18, "status": "unspecified"}]}
 {"index": "40000-40099", "entries": [{"id": 40000, "hex_id": "0x9c40", "name": "DIV Chain", "short_name": "divc", "symbol": "DIVC", "decimals": 18, "status": "unspecified"}]}
 {"index": "40200-40299", "entries": [{"id": 40204, "hex_id": "0x9d0c", "name": "Citrate", "short_name": "citrate", "symbol": "SALT", "decimals": 18, "status": "unspecified"}]}
+{"index": "41000-41099", "entries": [{"id": 41001, "hex_id": "0xa029", "name": "Maroo Preview", "short_name": "maroo-preview", "symbol": "OKRW", "decimals": 18, "status": "incubating"}]}
