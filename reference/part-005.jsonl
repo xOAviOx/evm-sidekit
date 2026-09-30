@@ -37,3 +37,4 @@
 {"index": "32500-32599", "entries": [{"id": 32520, "hex_id": "0x7f08", "name": "Bitgert Mainnet", "short_name": "Brise", "symbol": "Brise", "decimals": 18, "status": "unspecified"}]}
 {"index": "32600-32699", "entries": [{"id": 32659, "hex_id": "0x7f93", "name": "Fusion Mainnet", "short_name": "fsn", "symbol": "FSN", "decimals": 18, "status": "unspecified"}]}
 {"index": "32700-32799", "entries": [{"id": 32769, "hex_id": "0x8001", "name": "Zilliqa 2", "short_name": "zil", "symbol": "ZIL", "decimals": 18, "status": "unspecified"}, {"id": 32770, "hex_id": "0x8002", "name": "Zilliqa 2 EVM proto-mainnet", "short_name": "zq2-proto-mainnet", "symbol": "ZIL", "decimals": 18, "status": "unspecified"}]}
+{"index": "32900-32999", "entries": [{"id": 32990, "hex_id": "0x80de", "name": "Zilliqa EVM Isolated Server", "short_name": "zil-isolated-server", "symbol": "ZIL", "decimals": 18, "status": "unspecified"}]}
