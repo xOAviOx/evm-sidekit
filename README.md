@@ -32,3 +32,4 @@ when the commits were created.
 | [payload](guides/payload.md) | Inspect a hex data field |
 | [addresses](guides/addresses.md) | Format account identifiers without checksum validation |
 | [words](guides/words.md) | Format unsigned 256 bit integers |
+| [calldata](guides/calldata.md) | Separate a four byte selector from call arguments |
