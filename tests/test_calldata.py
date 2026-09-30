@@ -15,3 +15,9 @@ class TestCalldata(unittest.TestCase):
             "0x70a082310000000000000000000000000000000000000000000000000000000000000001"
         )
         self.assertEqual(result, "0x" + "0" * 63 + "1")
+
+    def test_words(self):
+        result = calldata.words(
+            "0x70a082310000000000000000000000000000000000000000000000000000000000000001"
+        )
+        self.assertEqual(result, ["0x" + "0" * 63 + "1"])
