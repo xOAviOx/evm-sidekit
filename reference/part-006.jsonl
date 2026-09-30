@@ -14,3 +14,4 @@
 {"index": "40200-40299", "entries": [{"id": 40204, "hex_id": "0x9d0c", "name": "Citrate", "short_name": "citrate", "symbol": "SALT", "decimals": 18, "status": "unspecified"}]}
 {"index": "41000-41099", "entries": [{"id": 41001, "hex_id": "0xa029", "name": "Maroo Preview", "short_name": "maroo-preview", "symbol": "OKRW", "decimals": 18, "status": "incubating"}]}
 {"index": "41200-41299", "entries": [{"id": 41234, "hex_id": "0xa112", "name": "Bluewolfchain Mainnet", "short_name": "bwsc", "symbol": "BWSC", "decimals": 18, "status": "unspecified"}]}
+{"index": "41400-41499", "entries": [{"id": 41455, "hex_id": "0xa1ef", "name": "Aleph Zero EVM", "short_name": "aleph-zero", "symbol": "AZERO", "decimals": 18, "status": "unspecified"}]}
