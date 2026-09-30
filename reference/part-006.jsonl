@@ -16,3 +16,4 @@
 {"index": "41200-41299", "entries": [{"id": 41234, "hex_id": "0xa112", "name": "Bluewolfchain Mainnet", "short_name": "bwsc", "symbol": "BWSC", "decimals": 18, "status": "unspecified"}]}
 {"index": "41400-41499", "entries": [{"id": 41455, "hex_id": "0xa1ef", "name": "Aleph Zero EVM", "short_name": "aleph-zero", "symbol": "AZERO", "decimals": 18, "status": "unspecified"}]}
 {"index": "41500-41599", "entries": [{"id": 41500, "hex_id": "0xa21c", "name": "Opulent-X BETA", "short_name": "ox-beta", "symbol": "OXYN", "decimals": 18, "status": "unspecified"}, {"id": 41570, "hex_id": "0xa262", "name": "AIST Testnet", "short_name": "aist-testnet", "symbol": "AIST", "decimals": 18, "status": "active"}]}
+{"index": "41900-41999", "entries": [{"id": 41923, "hex_id": "0xa3c3", "name": "EDU Chain", "short_name": "edu-chain", "symbol": "EDU", "decimals": 18, "status": "unspecified"}]}
