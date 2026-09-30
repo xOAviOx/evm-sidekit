@@ -44,3 +44,4 @@
 {"index": "24400-24499", "entries": [{"id": 24484, "hex_id": "0x5fa4", "name": "Webchain", "short_name": "web", "symbol": "WEB", "decimals": 18, "status": "unspecified"}]}
 {"index": "24700-24799", "entries": [{"id": 24734, "hex_id": "0x609e", "name": "MintMe.com Coin", "short_name": "mintme", "symbol": "MINTME", "decimals": 18, "status": "unspecified"}]}
 {"index": "24800-24899", "entries": [{"id": 24816, "hex_id": "0x60f0", "name": "Recall", "short_name": "recall", "symbol": "RECALL", "decimals": 18, "status": "unspecified"}]}
+{"index": "25100-25199", "entries": [{"id": 25186, "hex_id": "0x6262", "name": "LiquidLayer Mainnet", "short_name": "LILA", "symbol": "LILA", "decimals": 18, "status": "unspecified"}]}
