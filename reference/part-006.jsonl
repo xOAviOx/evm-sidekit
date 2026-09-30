@@ -11,3 +11,4 @@
 {"index": "39700-39799", "entries": [{"id": 39797, "hex_id": "0x9b75", "name": "Energi Mainnet", "short_name": "nrg", "symbol": "NRG", "decimals": 18, "status": "unspecified"}]}
 {"index": "39800-39899", "entries": [{"id": 39815, "hex_id": "0x9b87", "name": "OHO Mainnet", "short_name": "oho", "symbol": "OHO", "decimals": 18, "status": "unspecified"}]}
 {"index": "40000-40099", "entries": [{"id": 40000, "hex_id": "0x9c40", "name": "DIV Chain", "short_name": "divc", "symbol": "DIVC", "decimals": 18, "status": "unspecified"}]}
+{"index": "40200-40299", "entries": [{"id": 40204, "hex_id": "0x9d0c", "name": "Citrate", "short_name": "citrate", "symbol": "SALT", "decimals": 18, "status": "unspecified"}]}
