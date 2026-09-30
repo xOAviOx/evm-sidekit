@@ -75,5 +75,16 @@
         "0x1111111111111111111111111111111111111111111111111111111111111111"
       ]
     }
+  },
+  "pair": {
+    "input": "0xabcdef01ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+    "output": {
+      "selector": "0xabcdef01",
+      "arguments": "0xffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "words": [
+        "0xffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+      ]
+    }
   }
 }
