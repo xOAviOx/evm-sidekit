@@ -46,3 +46,4 @@
 {"index": "33700-33799", "entries": [{"id": 33710, "hex_id": "0x83ae", "name": "R5 Network Testnet", "short_name": "tr5", "symbol": "TR5", "decimals": 18, "status": "unspecified"}]}
 {"index": "33900-33999", "entries": [{"id": 33979, "hex_id": "0x84bb", "name": "Funki", "short_name": "funki", "symbol": "ETH", "decimals": 18, "status": "unspecified"}, {"id": 33999, "hex_id": "0x84cf", "name": "Pencils Protocol Sepolia Testnet", "short_name": "dapp-sepolia", "symbol": "DAPPST", "decimals": 18, "status": "incubating"}]}
 {"index": "34400-34499", "entries": [{"id": 34443, "hex_id": "0x868b", "name": "Mode", "short_name": "mode", "symbol": "ETH", "decimals": 18, "status": "unspecified"}]}
+{"index": "34500-34599", "entries": [{"id": 34504, "hex_id": "0x86c8", "name": "ZEUS Mainnet", "short_name": "ZEUSX", "symbol": "ZEUSX", "decimals": 18, "status": "unspecified"}]}
