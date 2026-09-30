@@ -12,3 +12,4 @@
 {"index": "27800-27899", "entries": [{"id": 27827, "hex_id": "0x6cb3", "name": "zeroone Mainnet Subnet", "short_name": "zeroonemai", "symbol": "ZERO", "decimals": 18, "status": "unspecified"}]}
 {"index": "28100-28199", "entries": [{"id": 28125, "hex_id": "0x6ddd", "name": "XferChain Mainnet", "short_name": "DPm", "symbol": "Dapo", "decimals": 18, "status": "unspecified"}]}
 {"index": "28200-28299", "entries": [{"id": 28282, "hex_id": "0x6e7a", "name": "TractSafe Testnet", "short_name": "trct-test", "symbol": "TRCT", "decimals": 18, "status": "incubating"}]}
+{"index": "28400-28499", "entries": [{"id": 28482, "hex_id": "0x6f42", "name": "Gensyn Testnet", "short_name": "gensyn-testnet", "symbol": "ETH", "decimals": 18, "status": "active"}]}
