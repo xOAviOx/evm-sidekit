@@ -34,3 +34,4 @@
 {"index": "22300-22399", "entries": [{"id": 22324, "hex_id": "0x5734", "name": "GoldXChain Testnet", "short_name": "goldx-testnet", "symbol": "GOLDX", "decimals": 18, "status": "unspecified"}]}
 {"index": "22700-22799", "entries": [{"id": 22776, "hex_id": "0x58f8", "name": "MAP Protocol", "short_name": "mapo", "symbol": "MAPO", "decimals": 18, "status": "unspecified"}]}
 {"index": "22800-22899", "entries": [{"id": 22888, "hex_id": "0x5968", "name": "Access Network", "short_name": "access", "symbol": "ACCESS", "decimals": 18, "status": "active"}]}
+{"index": "23000-23099", "entries": [{"id": 23006, "hex_id": "0x59de", "name": "Antofy Testnet", "short_name": "ABNt", "symbol": "ABN", "decimals": 18, "status": "unspecified"}, {"id": 23023, "hex_id": "0x59ef", "name": "PremiumBlock", "short_name": "pblk", "symbol": "PBLK", "decimals": 18, "status": "unspecified"}]}
