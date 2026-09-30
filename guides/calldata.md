@@ -25,3 +25,15 @@ python3 run.py calldata arguments '"0x18160ddd"'
 ```json
 "0x"
 ```
+
+## `words`
+
+Split ABI aligned arguments into words.
+
+```sh
+python3 run.py calldata words '"0x18160ddd"'
+```
+
+```json
+[]
+```
