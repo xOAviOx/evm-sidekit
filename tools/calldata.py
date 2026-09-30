@@ -10,3 +10,9 @@ def selector(data):
             "Expected re.fullmatch('0x[0-9a-fA-F]{8}(?:[0-9a-fA-F]{2})*',data)"
         )
     return data[:10].lower()
+
+
+def arguments(data):
+    """Remove the selector."""
+    selector(data)
+    return "0x" + data[10:]
