@@ -10,3 +10,4 @@
 {"index": "27400-27499", "entries": [{"id": 27483, "hex_id": "0x6b5b", "name": "Nanon Sepolia", "short_name": "Nanon-Testnet", "symbol": "ETH", "decimals": 18, "status": "unspecified"}]}
 {"index": "27600-27699", "entries": [{"id": 27600, "hex_id": "0x6bd0", "name": "ArmChain Mainnet", "short_name": "arm", "symbol": "ARM", "decimals": 18, "status": "incubating"}, {"id": 27601, "hex_id": "0x6bd1", "name": "ArmChain Testnet", "short_name": "tarm", "symbol": "ARM", "decimals": 18, "status": "incubating"}]}
 {"index": "27800-27899", "entries": [{"id": 27827, "hex_id": "0x6cb3", "name": "zeroone Mainnet Subnet", "short_name": "zeroonemai", "symbol": "ZERO", "decimals": 18, "status": "unspecified"}]}
+{"index": "28100-28199", "entries": [{"id": 28125, "hex_id": "0x6ddd", "name": "XferChain Mainnet", "short_name": "DPm", "symbol": "Dapo", "decimals": 18, "status": "unspecified"}]}
