@@ -43,3 +43,4 @@
 {"index": "48300-48399", "entries": [{"id": 48359, "hex_id": "0xbce7", "name": "Final Testnet", "short_name": "final-test", "symbol": "vETH", "decimals": 18, "status": "incubating"}]}
 {"index": "48700-48799", "entries": [{"id": 48795, "hex_id": "0xbe9b", "name": "Space Subnet Testnet", "short_name": "spacetestnet", "symbol": "FUEL", "decimals": 18, "status": "unspecified"}]}
 {"index": "48800-48899", "entries": [{"id": 48898, "hex_id": "0xbf02", "name": "Zircuit Garfield Testnet", "short_name": "zircuit-garfield-testnet", "symbol": "ETH", "decimals": 18, "status": "unspecified"}, {"id": 48899, "hex_id": "0xbf03", "name": "Zircuit Testnet", "short_name": "zircuit-testnet", "symbol": "ETH", "decimals": 18, "status": "deprecated"}]}
+{"index": "48900-48999", "entries": [{"id": 48900, "hex_id": "0xbf04", "name": "Zircuit Mainnet", "short_name": "zircuit-mainnet", "symbol": "ETH", "decimals": 18, "status": "unspecified"}]}
