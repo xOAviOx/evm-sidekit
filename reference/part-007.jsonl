@@ -44,3 +44,4 @@
 {"index": "61100-61199", "entries": [{"id": 61166, "hex_id": "0xeeee", "name": "Treasure", "short_name": "treasure", "symbol": "MAGIC", "decimals": 18, "status": "unspecified"}]}
 {"index": "61400-61499", "entries": [{"id": 61406, "hex_id": "0xefde", "name": "KaiChain", "short_name": "kec", "symbol": "KEC", "decimals": 18, "status": "unspecified"}]}
 {"index": "61500-61599", "entries": [{"id": 61564, "hex_id": "0xf07c", "name": "Gelatine Network", "short_name": "jello", "symbol": "JELLO", "decimals": 18, "status": "unspecified"}]}
+{"index": "61800-61899", "entries": [{"id": 61800, "hex_id": "0xf168", "name": "AxelChain Dev-Net", "short_name": "aium-dev", "symbol": "AIUM", "decimals": 18, "status": "unspecified"}, {"id": 61803, "hex_id": "0xf16b", "name": "Etica Mainnet", "short_name": "Etica", "symbol": "EGAZ", "decimals": 18, "status": "unspecified"}]}
