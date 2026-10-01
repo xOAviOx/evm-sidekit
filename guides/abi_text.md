@@ -13,3 +13,15 @@ python3 run.py abi_text length '"é"'
 ```json
 2
 ```
+
+## `padded`
+
+Right pad UTF8 data to a multiple of 32 bytes.
+
+```sh
+python3 run.py abi_text padded '"é"'
+```
+
+```json
+"c3a9000000000000000000000000000000000000000000000000000000000000"
+```
