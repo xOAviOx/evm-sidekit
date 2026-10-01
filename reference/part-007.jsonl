@@ -42,3 +42,4 @@
 {"index": "60800-60899", "entries": [{"id": 60808, "hex_id": "0xed88", "name": "BOB", "short_name": "bob", "symbol": "ETH", "decimals": 18, "status": "active"}, {"id": 60850, "hex_id": "0xedb2", "name": "Perennial Sepolia", "short_name": "perennial-sepolia", "symbol": "ETH", "decimals": 18, "status": "unspecified"}]}
 {"index": "61000-61099", "entries": [{"id": 61022, "hex_id": "0xee5e", "name": "Orange Chain Mainnet", "short_name": "Orange-Chain-Mainnet", "symbol": "BTC", "decimals": 18, "status": "unspecified"}]}
 {"index": "61100-61199", "entries": [{"id": 61166, "hex_id": "0xeeee", "name": "Treasure", "short_name": "treasure", "symbol": "MAGIC", "decimals": 18, "status": "unspecified"}]}
+{"index": "61400-61499", "entries": [{"id": 61406, "hex_id": "0xefde", "name": "KaiChain", "short_name": "kec", "symbol": "KEC", "decimals": 18, "status": "unspecified"}]}
