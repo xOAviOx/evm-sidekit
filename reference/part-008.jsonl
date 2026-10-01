@@ -30,3 +30,4 @@
 {"index": "72000-72099", "entries": [{"id": 72020, "hex_id": "0x11954", "name": "EAV7", "short_name": "eav7", "symbol": "EAV7", "decimals": 18, "status": "unspecified"}, {"id": 72080, "hex_id": "0x11990", "name": "Nexera Testnet", "short_name": "nxra-testnet", "symbol": "tNXRA", "decimals": 18, "status": "unspecified"}]}
 {"index": "72300-72399", "entries": [{"id": 72344, "hex_id": "0x11a98", "name": "Radius Test Network", "short_name": "radius-network-testnet", "symbol": "RUSD", "decimals": 18, "status": "unspecified"}]}
 {"index": "72700-72799", "entries": [{"id": 72778, "hex_id": "0x11c4a", "name": "CAGA crypto Ankara testnet", "short_name": "caga", "symbol": "CAGA", "decimals": 18, "status": "unspecified"}]}
+{"index": "72800-72899", "entries": [{"id": 72888, "hex_id": "0x11cb8", "name": "CAGA mainnet", "short_name": "caga-mainnet", "symbol": "CAGA", "decimals": 18, "status": "unspecified"}]}
