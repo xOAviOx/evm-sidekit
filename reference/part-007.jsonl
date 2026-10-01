@@ -26,3 +26,4 @@
 {"index": "55600-55699", "entries": [{"id": 55614, "hex_id": "0xd93e", "name": "Flamma Mainnet", "short_name": "FlammaMainnet", "symbol": "FLA", "decimals": 18, "status": "unspecified"}]}
 {"index": "55900-55999", "entries": [{"id": 55930, "hex_id": "0xda7a", "name": "DataHaven Mainnet", "short_name": "datahaven", "symbol": "HAVE", "decimals": 18, "status": "unspecified"}, {"id": 55931, "hex_id": "0xda7b", "name": "DataHaven Testnet", "short_name": "datahaven-testnet", "symbol": "MOCK", "decimals": 18, "status": "unspecified"}]}
 {"index": "56000-56099", "entries": [{"id": 56026, "hex_id": "0xdada", "name": "Lambda Chain Mainnet", "short_name": "lambda", "symbol": "ETH", "decimals": 18, "status": "unspecified"}]}
+{"index": "56200-56299", "entries": [{"id": 56288, "hex_id": "0xdbe0", "name": "Boba BNB Mainnet", "short_name": "BobaBnb", "symbol": "BOBA", "decimals": 18, "status": "unspecified"}]}
