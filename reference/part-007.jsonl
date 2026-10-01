@@ -20,3 +20,4 @@
 {"index": "54300-54399", "entries": [{"id": 54321, "hex_id": "0xd431", "name": "Toronet Testnet", "short_name": "ToronetTestnet", "symbol": "TOROE", "decimals": 18, "status": "unspecified"}]}
 {"index": "54600-54699", "entries": [{"id": 54635, "hex_id": "0xd56b", "name": "MST Coral Testnet", "short_name": "mst-coral-testnet", "symbol": "tMSTC", "decimals": 18, "status": "unspecified"}]}
 {"index": "55000-55099", "entries": [{"id": 55004, "hex_id": "0xd6dc", "name": "Titan", "short_name": "teth", "symbol": "ETH", "decimals": 18, "status": "unspecified"}, {"id": 55007, "hex_id": "0xd6df", "name": "Titan Sepolia", "short_name": "titan-sepolia", "symbol": "ETH", "decimals": 18, "status": "unspecified"}]}
+{"index": "55200-55299", "entries": [{"id": 55244, "hex_id": "0xd7cc", "name": "Superposition", "short_name": "spn", "symbol": "ETH", "decimals": 18, "status": "unspecified"}]}
