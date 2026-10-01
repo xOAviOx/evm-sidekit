@@ -3,3 +3,4 @@
 {"index": "50500-50599", "entries": [{"id": 50505, "hex_id": "0xc549", "name": "STB Testnet", "short_name": "stb-testnet", "symbol": "STB", "decimals": 18, "status": "unspecified"}]}
 {"index": "50800-50899", "entries": [{"id": 50888, "hex_id": "0xc6c8", "name": "Erbie Mainnet", "short_name": "Erbie", "symbol": "ERB", "decimals": 18, "status": "unspecified"}]}
 {"index": "51000-51099", "entries": [{"id": 51025, "hex_id": "0xc751", "name": "FrostBit", "short_name": "frostbit", "symbol": "FB", "decimals": 18, "status": "unspecified"}]}
+{"index": "51100-51199", "entries": [{"id": 51178, "hex_id": "0xc7ea", "name": "Lumoz Testnet Alpha", "short_name": "Lumoz-Testnet", "symbol": "MOZ", "decimals": 18, "status": "unspecified"}]}
