@@ -9,3 +9,8 @@ def length(text):
 def padded(text):
     """Right pad UTF8 data to a multiple of 32 bytes."""
     return text.encode().hex() + "00" * (-length(text) % 32)
+
+
+def body(text):
+    """Combine the length word and padded bytes."""
+    return "0x" + format(length(text), "064x") + padded(text)
