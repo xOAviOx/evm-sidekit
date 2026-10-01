@@ -6,3 +6,4 @@
 {"index": "63100-63199", "entries": [{"id": 63157, "hex_id": "0xf6b5", "name": "Geist Mainnet", "short_name": "geist", "symbol": "GHST", "decimals": 18, "status": "active"}]}
 {"index": "63800-63899", "entries": [{"id": 63868, "hex_id": "0xf97c", "name": "Veri5", "short_name": "veri5", "symbol": "UNIT", "decimals": 18, "status": "unspecified"}]}
 {"index": "64000-64099", "entries": [{"id": 64002, "hex_id": "0xfa02", "name": "XCHAIN Testnet", "short_name": "xct", "symbol": "ETH", "decimals": 18, "status": "unspecified"}]}
+{"index": "64300-64399", "entries": [{"id": 64327, "hex_id": "0xfb47", "name": "Midas Testnet", "short_name": "midas-testnet", "symbol": "MIDS", "decimals": 18, "status": "active"}]}
