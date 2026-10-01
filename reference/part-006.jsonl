@@ -40,3 +40,4 @@
 {"index": "47400-47499", "entries": [{"id": 47470, "hex_id": "0xb96e", "name": "DAGREX Testnet", "short_name": "dagr-testnet", "symbol": "tDAGR", "decimals": 18, "status": "incubating"}]}
 {"index": "47700-47799", "entries": [{"id": 47763, "hex_id": "0xba93", "name": "Neo X Mainnet", "short_name": "neox-mainnet", "symbol": "GAS", "decimals": 18, "status": "active"}]}
 {"index": "47800-47899", "entries": [{"id": 47803, "hex_id": "0xbabb", "name": "ReDeFi Layer 1", "short_name": "bax", "symbol": "BAX", "decimals": 18, "status": "unspecified"}, {"id": 47805, "hex_id": "0xbabd", "name": "REI Network", "short_name": "REI", "symbol": "REI", "decimals": 18, "status": "unspecified"}]}
+{"index": "48300-48399", "entries": [{"id": 48359, "hex_id": "0xbce7", "name": "Final Testnet", "short_name": "final-test", "symbol": "vETH", "decimals": 18, "status": "incubating"}]}
