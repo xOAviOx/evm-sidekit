@@ -9,3 +9,4 @@
 {"index": "64300-64399", "entries": [{"id": 64327, "hex_id": "0xfb47", "name": "Midas Testnet", "short_name": "midas-testnet", "symbol": "MIDS", "decimals": 18, "status": "active"}]}
 {"index": "64400-64499", "entries": [{"id": 64460, "hex_id": "0xfbcc", "name": "MigoChain Testnet", "short_name": "migo-test", "symbol": "MIGO", "decimals": 18, "status": "active"}]}
 {"index": "65300-65399", "entries": [{"id": 65349, "hex_id": "0xff45", "name": "CratD2C Testnet Deprecated", "short_name": "cratd2c-testnet-deprecated", "symbol": "CRAT", "decimals": 18, "status": "deprecated"}, {"id": 65357, "hex_id": "0xff4d", "name": "Vecno Mainnet", "short_name": "ve", "symbol": "VE", "decimals": 18, "status": "unspecified"}]}
+{"index": "65400-65499", "entries": [{"id": 65450, "hex_id": "0xffaa", "name": "Scolcoin Mainnet", "short_name": "SRC", "symbol": "SCOL", "decimals": 18, "status": "unspecified"}]}
