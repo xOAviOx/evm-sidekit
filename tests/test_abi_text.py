@@ -11,3 +11,7 @@ class TestAbiText(unittest.TestCase):
     def test_padded(self):
         result = abi_text.padded("hi")
         self.assertEqual(result, "6869" + "00" * 30)
+
+    def test_body(self):
+        result = abi_text.body("hi")
+        self.assertEqual(result, "0x" + "0" * 63 + "26869" + "00" * 30)
