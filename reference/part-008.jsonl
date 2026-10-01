@@ -17,3 +17,4 @@
 {"index": "67500-67599", "entries": [{"id": 67588, "hex_id": "0x10804", "name": "Cosmic Chain", "short_name": "Cosmic", "symbol": "COSMIC", "decimals": 18, "status": "unspecified"}]}
 {"index": "68400-68499", "entries": [{"id": 68414, "hex_id": "0x10b3e", "name": "Henesys", "short_name": "nxpc", "symbol": "NXPC", "decimals": 18, "status": "unspecified"}]}
 {"index": "68700-68799", "entries": [{"id": 68770, "hex_id": "0x10ca2", "name": "DM2 Verse Mainnet", "short_name": "dm2", "symbol": "OAS", "decimals": 18, "status": "unspecified"}, {"id": 68775, "hex_id": "0x10ca7", "name": "DM2 Verse Testnet", "short_name": "dm2t", "symbol": "OAS", "decimals": 18, "status": "unspecified"}]}
+{"index": "69000-69099", "entries": [{"id": 69000, "hex_id": "0x10d88", "name": "Animechain Mainnet", "short_name": "anime", "symbol": "ANIME", "decimals": 18, "status": "unspecified"}]}
