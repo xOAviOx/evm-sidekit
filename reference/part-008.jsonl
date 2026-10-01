@@ -15,3 +15,4 @@
 {"index": "66900-66999", "entries": [{"id": 66988, "hex_id": "0x105ac", "name": "Janus Testnet", "short_name": "janusnetwork-testnet", "symbol": "JNS", "decimals": 18, "status": "active"}]}
 {"index": "67300-67399", "entries": [{"id": 67390, "hex_id": "0x1073e", "name": "SiriusNet", "short_name": "mcl", "symbol": "MCD", "decimals": 18, "status": "deprecated"}]}
 {"index": "67500-67599", "entries": [{"id": 67588, "hex_id": "0x10804", "name": "Cosmic Chain", "short_name": "Cosmic", "symbol": "COSMIC", "decimals": 18, "status": "unspecified"}]}
+{"index": "68400-68499", "entries": [{"id": 68414, "hex_id": "0x10b3e", "name": "Henesys", "short_name": "nxpc", "symbol": "NXPC", "decimals": 18, "status": "unspecified"}]}
