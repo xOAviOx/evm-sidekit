@@ -13,3 +13,4 @@
 {"index": "53200-53299", "entries": [{"id": 53277, "hex_id": "0xd01d", "name": "DOID", "short_name": "DOID", "symbol": "DOID", "decimals": 18, "status": "unspecified"}]}
 {"index": "53300-53399", "entries": [{"id": 53302, "hex_id": "0xd036", "name": "Superseed Sepolia Testnet", "short_name": "seedsep", "symbol": "ETH", "decimals": 18, "status": "unspecified"}]}
 {"index": "53400-53499", "entries": [{"id": 53456, "hex_id": "0xd0d0", "name": "BirdLayer", "short_name": "birdlayer", "symbol": "ETH", "decimals": 18, "status": "unspecified"}, {"id": 53457, "hex_id": "0xd0d1", "name": "DODOchain testnet", "short_name": "dodochain", "symbol": "DODO", "decimals": 18, "status": "unspecified"}]}
+{"index": "53900-53999", "entries": [{"id": 53935, "hex_id": "0xd2af", "name": "DFK Chain", "short_name": "DFK", "symbol": "JEWEL", "decimals": 18, "status": "unspecified"}]}
