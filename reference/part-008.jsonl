@@ -1,1 +1,2 @@
 {"index": "62200-62299", "entries": [{"id": 62298, "hex_id": "0xf35a", "name": "Citrea Devnet", "short_name": "citrea-devnet", "symbol": "cBTC", "decimals": 18, "status": "unspecified"}]}
+{"index": "62300-62399", "entries": [{"id": 62320, "hex_id": "0xf370", "name": "Celo Baklava Testnet", "short_name": "BKLV", "symbol": "CELO", "decimals": 18, "status": "deprecated"}]}
