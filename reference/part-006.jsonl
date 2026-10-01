@@ -46,3 +46,4 @@
 {"index": "48900-48999", "entries": [{"id": 48900, "hex_id": "0xbf04", "name": "Zircuit Mainnet", "short_name": "zircuit-mainnet", "symbol": "ETH", "decimals": 18, "status": "unspecified"}]}
 {"index": "49000-49099", "entries": [{"id": 49049, "hex_id": "0xbf99", "name": "Wireshape Floripa Testnet", "short_name": "floripa", "symbol": "WIRE", "decimals": 18, "status": "unspecified"}, {"id": 49088, "hex_id": "0xbfc0", "name": "Bifrost Testnet", "short_name": "tbfc", "symbol": "BFC", "decimals": 18, "status": "unspecified"}]}
 {"index": "49300-49399", "entries": [{"id": 49321, "hex_id": "0xc0a9", "name": "GUNZ Testnet", "short_name": "Stork", "symbol": "GUN", "decimals": 18, "status": "unspecified"}]}
+{"index": "49700-49799", "entries": [{"id": 49797, "hex_id": "0xc285", "name": "Energi Testnet", "short_name": "tnrg", "symbol": "NRG", "decimals": 18, "status": "unspecified"}]}
