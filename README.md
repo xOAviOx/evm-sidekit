@@ -33,3 +33,4 @@ when the commits were created.
 | [addresses](guides/addresses.md) | Format account identifiers without checksum validation |
 | [words](guides/words.md) | Format unsigned 256 bit integers |
 | [calldata](guides/calldata.md) | Separate a four byte selector from call arguments |
+| [abi_text](guides/abi_text.md) | Encode the body of an ABI string without its offset |
