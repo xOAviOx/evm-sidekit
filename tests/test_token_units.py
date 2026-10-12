@@ -1,0 +1,9 @@
+import unittest
+
+from tools import token_units
+
+
+class TestTokenUnits(unittest.TestCase):
+    def test_parts(self):
+        result = token_units.parts({"amount": 105, "decimals": 2})
+        self.assertEqual(result, [1, 5])
