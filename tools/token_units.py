@@ -13,3 +13,9 @@ def fixed(data):
     """Preserve all fractional digits."""
     a, b = parts(data)
     return str(a) + ("." + str(b).zfill(data["decimals"]) if data["decimals"] else "")
+
+
+def compact(data):
+    """Remove insignificant fractional zeros."""
+    s = fixed(data)
+    return s.rstrip("0").rstrip(".") if "." in s else s
