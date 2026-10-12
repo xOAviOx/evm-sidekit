@@ -1,0 +1,9 @@
+"""Render integer amounts with token decimals."""
+
+
+def parts(data):
+    """Separate whole and fractional base units."""
+    d = data["decimals"]
+    if not (0 <= d <= 255 and data["amount"] >= 0):
+        raise ValueError("Expected 0<=d<=255 and data['amount']>=0")
+    return list(divmod(data["amount"], 10**d))
