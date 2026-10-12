@@ -25,3 +25,15 @@ python3 run.py token_units fixed '{"amount":1230000,"decimals":6}'
 ```json
 "1.230000"
 ```
+
+## `compact`
+
+Remove insignificant fractional zeros.
+
+```sh
+python3 run.py token_units compact '{"amount":1230000,"decimals":6}'
+```
+
+```json
+"1.23"
+```
