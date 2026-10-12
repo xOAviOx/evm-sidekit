@@ -13,3 +13,15 @@ python3 run.py token_units parts '{"amount":1230000,"decimals":6}'
 ```json
 [1, 230000]
 ```
+
+## `fixed`
+
+Preserve all fractional digits.
+
+```sh
+python3 run.py token_units fixed '{"amount":1230000,"decimals":6}'
+```
+
+```json
+"1.230000"
+```
