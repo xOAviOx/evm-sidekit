@@ -16,3 +16,4 @@
 {"index": "81600-81699", "entries": [{"id": 81630, "hex_id": "0x13ede", "name": "SteemVM", "short_name": "steemvm", "symbol": "STEEM", "decimals": 18, "status": "active"}]}
 {"index": "81700-81799", "entries": [{"id": 81720, "hex_id": "0x13f38", "name": "Quantum Chain Mainnet", "short_name": "qnet", "symbol": "QNET", "decimals": 18, "status": "unspecified"}]}
 {"index": "82200-82299", "entries": [{"id": 82228, "hex_id": "0x14134", "name": "TractSafe Mainnet", "short_name": "trct", "symbol": "TRCT", "decimals": 18, "status": "incubating"}]}
+{"index": "82400-82499", "entries": [{"id": 82459, "hex_id": "0x1421b", "name": "Smart Layer Network Testnet", "short_name": "tSLN", "symbol": "SU", "decimals": 18, "status": "unspecified"}]}
