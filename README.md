@@ -35,3 +35,4 @@ when the commits were created.
 | [calldata](guides/calldata.md) | Separate a four byte selector from call arguments |
 | [abi_text](guides/abi_text.md) | Encode the body of an ABI string without its offset |
 | [token_units](guides/token_units.md) | Render integer amounts with token decimals |
+| [wei](guides/wei.md) | Convert wei exactly without floating point |
