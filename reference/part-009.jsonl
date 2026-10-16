@@ -10,3 +10,4 @@
 {"index": "80800-80899", "entries": [{"id": 80808, "hex_id": "0x13ba8", "name": "HyperX", "short_name": "hpx", "symbol": "HPX", "decimals": 18, "status": "unspecified"}]}
 {"index": "80900-80999", "entries": [{"id": 80931, "hex_id": "0x13c23", "name": "Forta Chain", "short_name": "forta", "symbol": "FORT", "decimals": 18, "status": "unspecified"}]}
 {"index": "81000-81099", "entries": [{"id": 81008, "hex_id": "0x13c70", "name": "Zorin Chain", "short_name": "zrn", "symbol": "ZRN", "decimals": 18, "status": "unspecified"}, {"id": 81041, "hex_id": "0x13c91", "name": "Nordek Mainnet", "short_name": "nordek", "symbol": "NRK", "decimals": 18, "status": "unspecified"}]}
+{"index": "81200-81299", "entries": [{"id": 81224, "hex_id": "0x13d48", "name": "Codex", "short_name": "codex", "symbol": "ETH", "decimals": 18, "status": "unspecified"}]}
