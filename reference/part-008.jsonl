@@ -40,3 +40,4 @@
 {"index": "75000-75099", "entries": [{"id": 75000, "hex_id": "0x124f8", "name": "ResinCoin Mainnet", "short_name": "resin", "symbol": "RESIN", "decimals": 18, "status": "unspecified"}]}
 {"index": "75300-75399", "entries": [{"id": 75338, "hex_id": "0x1264a", "name": "AppLayer Testnet", "short_name": "applayer-testnet", "symbol": "APPL", "decimals": 18, "status": "unspecified"}]}
 {"index": "75500-75599", "entries": [{"id": 75512, "hex_id": "0x126f8", "name": "GEEK Verse Mainnet", "short_name": "GEEK", "symbol": "OAS", "decimals": 18, "status": "unspecified"}, {"id": 75513, "hex_id": "0x126f9", "name": "GEEK Verse Testnet", "short_name": "GEEK_Test", "symbol": "OAS", "decimals": 18, "status": "unspecified"}]}
+{"index": "76400-76499", "entries": [{"id": 76401, "hex_id": "0x12a71", "name": "LOG Chain", "short_name": "logchain", "symbol": "LOG", "decimals": 18, "status": "unspecified"}]}
