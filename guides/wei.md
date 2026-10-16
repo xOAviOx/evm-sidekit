@@ -25,3 +25,15 @@ python3 run.py wei ether 1500000000000000000
 ```json
 "1.500000000000000000"
 ```
+
+## `split`
+
+Separate whole ether and remaining wei.
+
+```sh
+python3 run.py wei split 1500000000000000000
+```
+
+```json
+[1, 500000000000000000]
+```
