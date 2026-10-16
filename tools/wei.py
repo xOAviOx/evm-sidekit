@@ -11,3 +11,8 @@ def gwei(wei):
 def ether(wei):
     """Render ether as a decimal string."""
     return format(decimal.Decimal(str(wei) + "e-18"), "f")
+
+
+def split(wei):
+    """Separate whole ether and remaining wei."""
+    return list(divmod(wei, 10**18))
