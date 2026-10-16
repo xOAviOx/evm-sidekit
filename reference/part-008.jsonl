@@ -38,3 +38,4 @@
 {"index": "73700-73799", "entries": [{"id": 73790, "hex_id": "0x1203e", "name": "NV-CHAIN", "short_name": "nvc", "symbol": "NVC", "decimals": 18, "status": "unspecified"}, {"id": 73799, "hex_id": "0x12047", "name": "Energy Web Volta Testnet", "short_name": "vt", "symbol": "VT", "decimals": 18, "status": "unspecified"}]}
 {"index": "73900-73999", "entries": [{"id": 73927, "hex_id": "0x120c7", "name": "Mixin Virtual Machine", "short_name": "mvm", "symbol": "ETH", "decimals": 18, "status": "unspecified"}]}
 {"index": "75000-75099", "entries": [{"id": 75000, "hex_id": "0x124f8", "name": "ResinCoin Mainnet", "short_name": "resin", "symbol": "RESIN", "decimals": 18, "status": "unspecified"}]}
+{"index": "75300-75399", "entries": [{"id": 75338, "hex_id": "0x1264a", "name": "AppLayer Testnet", "short_name": "applayer-testnet", "symbol": "APPL", "decimals": 18, "status": "unspecified"}]}
