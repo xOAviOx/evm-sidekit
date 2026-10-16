@@ -21,3 +21,4 @@
 {"index": "82700-82799", "entries": [{"id": 82716, "hex_id": "0x1431c", "name": "Pylun Testnet", "short_name": "pylun", "symbol": "PYLUN", "decimals": 18, "status": "active"}]}
 {"index": "83100-83199", "entries": [{"id": 83144, "hex_id": "0x144c8", "name": "Xprotocol Testnet", "short_name": "xprotocoltestnet", "symbol": "KICK", "decimals": 18, "status": "unspecified"}]}
 {"index": "83200-83299", "entries": [{"id": 83278, "hex_id": "0x1454e", "name": "Esa", "short_name": "Esa", "symbol": "Esa", "decimals": 18, "status": "unspecified"}]}
+{"index": "83500-83599", "entries": [{"id": 83592, "hex_id": "0x14688", "name": "Katron AI Mainnet", "short_name": "ktn", "symbol": "KTN", "decimals": 18, "status": "unspecified"}]}
