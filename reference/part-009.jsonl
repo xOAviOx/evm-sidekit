@@ -28,3 +28,4 @@
 {"index": "85300-85399", "entries": [{"id": 85321, "hex_id": "0x14d49", "name": "GDPR Testnet", "short_name": "gdpr-testnet", "symbol": "GDPR", "decimals": 18, "status": "unspecified"}]}
 {"index": "85400-85499", "entries": [{"id": 85449, "hex_id": "0x14dc9", "name": "CYBERTRUST", "short_name": "Cyber", "symbol": "CYBER", "decimals": 18, "status": "unspecified"}]}
 {"index": "86600-86699", "entries": [{"id": 86606, "hex_id": "0x1524e", "name": "CpChain Testnet", "short_name": "cpchain-testnet", "symbol": "CP", "decimals": 18, "status": "unspecified"}, {"id": 86608, "hex_id": "0x15250", "name": "CpChain Mainnet", "short_name": "cpchain", "symbol": "CP", "decimals": 18, "status": "unspecified"}]}
+{"index": "87800-87899", "entries": [{"id": 87870, "hex_id": "0x1573e", "name": "PSYROB Testnet", "short_name": "psyrob", "symbol": "PSY", "decimals": 18, "status": "incubating"}]}
