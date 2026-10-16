@@ -22,3 +22,4 @@
 {"index": "83100-83199", "entries": [{"id": 83144, "hex_id": "0x144c8", "name": "Xprotocol Testnet", "short_name": "xprotocoltestnet", "symbol": "KICK", "decimals": 18, "status": "unspecified"}]}
 {"index": "83200-83299", "entries": [{"id": 83278, "hex_id": "0x1454e", "name": "Esa", "short_name": "Esa", "symbol": "Esa", "decimals": 18, "status": "unspecified"}]}
 {"index": "83500-83599", "entries": [{"id": 83592, "hex_id": "0x14688", "name": "Katron AI Mainnet", "short_name": "ktn", "symbol": "KTN", "decimals": 18, "status": "unspecified"}]}
+{"index": "83800-83899", "entries": [{"id": 83868, "hex_id": "0x1479c", "name": "Xprotocol Sepolia", "short_name": "xprotocolsepolia", "symbol": "KICK", "decimals": 18, "status": "incubating"}, {"id": 83872, "hex_id": "0x147a0", "name": "ZEDXION", "short_name": "ZEDX", "symbol": "ZEDX", "decimals": 9, "status": "unspecified"}]}
