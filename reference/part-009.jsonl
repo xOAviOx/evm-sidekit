@@ -19,3 +19,4 @@
 {"index": "82400-82499", "entries": [{"id": 82459, "hex_id": "0x1421b", "name": "Smart Layer Network Testnet", "short_name": "tSLN", "symbol": "SU", "decimals": 18, "status": "unspecified"}]}
 {"index": "82600-82699", "entries": [{"id": 82614, "hex_id": "0x142b6", "name": "VEMP Horizon", "short_name": "vemp-horizon", "symbol": "VEMP", "decimals": 18, "status": "unspecified"}]}
 {"index": "82700-82799", "entries": [{"id": 82716, "hex_id": "0x1431c", "name": "Pylun Testnet", "short_name": "pylun", "symbol": "PYLUN", "decimals": 18, "status": "active"}]}
+{"index": "83100-83199", "entries": [{"id": 83144, "hex_id": "0x144c8", "name": "Xprotocol Testnet", "short_name": "xprotocoltestnet", "symbol": "KICK", "decimals": 18, "status": "unspecified"}]}
