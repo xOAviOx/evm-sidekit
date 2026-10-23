@@ -1,0 +1,15 @@
+# Inspect EIP 1559 caps using integer wei per gas
+
+[All projects](../README.md) · [Source](../tools/fees.py) · [Tests](../tests/test_fees.py)
+
+## `effective`
+
+Calculate the capped gas price for an eligible transaction.
+
+```sh
+python3 run.py fees effective '{"base":40,"tip":4,"cap":42,"gas":21000}'
+```
+
+```json
+42
+```

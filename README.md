@@ -36,3 +36,4 @@ when the commits were created.
 | [abi_text](guides/abi_text.md) | Encode the body of an ABI string without its offset |
 | [token_units](guides/token_units.md) | Render integer amounts with token decimals |
 | [wei](guides/wei.md) | Convert wei exactly without floating point |
+| [fees](guides/fees.md) | Inspect EIP 1559 caps using integer wei per gas |
