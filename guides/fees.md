@@ -13,3 +13,15 @@ python3 run.py fees effective '{"base":40,"tip":4,"cap":42,"gas":21000}'
 ```json
 42
 ```
+
+## `priority`
+
+Isolate the effective priority fee per gas.
+
+```sh
+python3 run.py fees priority '{"base":40,"tip":4,"cap":42,"gas":21000}'
+```
+
+```json
+2
+```
