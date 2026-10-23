@@ -8,3 +8,8 @@ def effective(data):
             "Expected 0<=data['tip']<=data['cap'] and 0<=data['base']<=data['cap']"
         )
     return min(data["cap"], data["base"] + data["tip"])
+
+
+def priority(data):
+    """Isolate the effective priority fee per gas."""
+    return effective(data) - data["base"]
