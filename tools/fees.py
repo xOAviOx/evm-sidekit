@@ -13,3 +13,8 @@ def effective(data):
 def priority(data):
     """Isolate the effective priority fee per gas."""
     return effective(data) - data["base"]
+
+
+def total(data):
+    """Compute execution fee in wei for supplied gas used."""
+    return effective(data) * data["gas"]
