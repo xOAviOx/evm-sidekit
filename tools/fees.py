@@ -1,0 +1,10 @@
+"""Inspect EIP 1559 caps using integer wei per gas."""
+
+
+def effective(data):
+    """Calculate the capped gas price for an eligible transaction."""
+    if not (0 <= data["tip"] <= data["cap"] and 0 <= data["base"] <= data["cap"]):
+        raise ValueError(
+            "Expected 0<=data['tip']<=data['cap'] and 0<=data['base']<=data['cap']"
+        )
+    return min(data["cap"], data["base"] + data["tip"])
