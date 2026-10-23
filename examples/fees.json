@@ -24,5 +24,18 @@
       "priority": 0,
       "total": 60000
     }
+  },
+  "effective-capped": {
+    "input": {
+      "base": 10,
+      "tip": 8,
+      "cap": 14,
+      "gas": 100
+    },
+    "output": {
+      "effective": 14,
+      "priority": 4,
+      "total": 1400
+    }
   }
 }
