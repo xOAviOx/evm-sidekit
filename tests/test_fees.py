@@ -11,3 +11,7 @@ class TestFees(unittest.TestCase):
     def test_priority(self):
         result = fees.priority({"base": 10, "tip": 3, "cap": 20, "gas": 100})
         self.assertEqual(result, 3)
+
+    def test_total(self):
+        result = fees.total({"base": 10, "tip": 3, "cap": 20, "gas": 100})
+        self.assertEqual(result, 1300)
