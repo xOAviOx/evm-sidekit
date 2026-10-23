@@ -25,3 +25,15 @@ python3 run.py fees priority '{"base":40,"tip":4,"cap":42,"gas":21000}'
 ```json
 2
 ```
+
+## `total`
+
+Compute execution fee in wei for supplied gas used.
+
+```sh
+python3 run.py fees total '{"base":40,"tip":4,"cap":42,"gas":21000}'
+```
+
+```json
+882000
+```
