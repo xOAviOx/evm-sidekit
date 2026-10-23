@@ -11,5 +11,18 @@
       "priority": 2,
       "total": 42000
     }
+  },
+  "effective-zero-tip": {
+    "input": {
+      "base": 5,
+      "tip": 0,
+      "cap": 6,
+      "gas": 12000
+    },
+    "output": {
+      "effective": 5,
+      "priority": 0,
+      "total": 60000
+    }
   }
 }
