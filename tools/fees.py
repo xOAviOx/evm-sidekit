@@ -29,3 +29,8 @@ def burn(data):
 def reward(data):
     """Calculate the priority portion in wei."""
     return priority(data) * data["gas"]
+
+
+def headroom(data):
+    """Measure unused cap per unit of gas."""
+    return data["cap"] - effective(data)
