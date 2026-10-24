@@ -49,3 +49,15 @@ python3 run.py fees burn '{"base":20,"tip":3,"cap":22,"gas":12000}'
 ```json
 240000
 ```
+
+## `reward`
+
+Calculate the priority portion in wei.
+
+```sh
+python3 run.py fees reward '{"base":20,"tip":3,"cap":22,"gas":12000}'
+```
+
+```json
+24000
+```
