@@ -37,5 +37,18 @@
       "priority": 4,
       "total": 1400
     }
+  },
+  "burn-zero-base": {
+    "input": {
+      "base": 0,
+      "tip": 2,
+      "cap": 5,
+      "gas": 21000
+    },
+    "output": {
+      "burn": 0,
+      "reward": 42000,
+      "headroom": 3
+    }
   }
 }
