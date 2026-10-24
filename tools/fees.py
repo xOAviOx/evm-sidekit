@@ -24,3 +24,8 @@ def burn(data):
     """Calculate the base fee portion in wei."""
     effective(data)
     return data["base"] * data["gas"]
+
+
+def reward(data):
+    """Calculate the priority portion in wei."""
+    return priority(data) * data["gas"]
