@@ -39,3 +39,4 @@
 {"index": "88900-88999", "entries": [{"id": 88991, "hex_id": "0x15b9f", "name": "Otckas Testnet", "short_name": "okas-testnet", "symbol": "OKAS", "decimals": 18, "status": "unspecified"}]}
 {"index": "89000-89099", "entries": [{"id": 89001, "hex_id": "0x15ba9", "name": "INSAN", "short_name": "insan", "symbol": "INSAN", "decimals": 18, "status": "deprecated"}]}
 {"index": "90000-90099", "entries": [{"id": 90001, "hex_id": "0x15f91", "name": "Pundi AIFX Omnilayer Testnet", "short_name": "dhobyghaut", "symbol": "PUNDAI", "decimals": 18, "status": "unspecified"}, {"id": 90002, "hex_id": "0x15f92", "name": "UBIT SMARTCHAIN MAINNET", "short_name": "UBITSCAN", "symbol": "USC", "decimals": 18, "status": "unspecified"}]}
+{"index": "90200-90299", "entries": [{"id": 90210, "hex_id": "0x16062", "name": "Beverly Hills", "short_name": "bvhl", "symbol": "BVE", "decimals": 18, "status": "incubating"}]}
