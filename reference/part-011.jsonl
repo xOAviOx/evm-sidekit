@@ -29,3 +29,4 @@
 {"index": "175200-175299", "entries": [{"id": 175200, "hex_id": "0x2ac60", "name": "Lit Chain Mainnet", "short_name": "lit", "symbol": "LITKEY", "decimals": 18, "status": "unspecified"}]}
 {"index": "177100-177199", "entries": [{"id": 177155, "hex_id": "0x2b403", "name": "mfenx", "short_name": "mfenx", "symbol": "JULIAN", "decimals": 18, "status": "deprecated"}]}
 {"index": "179100-179199", "entries": [{"id": 179170, "hex_id": "0x2bbe2", "name": "Transparency Solution", "short_name": "clts", "symbol": "CLT", "decimals": 18, "status": "unspecified"}]}
+{"index": "181200-181299", "entries": [{"id": 181228, "hex_id": "0x2c3ec", "name": "HPP Sepolia Testnet", "short_name": "hpp-sepolia", "symbol": "ETH", "decimals": 18, "status": "unspecified"}]}
