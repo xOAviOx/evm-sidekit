@@ -1,3 +1,4 @@
 {"index": "128100-128199", "entries": [{"id": 128123, "hex_id": "0x1f47b", "name": "Etherlink Ghostnet Testnet", "short_name": "etlt", "symbol": "XTZ", "decimals": 18, "status": "deprecated"}]}
 {"index": "129300-129399", "entries": [{"id": 129399, "hex_id": "0x1f977", "name": "Tatara Testnet", "short_name": "Tatara", "symbol": "ETH", "decimals": 18, "status": "unspecified"}]}
 {"index": "130500-130599", "entries": [{"id": 130526, "hex_id": "0x1fdde", "name": "RPHX Mainnet", "short_name": "rphx", "symbol": "RPHX", "decimals": 18, "status": "unspecified"}]}
+{"index": "131000-131099", "entries": [{"id": 131071, "hex_id": "0x1ffff", "name": "Mersennet Testnet", "short_name": "mrsnt", "symbol": "MRSN", "decimals": 18, "status": "unspecified"}]}
