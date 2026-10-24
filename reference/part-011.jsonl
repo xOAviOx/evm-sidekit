@@ -16,3 +16,4 @@
 {"index": "153100-153199", "entries": [{"id": 153153, "hex_id": "0x25641", "name": "Odyssey Chain Mainnet", "short_name": "Odyssey", "symbol": "DIONE", "decimals": 18, "status": "unspecified"}]}
 {"index": "153800-153899", "entries": [{"id": 153871, "hex_id": "0x2590f", "name": "Orqus Testnet", "short_name": "orqus-testnet", "symbol": "USD", "decimals": 18, "status": "unspecified"}]}
 {"index": "158200-158299", "entries": [{"id": 158245, "hex_id": "0x26a25", "name": "CryptoX", "short_name": "cryptox", "symbol": "XCOIN", "decimals": 18, "status": "unspecified"}]}
+{"index": "158300-158399", "entries": [{"id": 158345, "hex_id": "0x26a89", "name": "XCOIN", "short_name": "xcoin", "symbol": "XCOIN", "decimals": 18, "status": "unspecified"}]}
