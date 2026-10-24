@@ -5,3 +5,4 @@
 {"index": "131300-131399", "entries": [{"id": 131313, "hex_id": "0x200f1", "name": "Odyssey Chain (Testnet)", "short_name": "DIONE", "symbol": "DIONE", "decimals": 18, "status": "unspecified"}]}
 {"index": "131400-131499", "entries": [{"id": 131419, "hex_id": "0x2015b", "name": "ETND Chain Mainnets", "short_name": "ETND", "symbol": "ETND", "decimals": 18, "status": "unspecified"}]}
 {"index": "132900-132999", "entries": [{"id": 132902, "hex_id": "0x20726", "name": "Form Testnet", "short_name": "formtestnet", "symbol": "ETH", "decimals": 18, "status": "unspecified"}]}
+{"index": "138500-138599", "entries": [{"id": 138565, "hex_id": "0x21d45", "name": "ValueChain Testnet", "short_name": "valuechain-testnet", "symbol": "SOSO", "decimals": 18, "status": "unspecified"}]}
