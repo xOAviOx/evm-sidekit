@@ -41,3 +41,4 @@
 {"index": "90000-90099", "entries": [{"id": 90001, "hex_id": "0x15f91", "name": "Pundi AIFX Omnilayer Testnet", "short_name": "dhobyghaut", "symbol": "PUNDAI", "decimals": 18, "status": "unspecified"}, {"id": 90002, "hex_id": "0x15f92", "name": "UBIT SMARTCHAIN MAINNET", "short_name": "UBITSCAN", "symbol": "USC", "decimals": 18, "status": "unspecified"}]}
 {"index": "90200-90299", "entries": [{"id": 90210, "hex_id": "0x16062", "name": "Beverly Hills", "short_name": "bvhl", "symbol": "BVE", "decimals": 18, "status": "incubating"}]}
 {"index": "90300-90399", "entries": [{"id": 90354, "hex_id": "0x160f2", "name": "Camp Testnet", "short_name": "camp", "symbol": "ETH", "decimals": 18, "status": "unspecified"}]}
+{"index": "90900-90999", "entries": [{"id": 90909, "hex_id": "0x1631d", "name": "QuantumBit", "short_name": "qb", "symbol": "QB", "decimals": 18, "status": "unspecified"}]}
