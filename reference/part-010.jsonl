@@ -38,3 +38,4 @@
 {"index": "111400-111499", "entries": [{"id": 111451, "hex_id": "0x1b35b", "name": "eGold Chain Testnet", "short_name": "egoldchaint", "symbol": "XAU", "decimals": 18, "status": "unspecified"}]}
 {"index": "112300-112399", "entries": [{"id": 112358, "hex_id": "0x1b6e6", "name": "Metachain One Mainnet", "short_name": "metao", "symbol": "METAO", "decimals": 18, "status": "unspecified"}]}
 {"index": "119100-119199", "entries": [{"id": 119139, "hex_id": "0x1d163", "name": "MetaDAP Enterprise Testnet", "short_name": "MetaDAP-T", "symbol": "DAP", "decimals": 18, "status": "unspecified"}]}
+{"index": "120800-120899", "entries": [{"id": 120893, "hex_id": "0x1d83d", "name": "Sova Sepolia Testnet", "short_name": "sovasep", "symbol": "ETH", "decimals": 18, "status": "unspecified"}]}
