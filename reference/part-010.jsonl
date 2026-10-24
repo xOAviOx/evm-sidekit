@@ -30,3 +30,4 @@
 {"index": "104500-104599", "entries": [{"id": 104566, "hex_id": "0x19876", "name": "KaspaClassic Mainnet", "short_name": "cas", "symbol": "CAS", "decimals": 18, "status": "unspecified"}]}
 {"index": "105100-105199", "entries": [{"id": 105105, "hex_id": "0x19a91", "name": "Xertra Mainnet", "short_name": "xertra", "symbol": "STRAX", "decimals": 18, "status": "unspecified"}]}
 {"index": "105300-105399", "entries": [{"id": 105363, "hex_id": "0x19b93", "name": "Lumoz Chain Testnet", "short_name": "Lumoz-Chain-Testnet", "symbol": "MOZ", "decimals": 18, "status": "unspecified"}]}
+{"index": "108800-108899", "entries": [{"id": 108801, "hex_id": "0x1a901", "name": "BROChain Mainnet", "short_name": "bro", "symbol": "BRO", "decimals": 18, "status": "unspecified"}]}
