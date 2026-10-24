@@ -47,3 +47,4 @@
 {"index": "91300-91399", "entries": [{"id": 91342, "hex_id": "0x164ce", "name": "GIWA Sepolia Testnet", "short_name": "giwasepolia", "symbol": "ETH", "decimals": 18, "status": "unspecified"}]}
 {"index": "91700-91799", "entries": [{"id": 91715, "hex_id": "0x16643", "name": "Combo Testnet", "short_name": "combo-testnet", "symbol": "tcBNB", "decimals": 18, "status": "unspecified"}]}
 {"index": "92000-92099", "entries": [{"id": 92001, "hex_id": "0x16761", "name": "Lambda Testnet", "short_name": "lambda-testnet", "symbol": "LAMB", "decimals": 18, "status": "unspecified"}]}
+{"index": "92200-92299", "entries": [{"id": 92278, "hex_id": "0x16876", "name": "Miracle Chain", "short_name": "MIRACLE", "symbol": "MPT", "decimals": 18, "status": "unspecified"}]}
