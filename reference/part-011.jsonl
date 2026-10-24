@@ -9,3 +9,4 @@
 {"index": "139400-139499", "entries": [{"id": 139420, "hex_id": "0x2209c", "name": "Midpoint Cross Testnet", "short_name": "midxt", "symbol": "tMIDX", "decimals": 18, "status": "unspecified"}]}
 {"index": "140500-140599", "entries": [{"id": 140586, "hex_id": "0x2252a", "name": "BEXChain", "short_name": "bexchain", "symbol": "BEX", "decimals": 18, "status": "unspecified"}]}
 {"index": "141300-141399", "entries": [{"id": 141319, "hex_id": "0x22807", "name": "MagApe Testnet", "short_name": "mag", "symbol": "MAG", "decimals": 18, "status": "unspecified"}]}
+{"index": "141400-141499", "entries": [{"id": 141421, "hex_id": "0x2286d", "name": "Lattice Testnet", "short_name": "lattice-testnet", "symbol": "USDC.m", "decimals": 6, "status": "incubating"}, {"id": 141491, "hex_id": "0x228b3", "name": "Bitharvest Chain Testnet", "short_name": "BitharvestTestnet", "symbol": "BTH", "decimals": 18, "status": "unspecified"}]}
