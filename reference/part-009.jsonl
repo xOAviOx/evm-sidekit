@@ -46,3 +46,4 @@
 {"index": "91100-91199", "entries": [{"id": 91111, "hex_id": "0x163e7", "name": "Henez Chain Mainnet", "short_name": "henez", "symbol": "ETH", "decimals": 18, "status": "unspecified"}, {"id": 91120, "hex_id": "0x163f0", "name": "MetaDAP Enterprise Mainnet", "short_name": "MetaDAP", "symbol": "DAP", "decimals": 18, "status": "unspecified"}]}
 {"index": "91300-91399", "entries": [{"id": 91342, "hex_id": "0x164ce", "name": "GIWA Sepolia Testnet", "short_name": "giwasepolia", "symbol": "ETH", "decimals": 18, "status": "unspecified"}]}
 {"index": "91700-91799", "entries": [{"id": 91715, "hex_id": "0x16643", "name": "Combo Testnet", "short_name": "combo-testnet", "symbol": "tcBNB", "decimals": 18, "status": "unspecified"}]}
+{"index": "92000-92099", "entries": [{"id": 92001, "hex_id": "0x16761", "name": "Lambda Testnet", "short_name": "lambda-testnet", "symbol": "LAMB", "decimals": 18, "status": "unspecified"}]}
