@@ -34,3 +34,4 @@
 {"index": "88200-88299", "entries": [{"id": 88288, "hex_id": "0x158e0", "name": "Memento Testnet", "short_name": "memento-sepolia", "symbol": "ETH", "decimals": 18, "status": "unspecified"}]}
 {"index": "88500-88599", "entries": [{"id": 88559, "hex_id": "0x159ef", "name": "InoAi", "short_name": "INO", "symbol": "INO", "decimals": 18, "status": "unspecified"}]}
 {"index": "88600-88699", "entries": [{"id": 88688, "hex_id": "0x15a70", "name": "Cycle Network Mainnet Frigate", "short_name": "cyclef", "symbol": "ETH", "decimals": 18, "status": "unspecified"}]}
+{"index": "88700-88799", "entries": [{"id": 88788, "hex_id": "0x15ad4", "name": "PropTech Mainnet", "short_name": "ptek", "symbol": "PTEK", "decimals": 18, "status": "unspecified"}]}
