@@ -35,3 +35,4 @@
 {"index": "110100-110199", "entries": [{"id": 110110, "hex_id": "0x1ae1e", "name": "Mars Credit", "short_name": "mars", "symbol": "MARS", "decimals": 18, "status": "unspecified"}]}
 {"index": "111000-111099", "entries": [{"id": 111000, "hex_id": "0x1b198", "name": "Siberium Test Network", "short_name": "testsbr", "symbol": "SIBR", "decimals": 18, "status": "unspecified"}]}
 {"index": "111100-111199", "entries": [{"id": 111111, "hex_id": "0x1b207", "name": "Siberium Network", "short_name": "sbr", "symbol": "SIBR", "decimals": 18, "status": "unspecified"}, {"id": 111188, "hex_id": "0x1b254", "name": "re.al", "short_name": "re-al", "symbol": "reETH", "decimals": 18, "status": "unspecified"}]}
+{"index": "111400-111499", "entries": [{"id": 111451, "hex_id": "0x1b35b", "name": "eGold Chain Testnet", "short_name": "egoldchaint", "symbol": "XAU", "decimals": 18, "status": "unspecified"}]}
