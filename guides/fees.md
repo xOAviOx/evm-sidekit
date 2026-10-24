@@ -61,3 +61,15 @@ python3 run.py fees reward '{"base":20,"tip":3,"cap":22,"gas":12000}'
 ```json
 24000
 ```
+
+## `headroom`
+
+Measure unused cap per unit of gas.
+
+```sh
+python3 run.py fees headroom '{"base":20,"tip":3,"cap":22,"gas":12000}'
+```
+
+```json
+0
+```
