@@ -43,3 +43,4 @@
 {"index": "121500-121599", "entries": [{"id": 121525, "hex_id": "0x1dab5", "name": "Ethernova Mainnet", "short_name": "ethnova", "symbol": "NOVA", "decimals": 18, "status": "unspecified"}]}
 {"index": "122600-122699", "entries": [{"id": 122605, "hex_id": "0x1deed", "name": "SWSS Chain", "short_name": "swss", "symbol": "SWSS", "decimals": 18, "status": "unspecified"}]}
 {"index": "122700-122799", "entries": [{"id": 122766, "hex_id": "0x1df8e", "name": "ACE Chain Testnet", "short_name": "acechain-testnet", "symbol": "ACE", "decimals": 9, "status": "unspecified"}, {"id": 122776, "hex_id": "0x1df98", "name": "ACE Chain", "short_name": "acechain", "symbol": "ACE", "decimals": 9, "status": "incubating"}]}
+{"index": "123300-123399", "entries": [{"id": 123321, "hex_id": "0x1e1b9", "name": "Gemchain", "short_name": "gemchain", "symbol": "GEM", "decimals": 18, "status": "unspecified"}]}
