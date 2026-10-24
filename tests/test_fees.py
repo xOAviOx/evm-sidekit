@@ -23,3 +23,7 @@ class TestFees(unittest.TestCase):
     def test_reward(self):
         result = fees.reward({"base": 7, "tip": 4, "cap": 10, "gas": 50})
         self.assertEqual(result, 150)
+
+    def test_headroom(self):
+        result = fees.headroom({"base": 7, "tip": 4, "cap": 10, "gas": 50})
+        self.assertEqual(result, 0)
