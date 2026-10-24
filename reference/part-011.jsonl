@@ -13,3 +13,4 @@
 {"index": "142800-142899", "entries": [{"id": 142857, "hex_id": "0x22e09", "name": "ICPlaza Mainnet", "short_name": "ICPlaza", "symbol": "ict", "decimals": 18, "status": "unspecified"}]}
 {"index": "151100-151199", "entries": [{"id": 151122, "hex_id": "0x24e52", "name": "Intain Markets Mainnet", "short_name": "ima", "symbol": "IMNT", "decimals": 18, "status": "unspecified"}]}
 {"index": "153000-153099", "entries": [{"id": 153043, "hex_id": "0x255d3", "name": "WheatCoin Mainnet", "short_name": "wheat", "symbol": "WHEAT", "decimals": 18, "status": "unspecified"}]}
+{"index": "153100-153199", "entries": [{"id": 153153, "hex_id": "0x25641", "name": "Odyssey Chain Mainnet", "short_name": "Odyssey", "symbol": "DIONE", "decimals": 18, "status": "unspecified"}]}
