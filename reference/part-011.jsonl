@@ -37,3 +37,4 @@
 {"index": "191900-191999", "entries": [{"id": 191919, "hex_id": "0x2edaf", "name": "Altblockscan Mainnet", "short_name": "altb", "symbol": "ALTB", "decimals": 18, "status": "unspecified"}]}
 {"index": "192900-192999", "entries": [{"id": 192940, "hex_id": "0x2f1ac", "name": "Mind Network Testnet", "short_name": "fhet", "symbol": "ETH", "decimals": 18, "status": "unspecified"}]}
 {"index": "193900-193999", "entries": [{"id": 193939, "hex_id": "0x2f593", "name": "R0AR Chain", "short_name": "R0AR-Chain", "symbol": "ETH", "decimals": 18, "status": "unspecified"}]}
+{"index": "197100-197199", "entries": [{"id": 197197, "hex_id": "0x3024d", "name": "Alchemy L2", "short_name": "alchemy", "symbol": "ETH", "decimals": 18, "status": "incubating"}, {"id": 197198, "hex_id": "0x3024e", "name": "Alchemy L2 Devnet", "short_name": "alchemy-devnet", "symbol": "ETH", "decimals": 18, "status": "incubating"}]}
