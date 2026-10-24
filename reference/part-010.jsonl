@@ -46,3 +46,4 @@
 {"index": "123300-123399", "entries": [{"id": 123321, "hex_id": "0x1e1b9", "name": "Gemchain", "short_name": "gemchain", "symbol": "GEM", "decimals": 18, "status": "unspecified"}]}
 {"index": "123400-123499", "entries": [{"id": 123456, "hex_id": "0x1e240", "name": "ADIL Devnet", "short_name": "dadil", "symbol": "ADIL", "decimals": 18, "status": "unspecified"}]}
 {"index": "124800-124899", "entries": [{"id": 124832, "hex_id": "0x1e7a0", "name": "Mitosis Testnet", "short_name": "mitosis-testnet", "symbol": "MITO", "decimals": 18, "status": "unspecified"}]}
+{"index": "127000-127099", "entries": [{"id": 127001, "hex_id": "0x1f019", "name": "Gravity", "short_name": "grav", "symbol": "G", "decimals": 18, "status": "unspecified"}]}
