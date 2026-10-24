@@ -7,3 +7,4 @@
 {"index": "132900-132999", "entries": [{"id": 132902, "hex_id": "0x20726", "name": "Form Testnet", "short_name": "formtestnet", "symbol": "ETH", "decimals": 18, "status": "unspecified"}]}
 {"index": "138500-138599", "entries": [{"id": 138565, "hex_id": "0x21d45", "name": "ValueChain Testnet", "short_name": "valuechain-testnet", "symbol": "SOSO", "decimals": 18, "status": "unspecified"}]}
 {"index": "139400-139499", "entries": [{"id": 139420, "hex_id": "0x2209c", "name": "Midpoint Cross Testnet", "short_name": "midxt", "symbol": "tMIDX", "decimals": 18, "status": "unspecified"}]}
+{"index": "140500-140599", "entries": [{"id": 140586, "hex_id": "0x2252a", "name": "BEXChain", "short_name": "bexchain", "symbol": "BEX", "decimals": 18, "status": "unspecified"}]}
