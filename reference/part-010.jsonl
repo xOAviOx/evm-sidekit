@@ -3,3 +3,4 @@
 {"index": "93500-93599", "entries": [{"id": 93572, "hex_id": "0x16d84", "name": "LiquidLayer Testnet", "short_name": "tLILA", "symbol": "LILA", "decimals": 18, "status": "unspecified"}]}
 {"index": "93700-93799", "entries": [{"id": 93747, "hex_id": "0x16e33", "name": "StratoVM Testnet", "short_name": "stratovm", "symbol": "SVM", "decimals": 18, "status": "unspecified"}]}
 {"index": "94500-94599", "entries": [{"id": 94524, "hex_id": "0x1713c", "name": "XCHAIN", "short_name": "xc", "symbol": "ETH", "decimals": 18, "status": "unspecified"}]}
+{"index": "95400-95499", "entries": [{"id": 95432, "hex_id": "0x174c8", "name": "SRICHAIN", "short_name": "sriscan", "symbol": "SRIX", "decimals": 18, "status": "unspecified"}]}
