@@ -34,3 +34,4 @@
 {"index": "188800-188899", "entries": [{"id": 188881, "hex_id": "0x2e1d1", "name": "Condor Test Network", "short_name": "condor", "symbol": "CONDOR", "decimals": 18, "status": "unspecified"}]}
 {"index": "190200-190299", "entries": [{"id": 190277, "hex_id": "0x2e745", "name": "Phase Fabric Testnet", "short_name": "phase-fabric", "symbol": "tPHASE", "decimals": 18, "status": "incubating"}]}
 {"index": "190400-190499", "entries": [{"id": 190415, "hex_id": "0x2e7cf", "name": "HPP Mainnet", "short_name": "hpp-mainnet", "symbol": "ETH", "decimals": 18, "status": "unspecified"}]}
+{"index": "191900-191999", "entries": [{"id": 191919, "hex_id": "0x2edaf", "name": "Altblockscan Mainnet", "short_name": "altb", "symbol": "ALTB", "decimals": 18, "status": "unspecified"}]}
