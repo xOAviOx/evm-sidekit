@@ -28,3 +28,4 @@
 {"index": "103000-103099", "entries": [{"id": 103090, "hex_id": "0x192b2", "name": "Crystaleum", "short_name": "CRFI", "symbol": "\u25c8", "decimals": 18, "status": "unspecified"}]}
 {"index": "103400-103499", "entries": [{"id": 103454, "hex_id": "0x1941e", "name": "Masa Testnet", "short_name": "masatest", "symbol": "MASA", "decimals": 18, "status": "unspecified"}]}
 {"index": "104500-104599", "entries": [{"id": 104566, "hex_id": "0x19876", "name": "KaspaClassic Mainnet", "short_name": "cas", "symbol": "CAS", "decimals": 18, "status": "unspecified"}]}
+{"index": "105100-105199", "entries": [{"id": 105105, "hex_id": "0x19a91", "name": "Xertra Mainnet", "short_name": "xertra", "symbol": "STRAX", "decimals": 18, "status": "unspecified"}]}
