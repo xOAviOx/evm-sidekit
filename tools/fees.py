@@ -18,3 +18,9 @@ def priority(data):
 def total(data):
     """Compute execution fee in wei for supplied gas used."""
     return effective(data) * data["gas"]
+
+
+def burn(data):
+    """Calculate the base fee portion in wei."""
+    effective(data)
+    return data["base"] * data["gas"]
