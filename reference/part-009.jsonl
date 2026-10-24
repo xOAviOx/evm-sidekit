@@ -44,3 +44,4 @@
 {"index": "90900-90999", "entries": [{"id": 90909, "hex_id": "0x1631d", "name": "QuantumBit", "short_name": "qb", "symbol": "QB", "decimals": 18, "status": "unspecified"}]}
 {"index": "91000-91099", "entries": [{"id": 91002, "hex_id": "0x1637a", "name": "Nautilus Trition Chain", "short_name": "NAUT", "symbol": "tZBC", "decimals": 18, "status": "unspecified"}]}
 {"index": "91100-91199", "entries": [{"id": 91111, "hex_id": "0x163e7", "name": "Henez Chain Mainnet", "short_name": "henez", "symbol": "ETH", "decimals": 18, "status": "unspecified"}, {"id": 91120, "hex_id": "0x163f0", "name": "MetaDAP Enterprise Mainnet", "short_name": "MetaDAP", "symbol": "DAP", "decimals": 18, "status": "unspecified"}]}
+{"index": "91300-91399", "entries": [{"id": 91342, "hex_id": "0x164ce", "name": "GIWA Sepolia Testnet", "short_name": "giwasepolia", "symbol": "ETH", "decimals": 18, "status": "unspecified"}]}
