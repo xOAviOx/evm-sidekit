@@ -36,3 +36,4 @@
 {"index": "190400-190499", "entries": [{"id": 190415, "hex_id": "0x2e7cf", "name": "HPP Mainnet", "short_name": "hpp-mainnet", "symbol": "ETH", "decimals": 18, "status": "unspecified"}]}
 {"index": "191900-191999", "entries": [{"id": 191919, "hex_id": "0x2edaf", "name": "Altblockscan Mainnet", "short_name": "altb", "symbol": "ALTB", "decimals": 18, "status": "unspecified"}]}
 {"index": "192900-192999", "entries": [{"id": 192940, "hex_id": "0x2f1ac", "name": "Mind Network Testnet", "short_name": "fhet", "symbol": "ETH", "decimals": 18, "status": "unspecified"}]}
+{"index": "193900-193999", "entries": [{"id": 193939, "hex_id": "0x2f593", "name": "R0AR Chain", "short_name": "R0AR-Chain", "symbol": "ETH", "decimals": 18, "status": "unspecified"}]}
