@@ -19,3 +19,7 @@ class TestFees(unittest.TestCase):
     def test_burn(self):
         result = fees.burn({"base": 7, "tip": 4, "cap": 10, "gas": 50})
         self.assertEqual(result, 350)
+
+    def test_reward(self):
+        result = fees.reward({"base": 7, "tip": 4, "cap": 10, "gas": 50})
+        self.assertEqual(result, 150)
