@@ -45,3 +45,4 @@
 {"index": "122700-122799", "entries": [{"id": 122766, "hex_id": "0x1df8e", "name": "ACE Chain Testnet", "short_name": "acechain-testnet", "symbol": "ACE", "decimals": 9, "status": "unspecified"}, {"id": 122776, "hex_id": "0x1df98", "name": "ACE Chain", "short_name": "acechain", "symbol": "ACE", "decimals": 9, "status": "incubating"}]}
 {"index": "123300-123399", "entries": [{"id": 123321, "hex_id": "0x1e1b9", "name": "Gemchain", "short_name": "gemchain", "symbol": "GEM", "decimals": 18, "status": "unspecified"}]}
 {"index": "123400-123499", "entries": [{"id": 123456, "hex_id": "0x1e240", "name": "ADIL Devnet", "short_name": "dadil", "symbol": "ADIL", "decimals": 18, "status": "unspecified"}]}
+{"index": "124800-124899", "entries": [{"id": 124832, "hex_id": "0x1e7a0", "name": "Mitosis Testnet", "short_name": "mitosis-testnet", "symbol": "MITO", "decimals": 18, "status": "unspecified"}]}
