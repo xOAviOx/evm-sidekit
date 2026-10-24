@@ -19,3 +19,4 @@
 {"index": "158300-158399", "entries": [{"id": 158345, "hex_id": "0x26a89", "name": "XCOIN", "short_name": "xcoin", "symbol": "XCOIN", "decimals": 18, "status": "unspecified"}]}
 {"index": "161200-161299", "entries": [{"id": 161201, "hex_id": "0x275b1", "name": "OpenLedger Testnet", "short_name": "openledgertest", "symbol": "OPN", "decimals": 18, "status": "unspecified"}, {"id": 161212, "hex_id": "0x275bc", "name": "PlayFi Mainnet", "short_name": "playfi", "symbol": "PLAY", "decimals": 18, "status": "incubating"}]}
 {"index": "161800-161899", "entries": [{"id": 161803, "hex_id": "0x2780b", "name": "Eventum Mainnet", "short_name": "Eventum", "symbol": "ETH", "decimals": 18, "status": "unspecified"}]}
+{"index": "164600-164699", "entries": [{"id": 164632, "hex_id": "0x28318", "name": "16ane Sepolia Testnet", "short_name": "16ane-sep", "symbol": "ETH", "decimals": 18, "status": "incubating"}]}
