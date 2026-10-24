@@ -30,3 +30,4 @@
 {"index": "177100-177199", "entries": [{"id": 177155, "hex_id": "0x2b403", "name": "mfenx", "short_name": "mfenx", "symbol": "JULIAN", "decimals": 18, "status": "deprecated"}]}
 {"index": "179100-179199", "entries": [{"id": 179170, "hex_id": "0x2bbe2", "name": "Transparency Solution", "short_name": "clts", "symbol": "CLT", "decimals": 18, "status": "unspecified"}]}
 {"index": "181200-181299", "entries": [{"id": 181228, "hex_id": "0x2c3ec", "name": "HPP Sepolia Testnet", "short_name": "hpp-sepolia", "symbol": "ETH", "decimals": 18, "status": "unspecified"}]}
+{"index": "188700-188799", "entries": [{"id": 188710, "hex_id": "0x2e126", "name": "Bitica Chain Mainnet", "short_name": "bdcc", "symbol": "BDCC", "decimals": 18, "status": "unspecified"}]}
