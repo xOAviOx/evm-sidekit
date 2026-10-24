@@ -37,3 +37,15 @@ python3 run.py fees total '{"base":40,"tip":4,"cap":42,"gas":21000}'
 ```json
 882000
 ```
+
+## `burn`
+
+Calculate the base fee portion in wei.
+
+```sh
+python3 run.py fees burn '{"base":20,"tip":3,"cap":22,"gas":12000}'
+```
+
+```json
+240000
+```
