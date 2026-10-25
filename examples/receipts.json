@@ -1,0 +1,15 @@
+{
+  "revert": {
+    "input": {
+      "status": "0x0",
+      "effectiveGasPrice": "0x4",
+      "gasUsed": "0x32",
+      "logs": []
+    },
+    "output": {
+      "success": false,
+      "execution": 200,
+      "emitters": []
+    }
+  }
+}
