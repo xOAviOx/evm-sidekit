@@ -37,3 +37,4 @@ when the commits were created.
 | [token_units](guides/token_units.md) | Render integer amounts with token decimals |
 | [wei](guides/wei.md) | Convert wei exactly without floating point |
 | [fees](guides/fees.md) | Inspect EIP 1559 caps using integer wei per gas |
+| [receipts](guides/receipts.md) | Summarize RPC transaction receipts |
