@@ -1,0 +1,16 @@
+import unittest
+
+from tools import receipts
+
+
+class TestReceipts(unittest.TestCase):
+    def test_success(self):
+        result = receipts.success(
+            {
+                "status": "0x1",
+                "gasUsed": "0x20",
+                "effectiveGasPrice": "0xa",
+                "logs": [{"address": "A"}],
+            }
+        )
+        self.assertEqual(result, True)
