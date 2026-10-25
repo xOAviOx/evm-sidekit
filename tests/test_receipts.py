@@ -25,3 +25,14 @@ class TestReceipts(unittest.TestCase):
             }
         )
         self.assertEqual(result, 320)
+
+    def test_emitters(self):
+        result = receipts.emitters(
+            {
+                "status": "0x1",
+                "gasUsed": "0x20",
+                "effectiveGasPrice": "0xa",
+                "logs": [{"address": "A"}],
+            }
+        )
+        self.assertEqual(result, ["a"])
