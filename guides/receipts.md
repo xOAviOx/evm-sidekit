@@ -25,3 +25,15 @@ python3 run.py receipts execution '{"status":"0x0","gasUsed":"0x10","effectiveGa
 ```json
 80
 ```
+
+## `emitters`
+
+List distinct log emitters in order.
+
+```sh
+python3 run.py receipts emitters '{"status":"0x0","gasUsed":"0x10","effectiveGasPrice":"0x5","logs":[]}'
+```
+
+```json
+[]
+```
