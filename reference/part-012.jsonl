@@ -36,3 +36,4 @@
 {"index": "252500-252599", "entries": [{"id": 252525, "hex_id": "0x3da6d", "name": "CELESTIUM Network Testnet", "short_name": "tclt", "symbol": "tCLT", "decimals": 18, "status": "unspecified"}]}
 {"index": "256200-256299", "entries": [{"id": 256256, "hex_id": "0x3e900", "name": "CMP-Mainnet", "short_name": "cmp-mainnet", "symbol": "CMP", "decimals": 18, "status": "unspecified"}]}
 {"index": "258400-258499", "entries": [{"id": 258432, "hex_id": "0x3f180", "name": "Althea L1 Mainnet", "short_name": "ALTHEA", "symbol": "ALTHEA", "decimals": 18, "status": "unspecified"}]}
+{"index": "262100-262199", "entries": [{"id": 262144, "hex_id": "0x40000", "name": "MPCQ Mainnet", "short_name": "mpcq", "symbol": "MPCQ", "decimals": 18, "status": "unspecified"}]}
