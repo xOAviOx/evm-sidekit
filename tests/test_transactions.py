@@ -12,3 +12,12 @@ class TestTransactions(unittest.TestCase):
             ]
         )
         self.assertEqual(result, [0])
+
+    def test_senders(self):
+        result = transactions.senders(
+            [
+                {"from": "0xab", "to": None, "value": "0x2"},
+                {"from": "0xab", "to": "0xcd", "value": "0x4"},
+            ]
+        )
+        self.assertEqual(result, {"0xab": 2})
