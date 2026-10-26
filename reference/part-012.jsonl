@@ -13,3 +13,4 @@
 {"index": "220300-220399", "entries": [{"id": 220315, "hex_id": "0x35c9b", "name": "Mas Mainnet", "short_name": "mas", "symbol": "MAS", "decimals": 18, "status": "unspecified"}]}
 {"index": "221200-221299", "entries": [{"id": 221230, "hex_id": "0x3602e", "name": "Reapchain Mainnet", "short_name": "reap", "symbol": "REAP", "decimals": 18, "status": "unspecified"}, {"id": 221231, "hex_id": "0x3602f", "name": "Reapchain Testnet", "short_name": "reap-testnet", "symbol": "tREAP", "decimals": 18, "status": "unspecified"}]}
 {"index": "221900-221999", "entries": [{"id": 221978, "hex_id": "0x3631a", "name": "MANORA", "short_name": "mnr", "symbol": "MNR", "decimals": 18, "status": "unspecified"}]}
+{"index": "222200-222299", "entries": [{"id": 222222, "hex_id": "0x3640e", "name": "Hydration", "short_name": "hdx", "symbol": "WETH", "decimals": 18, "status": "unspecified"}]}
