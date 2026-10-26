@@ -42,3 +42,4 @@
 {"index": "271200-271299", "entries": [{"id": 271271, "hex_id": "0x423a7", "name": "EgonCoin Testnet", "short_name": "EGONt", "symbol": "EGON", "decimals": 18, "status": "unspecified"}]}
 {"index": "271800-271899", "entries": [{"id": 271828, "hex_id": "0x425d4", "name": "Datachain Rope", "short_name": "datachain", "symbol": "FAT", "decimals": 18, "status": "unspecified"}, {"id": 271829, "hex_id": "0x425d5", "name": "Datachain Rope Testnet", "short_name": "rope-testnet", "symbol": "FAT", "decimals": 18, "status": "unspecified"}]}
 {"index": "272200-272299", "entries": [{"id": 272247, "hex_id": "0x42777", "name": "Nxy Area 51", "short_name": "nxytest", "symbol": "NXY", "decimals": 18, "status": "unspecified"}]}
+{"index": "272500-272599", "entries": [{"id": 272520, "hex_id": "0x42888", "name": "Nxy Oasis", "short_name": "nxy", "symbol": "NXY", "decimals": 18, "status": "unspecified"}]}
