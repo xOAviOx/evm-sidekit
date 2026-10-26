@@ -28,3 +28,4 @@
 {"index": "240500-240599", "entries": [{"id": 240515, "hex_id": "0x3ab83", "name": "Orange Chain Testnet", "short_name": "Orange-Chain-Testnet", "symbol": "BTC", "decimals": 18, "status": "unspecified"}]}
 {"index": "240800-240899", "entries": [{"id": 240884, "hex_id": "0x3acf4", "name": "HIPERCAPITAL FINANCE Chain", "short_name": "hipcf", "symbol": "HIP", "decimals": 18, "status": "unspecified"}]}
 {"index": "241100-241199", "entries": [{"id": 241120, "hex_id": "0x3ade0", "name": "Anomaly Andromeda Testnet", "short_name": "anomaly-andromeda-testnet", "symbol": "tNOM", "decimals": 18, "status": "unspecified"}]}
+{"index": "246500-246599", "entries": [{"id": 246529, "hex_id": "0x3c301", "name": "ARTIS sigma1", "short_name": "ats", "symbol": "ATS", "decimals": 18, "status": "unspecified"}]}
