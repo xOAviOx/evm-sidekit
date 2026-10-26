@@ -24,5 +24,26 @@
       },
       "value": 3
     }
+  },
+  "repeated": {
+    "input": [
+      {
+        "from": "a",
+        "to": "b",
+        "value": "0x1"
+      },
+      {
+        "from": "a",
+        "to": "c",
+        "value": "0x2"
+      }
+    ],
+    "output": {
+      "creations": [],
+      "senders": {
+        "a": 2
+      },
+      "value": 3
+    }
   }
 }
