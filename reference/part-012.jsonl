@@ -31,3 +31,4 @@
 {"index": "246500-246599", "entries": [{"id": 246529, "hex_id": "0x3c301", "name": "ARTIS sigma1", "short_name": "ats", "symbol": "ATS", "decimals": 18, "status": "unspecified"}]}
 {"index": "246700-246799", "entries": [{"id": 246785, "hex_id": "0x3c401", "name": "ARTIS Testnet tau1", "short_name": "atstau", "symbol": "tATS", "decimals": 18, "status": "unspecified"}]}
 {"index": "247200-247299", "entries": [{"id": 247253, "hex_id": "0x3c5d5", "name": "Saakuru Testnet", "short_name": "saakuru-testnet", "symbol": "OAS", "decimals": 18, "status": "unspecified"}]}
+{"index": "250200-250299", "entries": [{"id": 250210, "hex_id": "0x3d162", "name": "PlasticHero", "short_name": "pth", "symbol": "PTH", "decimals": 18, "status": "active"}]}
