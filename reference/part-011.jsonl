@@ -44,3 +44,4 @@
 {"index": "200100-200199", "entries": [{"id": 200101, "hex_id": "0x30da5", "name": "Milkomeda C1 Testnet", "short_name": "milkTAda", "symbol": "mTAda", "decimals": 18, "status": "unspecified"}]}
 {"index": "200200-200299", "entries": [{"id": 200200, "hex_id": "0x30e08", "name": "Zoo Mainnet", "short_name": "zoo", "symbol": "ZOO", "decimals": 18, "status": "unspecified"}, {"id": 200202, "hex_id": "0x30e0a", "name": "Milkomeda A1 Testnet", "short_name": "milkTAlgo", "symbol": "mTAlgo", "decimals": 18, "status": "unspecified"}]}
 {"index": "200600-200699", "entries": [{"id": 200625, "hex_id": "0x30fb1", "name": "Akroma", "short_name": "aka", "symbol": "AKA", "decimals": 18, "status": "unspecified"}]}
+{"index": "200800-200899", "entries": [{"id": 200810, "hex_id": "0x3106a", "name": "Bitlayer Testnet", "short_name": "btrt", "symbol": "BTC", "decimals": 18, "status": "unspecified"}]}
