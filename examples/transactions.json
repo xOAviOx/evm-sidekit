@@ -6,5 +6,23 @@
       "senders": {},
       "value": 0
     }
+  },
+  "creation": {
+    "input": [
+      {
+        "from": "a",
+        "to": null,
+        "value": "0x3"
+      }
+    ],
+    "output": {
+      "creations": [
+        0
+      ],
+      "senders": {
+        "a": 1
+      },
+      "value": 3
+    }
   }
 }
