@@ -15,3 +15,4 @@
 {"index": "221900-221999", "entries": [{"id": 221978, "hex_id": "0x3631a", "name": "MANORA", "short_name": "mnr", "symbol": "MNR", "decimals": 18, "status": "unspecified"}]}
 {"index": "222200-222299", "entries": [{"id": 222222, "hex_id": "0x3640e", "name": "Hydration", "short_name": "hdx", "symbol": "WETH", "decimals": 18, "status": "unspecified"}]}
 {"index": "222500-222599", "entries": [{"id": 222555, "hex_id": "0x3655b", "name": "DeepL Mainnet", "short_name": "deepl", "symbol": "DEEPL", "decimals": 18, "status": "unspecified"}]}
+{"index": "222600-222699", "entries": [{"id": 222666, "hex_id": "0x365ca", "name": "DeepL Testnet", "short_name": "tdeepl", "symbol": "DEEPL", "decimals": 18, "status": "unspecified"}]}
