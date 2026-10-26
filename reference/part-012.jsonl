@@ -39,3 +39,4 @@
 {"index": "262100-262199", "entries": [{"id": 262144, "hex_id": "0x40000", "name": "MPCQ Mainnet", "short_name": "mpcq", "symbol": "MPCQ", "decimals": 18, "status": "unspecified"}]}
 {"index": "262300-262399", "entries": [{"id": 262371, "hex_id": "0x400e3", "name": "Eclat Testnet", "short_name": "tECLAT", "symbol": "ECLAT", "decimals": 18, "status": "unspecified"}]}
 {"index": "266200-266299", "entries": [{"id": 266256, "hex_id": "0x41010", "name": "Gear Zero Network Testnet", "short_name": "gz-testnet", "symbol": "GZN", "decimals": 18, "status": "unspecified"}]}
+{"index": "271200-271299", "entries": [{"id": 271271, "hex_id": "0x423a7", "name": "EgonCoin Testnet", "short_name": "EGONt", "symbol": "EGON", "decimals": 18, "status": "unspecified"}]}
