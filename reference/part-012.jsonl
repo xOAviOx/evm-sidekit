@@ -25,3 +25,4 @@
 {"index": "234600-234699", "entries": [{"id": 234666, "hex_id": "0x394aa", "name": "Haymo Testnet", "short_name": "hym", "symbol": "HYM", "decimals": 18, "status": "unspecified"}]}
 {"index": "235700-235799", "entries": [{"id": 235711, "hex_id": "0x398bf", "name": "Universe Testnet", "short_name": "unitestnet", "symbol": "UNI", "decimals": 18, "status": "unspecified"}]}
 {"index": "240200-240299", "entries": [{"id": 240240, "hex_id": "0x3aa70", "name": "Studio Testnet", "short_name": "sto", "symbol": "STO", "decimals": 18, "status": "active"}, {"id": 240241, "hex_id": "0x3aa71", "name": "Studio Blockchain Mainnet", "short_name": "stom", "symbol": "STO", "decimals": 18, "status": "active"}]}
+{"index": "240500-240599", "entries": [{"id": 240515, "hex_id": "0x3ab83", "name": "Orange Chain Testnet", "short_name": "Orange-Chain-Testnet", "symbol": "BTC", "decimals": 18, "status": "unspecified"}]}
