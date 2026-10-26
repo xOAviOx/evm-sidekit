@@ -1,2 +1,3 @@
 {"index": "290700-290799", "entries": [{"id": 290783, "hex_id": "0x46fdf", "name": "BetaXChain Mainnet", "short_name": "betax", "symbol": "PBX", "decimals": 18, "status": "unspecified"}]}
 {"index": "292000-292099", "entries": [{"id": 292003, "hex_id": "0x474a3", "name": "Cipherem Testnet", "short_name": "CIP", "symbol": "CIP", "decimals": 18, "status": "unspecified"}]}
+{"index": "309000-309099", "entries": [{"id": 309075, "hex_id": "0x4b753", "name": "One World Chain Mainnet", "short_name": "OWCTm", "symbol": "OWCT", "decimals": 18, "status": "unspecified"}]}
