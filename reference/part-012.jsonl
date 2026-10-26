@@ -11,3 +11,4 @@
 {"index": "210400-210499", "entries": [{"id": 210425, "hex_id": "0x335f9", "name": "PlatON Mainnet", "short_name": "platon", "symbol": "lat", "decimals": 18, "status": "unspecified"}]}
 {"index": "212000-212099", "entries": [{"id": 212013, "hex_id": "0x33c2d", "name": "Heima", "short_name": "heima", "symbol": "HEI", "decimals": 18, "status": "unspecified"}]}
 {"index": "220300-220399", "entries": [{"id": 220315, "hex_id": "0x35c9b", "name": "Mas Mainnet", "short_name": "mas", "symbol": "MAS", "decimals": 18, "status": "unspecified"}]}
+{"index": "221200-221299", "entries": [{"id": 221230, "hex_id": "0x3602e", "name": "Reapchain Mainnet", "short_name": "reap", "symbol": "REAP", "decimals": 18, "status": "unspecified"}, {"id": 221231, "hex_id": "0x3602f", "name": "Reapchain Testnet", "short_name": "reap-testnet", "symbol": "tREAP", "decimals": 18, "status": "unspecified"}]}
