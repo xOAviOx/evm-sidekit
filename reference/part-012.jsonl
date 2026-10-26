@@ -18,3 +18,4 @@
 {"index": "222600-222699", "entries": [{"id": 222666, "hex_id": "0x365ca", "name": "DeepL Testnet", "short_name": "tdeepl", "symbol": "DEEPL", "decimals": 18, "status": "unspecified"}]}
 {"index": "222800-222899", "entries": [{"id": 222888, "hex_id": "0x366a8", "name": "Moca Chain Testnet", "short_name": "moca-testnet", "symbol": "MOCA", "decimals": 18, "status": "unspecified"}]}
 {"index": "223300-223399", "entries": [{"id": 223344, "hex_id": "0x36870", "name": "B20 Testnet", "short_name": "B20", "symbol": "TBOC", "decimals": 18, "status": "unspecified"}]}
+{"index": "224100-224199", "entries": [{"id": 224168, "hex_id": "0x36ba8", "name": "Taf ECO Chain Mainnet", "short_name": "TAFECO", "symbol": "TAFECO", "decimals": 18, "status": "unspecified"}]}
