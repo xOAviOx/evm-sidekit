@@ -34,3 +34,4 @@
 {"index": "250200-250299", "entries": [{"id": 250210, "hex_id": "0x3d162", "name": "PlasticHero", "short_name": "pth", "symbol": "PTH", "decimals": 18, "status": "active"}]}
 {"index": "250600-250699", "entries": [{"id": 250611, "hex_id": "0x3d2f3", "name": "StreamChain", "short_name": "stc", "symbol": "STC", "decimals": 18, "status": "active"}]}
 {"index": "252500-252599", "entries": [{"id": 252525, "hex_id": "0x3da6d", "name": "CELESTIUM Network Testnet", "short_name": "tclt", "symbol": "tCLT", "decimals": 18, "status": "unspecified"}]}
+{"index": "256200-256299", "entries": [{"id": 256256, "hex_id": "0x3e900", "name": "CMP-Mainnet", "short_name": "cmp-mainnet", "symbol": "CMP", "decimals": 18, "status": "unspecified"}]}
