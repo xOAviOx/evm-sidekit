@@ -38,3 +38,4 @@ when the commits were created.
 | [wei](guides/wei.md) | Convert wei exactly without floating point |
 | [fees](guides/fees.md) | Inspect EIP 1559 caps using integer wei per gas |
 | [receipts](guides/receipts.md) | Summarize RPC transaction receipts |
+| [transactions](guides/transactions.md) | Analyze RPC transaction arrays |
