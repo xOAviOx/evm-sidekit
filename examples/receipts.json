@@ -140,5 +140,24 @@
         "c"
       ]
     }
+  },
+  "large": {
+    "input": {
+      "status": "0x1",
+      "effectiveGasPrice": "0x2540be400",
+      "gasUsed": "0x5208",
+      "logs": [
+        {
+          "address": "a"
+        }
+      ]
+    },
+    "output": {
+      "success": true,
+      "execution": 210000000000000,
+      "emitters": [
+        "a"
+      ]
+    }
   }
 }
