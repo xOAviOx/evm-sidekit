@@ -67,5 +67,21 @@
       },
       "value": 3
     }
+  },
+  "self": {
+    "input": [
+      {
+        "from": "a",
+        "to": "a",
+        "value": "0x1"
+      }
+    ],
+    "output": {
+      "creations": [],
+      "senders": {
+        "a": 1
+      },
+      "value": 1
+    }
   }
 }
