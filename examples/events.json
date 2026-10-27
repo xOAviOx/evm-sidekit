@@ -152,5 +152,32 @@
         1
       ]
     }
+  },
+  "disjoint": {
+    "input": [
+      {
+        "topics": [
+          "a",
+          "b"
+        ]
+      },
+      {
+        "topics": [
+          "c",
+          "d"
+        ]
+      }
+    ],
+    "output": {
+      "counts": {
+        "a": 1,
+        "c": 1
+      },
+      "unindexed": [],
+      "depths": [
+        2,
+        2
+      ]
+    }
   }
 }
