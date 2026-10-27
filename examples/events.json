@@ -1,0 +1,18 @@
+{
+  "anonymous": {
+    "input": [
+      {
+        "topics": []
+      }
+    ],
+    "output": {
+      "counts": {},
+      "unindexed": [
+        0
+      ],
+      "depths": [
+        0
+      ]
+    }
+  }
+}
