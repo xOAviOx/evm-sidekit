@@ -11,3 +11,8 @@ def depth(data):
 def confirmations(data):
     """Include the containing block in the count."""
     return depth(data) + 1
+
+
+def remaining(data):
+    """Count blocks until the requested threshold."""
+    return max(0, data["target"] - confirmations(data))
