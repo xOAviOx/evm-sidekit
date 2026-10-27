@@ -181,5 +181,29 @@
         1
       ]
     }
+  },
+  "high-block": {
+    "input": {
+      "start": 19000000,
+      "end": 19000001,
+      "size": 2
+    },
+    "output": {
+      "batches": [
+        [
+          19000000,
+          19000001
+        ]
+      ],
+      "filters": [
+        {
+          "fromBlock": "0x121eac0",
+          "toBlock": "0x121eac1"
+        }
+      ],
+      "sizes": [
+        2
+      ]
+    }
   }
 }
