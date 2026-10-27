@@ -193,5 +193,18 @@
       "reward": 0,
       "headroom": 0
     }
+  },
+  "burn-spare": {
+    "input": {
+      "base": 5,
+      "tip": 2,
+      "cap": 100,
+      "gas": 21000
+    },
+    "output": {
+      "burn": 105000,
+      "reward": 42000,
+      "headroom": 93
+    }
   }
 }
