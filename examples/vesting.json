@@ -40,5 +40,19 @@
       "locked": 0,
       "available": 95
     }
+  },
+  "late": {
+    "input": {
+      "amount": 100,
+      "elapsed": 14,
+      "cliff": 0,
+      "duration": 10,
+      "claimed": 100
+    },
+    "output": {
+      "unlocked": 100,
+      "locked": 0,
+      "available": 0
+    }
   }
 }
