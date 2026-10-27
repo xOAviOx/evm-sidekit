@@ -1,0 +1,20 @@
+{
+  "partial": {
+    "input": {
+      "owners": [
+        "a",
+        "b",
+        "c"
+      ],
+      "approved": [
+        "a"
+      ],
+      "threshold": 3
+    },
+    "output": {
+      "matched": 1,
+      "unknown": [],
+      "needed": 2
+    }
+  }
+}
