@@ -12,5 +12,19 @@
       "locked": 80,
       "available": 20
     }
+  },
+  "start": {
+    "input": {
+      "amount": 100,
+      "elapsed": 0,
+      "cliff": 0,
+      "duration": 10,
+      "claimed": 0
+    },
+    "output": {
+      "unlocked": 0,
+      "locked": 100,
+      "available": 0
+    }
   }
 }
