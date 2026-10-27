@@ -10,5 +10,17 @@
       "confirmations": 1,
       "remaining": 0
     }
+  },
+  "head": {
+    "input": {
+      "height": 200,
+      "head": 200,
+      "target": 12
+    },
+    "output": {
+      "depth": 0,
+      "confirmations": 1,
+      "remaining": 11
+    }
   }
 }
