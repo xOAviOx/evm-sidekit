@@ -179,5 +179,26 @@
         2
       ]
     }
+  },
+  "unindexed": {
+    "input": [
+      {
+        "topics": []
+      },
+      {
+        "topics": []
+      }
+    ],
+    "output": {
+      "counts": {},
+      "unindexed": [
+        0,
+        1
+      ],
+      "depths": [
+        0,
+        0
+      ]
+    }
   }
 }
