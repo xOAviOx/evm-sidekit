@@ -70,5 +70,17 @@
       "confirmations": 2,
       "remaining": 0
     }
+  },
+  "long-chain": {
+    "input": {
+      "height": 1,
+      "head": 19000000,
+      "target": 100
+    },
+    "output": {
+      "depth": 18999999,
+      "confirmations": 19000000,
+      "remaining": 0
+    }
   }
 }
