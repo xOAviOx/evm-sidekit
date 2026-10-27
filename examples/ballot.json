@@ -50,5 +50,18 @@
       "quorate": true,
       "passes": true
     }
+  },
+  "abstention-quorum": {
+    "input": {
+      "yes": 2,
+      "no": 1,
+      "abstain": 8,
+      "quorum": 10
+    },
+    "output": {
+      "cast": 11,
+      "quorate": true,
+      "passes": true
+    }
   }
 }
