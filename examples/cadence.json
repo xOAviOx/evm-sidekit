@@ -74,5 +74,23 @@
         20
       ]
     }
+  },
+  "equal-timestamps": {
+    "input": [
+      10,
+      10,
+      11
+    ],
+    "output": {
+      "intervals": [
+        0,
+        1
+      ],
+      "typical": 0.5,
+      "slowest": [
+        10,
+        11
+      ]
+    }
   }
 }
