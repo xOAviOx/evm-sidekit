@@ -271,5 +271,47 @@
         1
       ]
     }
+  },
+  "uneven": {
+    "input": {
+      "start": 10,
+      "end": 20,
+      "size": 4
+    },
+    "output": {
+      "batches": [
+        [
+          10,
+          13
+        ],
+        [
+          14,
+          17
+        ],
+        [
+          18,
+          20
+        ]
+      ],
+      "filters": [
+        {
+          "fromBlock": "0xa",
+          "toBlock": "0xd"
+        },
+        {
+          "fromBlock": "0xe",
+          "toBlock": "0x11"
+        },
+        {
+          "fromBlock": "0x12",
+          "toBlock": "0x14"
+        }
+      ],
+      "sizes": [
+        4,
+        4,
+        3
+      ]
+    }
   }
 }
