@@ -24,5 +24,18 @@
       "quorate": false,
       "passes": false
     }
+  },
+  "at-quorum": {
+    "input": {
+      "yes": 4,
+      "no": 1,
+      "abstain": 0,
+      "quorum": 5
+    },
+    "output": {
+      "cast": 5,
+      "quorate": true,
+      "passes": true
+    }
   }
 }
