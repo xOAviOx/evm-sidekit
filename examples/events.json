@@ -32,5 +32,24 @@
         1
       ]
     }
+  },
+  "indexed": {
+    "input": [
+      {
+        "topics": [
+          "a",
+          "b"
+        ]
+      }
+    ],
+    "output": {
+      "counts": {
+        "a": 1
+      },
+      "unindexed": [],
+      "depths": [
+        2
+      ]
+    }
   }
 }
