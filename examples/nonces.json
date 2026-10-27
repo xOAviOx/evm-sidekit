@@ -88,5 +88,22 @@
       ],
       "first_gap": 2
     }
+  },
+  "repeated": {
+    "input": [
+      2,
+      2,
+      2,
+      3,
+      3
+    ],
+    "output": {
+      "duplicates": [
+        2,
+        3
+      ],
+      "gaps": [],
+      "first_gap": 4
+    }
   }
 }
