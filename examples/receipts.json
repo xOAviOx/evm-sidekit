@@ -172,5 +172,18 @@
       "execution": 0,
       "emitters": []
     }
+  },
+  "minimal": {
+    "input": {
+      "status": "0x1",
+      "effectiveGasPrice": "0x1",
+      "gasUsed": "0x1",
+      "logs": []
+    },
+    "output": {
+      "success": true,
+      "execution": 1,
+      "emitters": []
+    }
   }
 }
