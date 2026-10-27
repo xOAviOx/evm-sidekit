@@ -1,0 +1,14 @@
+{
+  "genesis": {
+    "input": {
+      "height": 0,
+      "head": 0,
+      "target": 1
+    },
+    "output": {
+      "depth": 0,
+      "confirmations": 1,
+      "remaining": 0
+    }
+  }
+}
