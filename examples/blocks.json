@@ -58,5 +58,17 @@
       "confirmations": 6,
       "remaining": 0
     }
+  },
+  "zero-target": {
+    "input": {
+      "height": 1,
+      "head": 2,
+      "target": 0
+    },
+    "output": {
+      "depth": 1,
+      "confirmations": 2,
+      "remaining": 0
+    }
   }
 }
