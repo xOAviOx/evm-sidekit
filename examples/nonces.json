@@ -20,5 +20,18 @@
       "gaps": [],
       "first_gap": 4
     }
+  },
+  "duplicate": {
+    "input": [
+      1,
+      1
+    ],
+    "output": {
+      "duplicates": [
+        1
+      ],
+      "gaps": [],
+      "first_gap": 2
+    }
   }
 }
