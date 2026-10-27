@@ -46,5 +46,17 @@
       "confirmations": 21,
       "remaining": 0
     }
+  },
+  "exact-threshold": {
+    "input": {
+      "height": 4,
+      "head": 9,
+      "target": 6
+    },
+    "output": {
+      "depth": 5,
+      "confirmations": 6,
+      "remaining": 0
+    }
   }
 }
