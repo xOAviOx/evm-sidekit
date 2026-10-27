@@ -82,5 +82,19 @@
       "locked": 8,
       "available": 2
     }
+  },
+  "zero-total": {
+    "input": {
+      "amount": 0,
+      "elapsed": 1,
+      "cliff": 1,
+      "duration": 3,
+      "claimed": 0
+    },
+    "output": {
+      "unlocked": 0,
+      "locked": 0,
+      "available": 0
+    }
   }
 }
