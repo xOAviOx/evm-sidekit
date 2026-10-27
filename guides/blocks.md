@@ -25,3 +25,15 @@ python3 run.py blocks confirmations '{"height":190,"head":201,"target":12}'
 ```json
 12
 ```
+
+## `remaining`
+
+Count blocks until the requested threshold.
+
+```sh
+python3 run.py blocks remaining '{"height":190,"head":201,"target":12}'
+```
+
+```json
+0
+```
