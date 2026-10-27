@@ -128,5 +128,18 @@
       "priority": 1,
       "total": 30300
     }
+  },
+  "effective-full-tip": {
+    "input": {
+      "base": 0,
+      "tip": 5,
+      "cap": 5,
+      "gas": 1
+    },
+    "output": {
+      "effective": 5,
+      "priority": 5,
+      "total": 5
+    }
   }
 }
