@@ -110,5 +110,19 @@
       "locked": 5,
       "available": 0
     }
+  },
+  "final-cliff": {
+    "input": {
+      "amount": 100,
+      "elapsed": 9,
+      "cliff": 10,
+      "duration": 10,
+      "claimed": 0
+    },
+    "output": {
+      "unlocked": 0,
+      "locked": 100,
+      "available": 0
+    }
   }
 }
