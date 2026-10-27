@@ -41,5 +41,25 @@
         4
       ]
     }
+  },
+  "zero-total": {
+    "input": {
+      "total": 0,
+      "weights": [
+        1,
+        2
+      ]
+    },
+    "output": {
+      "floor": [
+        0,
+        0
+      ],
+      "dust": 0,
+      "exact": [
+        0,
+        0
+      ]
+    }
   }
 }
