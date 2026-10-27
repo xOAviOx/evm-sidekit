@@ -133,5 +133,23 @@
       ],
       "duplicate_ids": []
     }
+  },
+  "text-id": {
+    "input": [
+      {
+        "id": "abc",
+        "result": 4
+      }
+    ],
+    "output": {
+      "successes": [
+        [
+          "abc",
+          4
+        ]
+      ],
+      "failures": [],
+      "duplicate_ids": []
+    }
   }
 }
