@@ -11,5 +11,18 @@
       "quorate": true,
       "passes": false
     }
+  },
+  "below": {
+    "input": {
+      "yes": 2,
+      "no": 1,
+      "abstain": 0,
+      "quorum": 5
+    },
+    "output": {
+      "cast": 3,
+      "quorate": false,
+      "passes": false
+    }
   }
 }
