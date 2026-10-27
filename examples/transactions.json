@@ -146,5 +146,30 @@
       },
       "value": 24
     }
+  },
+  "all-creation": {
+    "input": [
+      {
+        "from": "a",
+        "to": null,
+        "value": "0x1"
+      },
+      {
+        "from": "b",
+        "to": null,
+        "value": "0x2"
+      }
+    ],
+    "output": {
+      "creations": [
+        0,
+        1
+      ],
+      "senders": {
+        "a": 1,
+        "b": 1
+      },
+      "value": 3
+    }
   }
 }
