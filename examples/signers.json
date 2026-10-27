@@ -80,5 +80,24 @@
       "unknown": [],
       "needed": 0
     }
+  },
+  "duplicate-owners": {
+    "input": {
+      "owners": [
+        "a",
+        "a",
+        "B"
+      ],
+      "approved": [
+        "a",
+        "b"
+      ],
+      "threshold": 2
+    },
+    "output": {
+      "matched": 2,
+      "unknown": [],
+      "needed": 0
+    }
   }
 }
