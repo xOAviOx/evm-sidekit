@@ -31,5 +31,38 @@
         2
       ]
     }
+  },
+  "exact": {
+    "input": {
+      "start": 5,
+      "end": 14,
+      "size": 5
+    },
+    "output": {
+      "batches": [
+        [
+          5,
+          9
+        ],
+        [
+          10,
+          14
+        ]
+      ],
+      "filters": [
+        {
+          "fromBlock": "0x5",
+          "toBlock": "0x9"
+        },
+        {
+          "fromBlock": "0xa",
+          "toBlock": "0xe"
+        }
+      ],
+      "sizes": [
+        5,
+        5
+      ]
+    }
   }
 }
