@@ -106,5 +106,17 @@
       "confirmations": 10,
       "remaining": 1
     }
+  },
+  "distant": {
+    "input": {
+      "height": 10,
+      "head": 10000,
+      "target": 1
+    },
+    "output": {
+      "depth": 9990,
+      "confirmations": 9991,
+      "remaining": 0
+    }
   }
 }
