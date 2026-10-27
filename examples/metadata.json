@@ -35,5 +35,32 @@
         "a"
       ]
     }
+  },
+  "distinct": {
+    "input": {
+      "attributes": [
+        {
+          "trait_type": "a",
+          "value": 1
+        },
+        {
+          "trait_type": "b",
+          "value": 1
+        },
+        {
+          "trait_type": "c",
+          "value": 1
+        }
+      ]
+    },
+    "output": {
+      "incomplete": [],
+      "names": [
+        "a",
+        "b",
+        "c"
+      ],
+      "repeated": []
+    }
   }
 }
