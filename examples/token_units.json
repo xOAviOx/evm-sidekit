@@ -96,5 +96,19 @@
       "fixed": "5000",
       "compact": "5000"
     }
+  },
+  "trailing-zeros": {
+    "input": {
+      "amount": 123400,
+      "decimals": 5
+    },
+    "output": {
+      "parts": [
+        1,
+        23400
+      ],
+      "fixed": "1.23400",
+      "compact": "1.234"
+    }
   }
 }
