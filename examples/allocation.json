@@ -1,0 +1,22 @@
+{
+  "tie": {
+    "input": {
+      "total": 1,
+      "weights": [
+        1,
+        1
+      ]
+    },
+    "output": {
+      "floor": [
+        0,
+        0
+      ],
+      "dust": 1,
+      "exact": [
+        1,
+        0
+      ]
+    }
+  }
+}
