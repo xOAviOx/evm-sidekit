@@ -120,5 +120,31 @@
       },
       "value": 0
     }
+  },
+  "large": {
+    "input": [
+      {
+        "from": "a",
+        "to": "b",
+        "value": "0x9"
+      },
+      {
+        "from": "a",
+        "to": "b",
+        "value": "0x8"
+      },
+      {
+        "from": "a",
+        "to": "b",
+        "value": "0x7"
+      }
+    ],
+    "output": {
+      "creations": [],
+      "senders": {
+        "a": 3
+      },
+      "value": 24
+    }
   }
 }
