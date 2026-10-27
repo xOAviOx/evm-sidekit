@@ -37,5 +37,18 @@
       "quorate": true,
       "passes": true
     }
+  },
+  "close": {
+    "input": {
+      "yes": 4,
+      "no": 3,
+      "abstain": 2,
+      "quorum": 7
+    },
+    "output": {
+      "cast": 9,
+      "quorate": true,
+      "passes": true
+    }
   }
 }
