@@ -68,5 +68,19 @@
       "locked": 3,
       "available": 3
     }
+  },
+  "exact": {
+    "input": {
+      "amount": 12,
+      "elapsed": 2,
+      "cliff": 1,
+      "duration": 6,
+      "claimed": 2
+    },
+    "output": {
+      "unlocked": 4,
+      "locked": 8,
+      "available": 2
+    }
   }
 }
