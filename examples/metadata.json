@@ -62,5 +62,25 @@
       ],
       "repeated": []
     }
+  },
+  "mixed": {
+    "input": {
+      "attributes": [
+        {},
+        {
+          "trait_type": "a",
+          "value": 2
+        }
+      ]
+    },
+    "output": {
+      "incomplete": [
+        0
+      ],
+      "names": [
+        "a"
+      ],
+      "repeated": []
+    }
   }
 }
