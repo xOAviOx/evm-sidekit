@@ -114,5 +114,31 @@
         "b"
       ]
     }
+  },
+  "multi-log": {
+    "input": {
+      "status": "0x1",
+      "effectiveGasPrice": "0x3",
+      "gasUsed": "0x4",
+      "logs": [
+        {
+          "address": "b"
+        },
+        {
+          "address": "b"
+        },
+        {
+          "address": "c"
+        }
+      ]
+    },
+    "output": {
+      "success": true,
+      "execution": 12,
+      "emitters": [
+        "b",
+        "c"
+      ]
+    }
   }
 }
