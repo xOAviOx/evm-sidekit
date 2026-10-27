@@ -206,5 +206,18 @@
       "reward": 42000,
       "headroom": 93
     }
+  },
+  "burn-zero-used": {
+    "input": {
+      "base": 40,
+      "tip": 2,
+      "cap": 50,
+      "gas": 0
+    },
+    "output": {
+      "burn": 0,
+      "reward": 0,
+      "headroom": 8
+    }
   }
 }
