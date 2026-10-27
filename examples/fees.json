@@ -50,5 +50,18 @@
       "reward": 42000,
       "headroom": 3
     }
+  },
+  "effective-exact-cap": {
+    "input": {
+      "base": 7,
+      "tip": 2,
+      "cap": 9,
+      "gas": 400
+    },
+    "output": {
+      "effective": 9,
+      "priority": 2,
+      "total": 3600
+    }
   }
 }
