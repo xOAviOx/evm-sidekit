@@ -12,5 +12,28 @@
       "names": [],
       "repeated": []
     }
+  },
+  "repeated": {
+    "input": {
+      "attributes": [
+        {
+          "trait_type": "a",
+          "value": 1
+        },
+        {
+          "trait_type": "a",
+          "value": 1
+        }
+      ]
+    },
+    "output": {
+      "incomplete": [],
+      "names": [
+        "a"
+      ],
+      "repeated": [
+        "a"
+      ]
+    }
   }
 }
