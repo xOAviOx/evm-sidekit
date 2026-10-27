@@ -54,5 +54,19 @@
       "locked": 0,
       "available": 0
     }
+  },
+  "rounded": {
+    "input": {
+      "amount": 7,
+      "elapsed": 2,
+      "cliff": 0,
+      "duration": 3,
+      "claimed": 1
+    },
+    "output": {
+      "unlocked": 4,
+      "locked": 3,
+      "available": 3
+    }
   }
 }
