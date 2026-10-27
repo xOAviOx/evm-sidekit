@@ -83,5 +83,26 @@
       },
       "value": 1
     }
+  },
+  "mixed-case": {
+    "input": [
+      {
+        "from": "A",
+        "to": "b",
+        "value": "0x1"
+      },
+      {
+        "from": "a",
+        "to": "b",
+        "value": "0x1"
+      }
+    ],
+    "output": {
+      "creations": [],
+      "senders": {
+        "a": 2
+      },
+      "value": 2
+    }
   }
 }
