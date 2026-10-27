@@ -102,5 +102,18 @@
       "priority": 2,
       "total": 0
     }
+  },
+  "effective-high-base": {
+    "input": {
+      "base": 10000000000,
+      "tip": 1000000000,
+      "cap": 20000000000,
+      "gas": 21000
+    },
+    "output": {
+      "effective": 11000000000,
+      "priority": 1000000000,
+      "total": 231000000000000
+    }
   }
 }
