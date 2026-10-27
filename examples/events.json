@@ -14,5 +14,23 @@
         0
       ]
     }
+  },
+  "singleton": {
+    "input": [
+      {
+        "topics": [
+          "a"
+        ]
+      }
+    ],
+    "output": {
+      "counts": {
+        "a": 1
+      },
+      "unindexed": [],
+      "depths": [
+        1
+      ]
+    }
   }
 }
