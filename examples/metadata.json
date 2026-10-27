@@ -82,5 +82,27 @@
       ],
       "repeated": []
     }
+  },
+  "case": {
+    "input": {
+      "attributes": [
+        {
+          "trait_type": "A",
+          "value": 1
+        },
+        {
+          "trait_type": "a",
+          "value": 1
+        }
+      ]
+    },
+    "output": {
+      "incomplete": [],
+      "names": [
+        "A",
+        "a"
+      ],
+      "repeated": []
+    }
   }
 }
