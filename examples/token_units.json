@@ -26,5 +26,19 @@
       "fixed": "1.00",
       "compact": "1"
     }
+  },
+  "ether": {
+    "input": {
+      "amount": 1000000000000000000,
+      "decimals": 18
+    },
+    "output": {
+      "parts": [
+        1,
+        0
+      ],
+      "fixed": "1.000000000000000000",
+      "compact": "1"
+    }
   }
 }
