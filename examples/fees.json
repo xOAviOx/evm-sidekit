@@ -232,5 +232,18 @@
       "reward": 21000000000000,
       "headroom": 9000000000
     }
+  },
+  "burn-low-tip": {
+    "input": {
+      "base": 100,
+      "tip": 1,
+      "cap": 102,
+      "gas": 300
+    },
+    "output": {
+      "burn": 30000,
+      "reward": 300,
+      "headroom": 1
+    }
   }
 }
