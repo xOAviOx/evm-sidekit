@@ -97,5 +97,29 @@
         2
       ]
     }
+  },
+  "case": {
+    "input": [
+      {
+        "topics": [
+          "A"
+        ]
+      },
+      {
+        "topics": [
+          "a"
+        ]
+      }
+    ],
+    "output": {
+      "counts": {
+        "a": 2
+      },
+      "unindexed": [],
+      "depths": [
+        1,
+        1
+      ]
+    }
   }
 }
