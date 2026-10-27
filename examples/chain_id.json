@@ -1,0 +1,13 @@
+{
+  "development": {
+    "input": 1337,
+    "output": {
+      "rpc": "0x539",
+      "caip": "eip155:1337",
+      "legacy": [
+        2709,
+        2710
+      ]
+    }
+  }
+}
