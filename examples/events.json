@@ -51,5 +51,26 @@
         2
       ]
     }
+  },
+  "four": {
+    "input": [
+      {
+        "topics": [
+          "a",
+          "b",
+          "c",
+          "d"
+        ]
+      }
+    ],
+    "output": {
+      "counts": {
+        "a": 1
+      },
+      "unindexed": [],
+      "depths": [
+        4
+      ]
+    }
   }
 }
