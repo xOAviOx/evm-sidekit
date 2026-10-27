@@ -141,5 +141,18 @@
       "priority": 5,
       "total": 5
     }
+  },
+  "burn-zero-tip": {
+    "input": {
+      "base": 5,
+      "tip": 0,
+      "cap": 6,
+      "gas": 12000
+    },
+    "output": {
+      "burn": 60000,
+      "reward": 0,
+      "headroom": 1
+    }
   }
 }
