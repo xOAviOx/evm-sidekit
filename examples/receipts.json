@@ -65,5 +65,27 @@
         "a"
       ]
     }
+  },
+  "mixed-case": {
+    "input": {
+      "status": "0x1",
+      "effectiveGasPrice": "0x1",
+      "gasUsed": "0xd",
+      "logs": [
+        {
+          "address": "a"
+        },
+        {
+          "address": "A"
+        }
+      ]
+    },
+    "output": {
+      "success": true,
+      "execution": 13,
+      "emitters": [
+        "a"
+      ]
+    }
   }
 }
