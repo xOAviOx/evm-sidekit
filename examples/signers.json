@@ -16,5 +16,26 @@
       "unknown": [],
       "needed": 2
     }
+  },
+  "overlap": {
+    "input": {
+      "owners": [
+        "a",
+        "b",
+        "c"
+      ],
+      "approved": [
+        "b",
+        "x"
+      ],
+      "threshold": 2
+    },
+    "output": {
+      "matched": 1,
+      "unknown": [
+        "x"
+      ],
+      "needed": 1
+    }
   }
 }
