@@ -121,5 +121,36 @@
         1
       ]
     }
+  },
+  "mixed": {
+    "input": [
+      {
+        "topics": [
+          "a"
+        ]
+      },
+      {
+        "topics": []
+      },
+      {
+        "topics": [
+          "b"
+        ]
+      }
+    ],
+    "output": {
+      "counts": {
+        "a": 1,
+        "b": 1
+      },
+      "unindexed": [
+        1
+      ],
+      "depths": [
+        1,
+        0,
+        1
+      ]
+    }
   }
 }
