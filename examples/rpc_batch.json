@@ -104,5 +104,34 @@
         3
       ]
     }
+  },
+  "mixed": {
+    "input": [
+      {
+        "id": 3,
+        "error": {
+          "code": -32601
+        }
+      },
+      {
+        "id": 2,
+        "result": "ok"
+      }
+    ],
+    "output": {
+      "successes": [
+        [
+          2,
+          "ok"
+        ]
+      ],
+      "failures": [
+        [
+          3,
+          -32601
+        ]
+      ],
+      "duplicate_ids": []
+    }
   }
 }
