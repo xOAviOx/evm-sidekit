@@ -1,0 +1,12 @@
+{
+  "single": {
+    "input": [
+      9
+    ],
+    "output": {
+      "duplicates": [],
+      "gaps": [],
+      "first_gap": 10
+    }
+  }
+}
