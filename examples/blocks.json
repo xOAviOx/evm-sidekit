@@ -22,5 +22,17 @@
       "confirmations": 1,
       "remaining": 11
     }
+  },
+  "first": {
+    "input": {
+      "height": 1,
+      "head": 2,
+      "target": 2
+    },
+    "output": {
+      "depth": 1,
+      "confirmations": 2,
+      "remaining": 0
+    }
   }
 }
