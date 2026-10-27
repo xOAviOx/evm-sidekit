@@ -180,5 +180,18 @@
       "reward": 800,
       "headroom": 0
     }
+  },
+  "burn-no-room": {
+    "input": {
+      "base": 15,
+      "tip": 4,
+      "cap": 15,
+      "gas": 50
+    },
+    "output": {
+      "burn": 750,
+      "reward": 0,
+      "headroom": 0
+    }
   }
 }
