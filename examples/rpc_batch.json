@@ -151,5 +151,25 @@
       "failures": [],
       "duplicate_ids": []
     }
+  },
+  "null-id": {
+    "input": [
+      {
+        "id": null,
+        "error": {
+          "code": -32601
+        }
+      }
+    ],
+    "output": {
+      "successes": [],
+      "failures": [
+        [
+          null,
+          -32601
+        ]
+      ],
+      "duplicate_ids": []
+    }
   }
 }
