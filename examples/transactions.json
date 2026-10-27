@@ -171,5 +171,35 @@
       },
       "value": 3
     }
+  },
+  "interleaved": {
+    "input": [
+      {
+        "from": "a",
+        "to": "b",
+        "value": "0x2"
+      },
+      {
+        "from": "c",
+        "to": null,
+        "value": "0x0"
+      },
+      {
+        "from": "b",
+        "to": "a",
+        "value": "0x1"
+      }
+    ],
+    "output": {
+      "creations": [
+        1
+      ],
+      "senders": {
+        "a": 1,
+        "c": 1,
+        "b": 1
+      },
+      "value": 3
+    }
   }
 }
