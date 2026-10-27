@@ -1,0 +1,16 @@
+{
+  "at-cliff": {
+    "input": {
+      "amount": 100,
+      "elapsed": 2,
+      "cliff": 2,
+      "duration": 10,
+      "claimed": 0
+    },
+    "output": {
+      "unlocked": 20,
+      "locked": 80,
+      "available": 20
+    }
+  }
+}
