@@ -87,5 +87,32 @@
         "a"
       ]
     }
+  },
+  "ordered": {
+    "input": {
+      "status": "0x1",
+      "effectiveGasPrice": "0x1",
+      "gasUsed": "0x2",
+      "logs": [
+        {
+          "address": "c"
+        },
+        {
+          "address": "a"
+        },
+        {
+          "address": "b"
+        }
+      ]
+    },
+    "output": {
+      "success": true,
+      "execution": 2,
+      "emitters": [
+        "c",
+        "a",
+        "b"
+      ]
+    }
   }
 }
