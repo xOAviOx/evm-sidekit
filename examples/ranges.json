@@ -1,0 +1,35 @@
+{
+  "genesis": {
+    "input": {
+      "start": 0,
+      "end": 3,
+      "size": 2
+    },
+    "output": {
+      "batches": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "filters": [
+        {
+          "fromBlock": "0x0",
+          "toBlock": "0x1"
+        },
+        {
+          "fromBlock": "0x2",
+          "toBlock": "0x3"
+        }
+      ],
+      "sizes": [
+        2,
+        2
+      ]
+    }
+  }
+}
