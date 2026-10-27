@@ -82,5 +82,17 @@
       "confirmations": 19000000,
       "remaining": 0
     }
+  },
+  "pending": {
+    "input": {
+      "height": 10,
+      "head": 11,
+      "target": 12
+    },
+    "output": {
+      "depth": 1,
+      "confirmations": 2,
+      "remaining": 10
+    }
   }
 }
