@@ -34,5 +34,17 @@
       "confirmations": 2,
       "remaining": 0
     }
+  },
+  "mature": {
+    "input": {
+      "height": 10,
+      "head": 30,
+      "target": 6
+    },
+    "output": {
+      "depth": 20,
+      "confirmations": 21,
+      "remaining": 0
+    }
   }
 }
