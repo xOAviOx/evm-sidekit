@@ -1,0 +1,16 @@
+{
+  "blank": {
+    "input": {
+      "attributes": [
+        {}
+      ]
+    },
+    "output": {
+      "incomplete": [
+        0
+      ],
+      "names": [],
+      "repeated": []
+    }
+  }
+}
