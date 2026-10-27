@@ -60,5 +60,25 @@
       ],
       "needed": 0
     }
+  },
+  "full": {
+    "input": {
+      "owners": [
+        "a",
+        "b",
+        "c"
+      ],
+      "approved": [
+        "a",
+        "b",
+        "c"
+      ],
+      "threshold": 3
+    },
+    "output": {
+      "matched": 3,
+      "unknown": [],
+      "needed": 0
+    }
   }
 }
