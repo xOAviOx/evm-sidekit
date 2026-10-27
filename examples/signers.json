@@ -37,5 +37,28 @@
       ],
       "needed": 1
     }
+  },
+  "mixed": {
+    "input": {
+      "owners": [
+        "a",
+        "b",
+        "c"
+      ],
+      "approved": [
+        "A",
+        "B",
+        "C",
+        "x"
+      ],
+      "threshold": 2
+    },
+    "output": {
+      "matched": 3,
+      "unknown": [
+        "x"
+      ],
+      "needed": 0
+    }
   }
 }
