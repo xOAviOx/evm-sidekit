@@ -1,0 +1,20 @@
+{
+  "self": {
+    "input": [
+      [
+        "a",
+        "a",
+        2
+      ]
+    ],
+    "output": {
+      "volume": 2,
+      "participants": [
+        "a"
+      ],
+      "net": {
+        "a": 0
+      }
+    }
+  }
+}
