@@ -154,5 +154,18 @@
       "reward": 0,
       "headroom": 1
     }
+  },
+  "burn-capped": {
+    "input": {
+      "base": 10,
+      "tip": 8,
+      "cap": 14,
+      "gas": 100
+    },
+    "output": {
+      "burn": 1000,
+      "reward": 400,
+      "headroom": 0
+    }
   }
 }
