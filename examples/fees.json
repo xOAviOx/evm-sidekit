@@ -115,5 +115,18 @@
       "priority": 1000000000,
       "total": 231000000000000
     }
+  },
+  "effective-low-tip": {
+    "input": {
+      "base": 100,
+      "tip": 1,
+      "cap": 102,
+      "gas": 300
+    },
+    "output": {
+      "effective": 101,
+      "priority": 1,
+      "total": 30300
+    }
   }
 }
