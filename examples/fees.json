@@ -245,5 +245,18 @@
       "reward": 300,
       "headroom": 1
     }
+  },
+  "burn-full-tip": {
+    "input": {
+      "base": 0,
+      "tip": 5,
+      "cap": 5,
+      "gas": 1
+    },
+    "output": {
+      "burn": 0,
+      "reward": 5,
+      "headroom": 0
+    }
   }
 }
