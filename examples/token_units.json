@@ -82,5 +82,19 @@
       "fixed": "0.00000042",
       "compact": "0.00000042"
     }
+  },
+  "integer": {
+    "input": {
+      "amount": 5000,
+      "decimals": 0
+    },
+    "output": {
+      "parts": [
+        5000,
+        0
+      ],
+      "fixed": "5000",
+      "compact": "5000"
+    }
   }
 }
