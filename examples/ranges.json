@@ -139,5 +139,47 @@
         1
       ]
     }
+  },
+  "tail": {
+    "input": {
+      "start": 1,
+      "end": 11,
+      "size": 5
+    },
+    "output": {
+      "batches": [
+        [
+          1,
+          5
+        ],
+        [
+          6,
+          10
+        ],
+        [
+          11,
+          11
+        ]
+      ],
+      "filters": [
+        {
+          "fromBlock": "0x1",
+          "toBlock": "0x5"
+        },
+        {
+          "fromBlock": "0x6",
+          "toBlock": "0xa"
+        },
+        {
+          "fromBlock": "0xb",
+          "toBlock": "0xb"
+        }
+      ],
+      "sizes": [
+        5,
+        5,
+        1
+      ]
+    }
   }
 }
