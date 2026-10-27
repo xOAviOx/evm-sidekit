@@ -8,5 +8,17 @@
       "gaps": [],
       "first_gap": 10
     }
+  },
+  "contiguous": {
+    "input": [
+      1,
+      2,
+      3
+    ],
+    "output": {
+      "duplicates": [],
+      "gaps": [],
+      "first_gap": 4
+    }
   }
 }
