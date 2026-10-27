@@ -96,5 +96,19 @@
       "locked": 0,
       "available": 0
     }
+  },
+  "fully-claimed": {
+    "input": {
+      "amount": 15,
+      "elapsed": 2,
+      "cliff": 1,
+      "duration": 3,
+      "claimed": 10
+    },
+    "output": {
+      "unlocked": 10,
+      "locked": 5,
+      "available": 0
+    }
   }
 }
