@@ -64,5 +64,29 @@
         5
       ]
     }
+  },
+  "oversized": {
+    "input": {
+      "start": 5,
+      "end": 7,
+      "size": 100
+    },
+    "output": {
+      "batches": [
+        [
+          5,
+          7
+        ]
+      ],
+      "filters": [
+        {
+          "fromBlock": "0x5",
+          "toBlock": "0x7"
+        }
+      ],
+      "sizes": [
+        3
+      ]
+    }
   }
 }
