@@ -89,5 +89,18 @@
       "priority": 2,
       "total": 147000
     }
+  },
+  "effective-zero-used": {
+    "input": {
+      "base": 40,
+      "tip": 2,
+      "cap": 50,
+      "gas": 0
+    },
+    "output": {
+      "effective": 42,
+      "priority": 2,
+      "total": 0
+    }
   }
 }
