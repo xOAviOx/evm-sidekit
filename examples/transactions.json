@@ -104,5 +104,21 @@
       },
       "value": 2
     }
+  },
+  "zero": {
+    "input": [
+      {
+        "from": "a",
+        "to": "b",
+        "value": "0x0"
+      }
+    ],
+    "output": {
+      "creations": [],
+      "senders": {
+        "a": 1
+      },
+      "value": 0
+    }
   }
 }
