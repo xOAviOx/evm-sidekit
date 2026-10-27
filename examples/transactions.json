@@ -45,5 +45,27 @@
       },
       "value": 3
     }
+  },
+  "multi-sender": {
+    "input": [
+      {
+        "from": "a",
+        "to": "b",
+        "value": "0x1"
+      },
+      {
+        "from": "b",
+        "to": "c",
+        "value": "0x2"
+      }
+    ],
+    "output": {
+      "creations": [],
+      "senders": {
+        "a": 1,
+        "b": 1
+      },
+      "value": 3
+    }
   }
 }
