@@ -11,5 +11,18 @@
       "execution": 200,
       "emitters": []
     }
+  },
+  "zero-price": {
+    "input": {
+      "status": "0x1",
+      "effectiveGasPrice": "0x0",
+      "gasUsed": "0x64",
+      "logs": []
+    },
+    "output": {
+      "success": true,
+      "execution": 0,
+      "emitters": []
+    }
   }
 }
