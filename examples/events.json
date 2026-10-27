@@ -72,5 +72,30 @@
         4
       ]
     }
+  },
+  "repeated": {
+    "input": [
+      {
+        "topics": [
+          "a"
+        ]
+      },
+      {
+        "topics": [
+          "a",
+          "b"
+        ]
+      }
+    ],
+    "output": {
+      "counts": {
+        "a": 2
+      },
+      "unindexed": [],
+      "depths": [
+        1,
+        2
+      ]
+    }
   }
 }
