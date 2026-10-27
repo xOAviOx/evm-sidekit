@@ -12,5 +12,19 @@
       "fixed": "0.000000",
       "compact": "0"
     }
+  },
+  "whole": {
+    "input": {
+      "amount": 100,
+      "decimals": 2
+    },
+    "output": {
+      "parts": [
+        1,
+        0
+      ],
+      "fixed": "1.00",
+      "compact": "1"
+    }
   }
 }
