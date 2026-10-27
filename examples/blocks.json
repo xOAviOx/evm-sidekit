@@ -94,5 +94,17 @@
       "confirmations": 2,
       "remaining": 10
     }
+  },
+  "near-target": {
+    "input": {
+      "height": 11,
+      "head": 20,
+      "target": 11
+    },
+    "output": {
+      "depth": 9,
+      "confirmations": 10,
+      "remaining": 1
+    }
   }
 }
