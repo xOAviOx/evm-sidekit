@@ -16,5 +16,25 @@
         "a": 0
       }
     }
+  },
+  "simple": {
+    "input": [
+      [
+        "a",
+        "b",
+        1
+      ]
+    ],
+    "output": {
+      "volume": 1,
+      "participants": [
+        "a",
+        "b"
+      ],
+      "net": {
+        "a": -1,
+        "b": 1
+      }
+    }
   }
 }
