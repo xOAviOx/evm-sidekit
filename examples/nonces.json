@@ -49,5 +49,17 @@
       ],
       "first_gap": 4
     }
+  },
+  "reversed": {
+    "input": [
+      7,
+      6,
+      5
+    ],
+    "output": {
+      "duplicates": [],
+      "gaps": [],
+      "first_gap": 8
+    }
   }
 }
