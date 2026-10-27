@@ -61,5 +61,25 @@
         0
       ]
     }
+  },
+  "skewed": {
+    "input": {
+      "total": 7,
+      "weights": [
+        1,
+        100
+      ]
+    },
+    "output": {
+      "floor": [
+        0,
+        6
+      ],
+      "dust": 1,
+      "exact": [
+        0,
+        7
+      ]
+    }
   }
 }
