@@ -43,5 +43,27 @@
         "a"
       ]
     }
+  },
+  "duplicate": {
+    "input": {
+      "status": "0x1",
+      "effectiveGasPrice": "0x5",
+      "gasUsed": "0x10",
+      "logs": [
+        {
+          "address": "a"
+        },
+        {
+          "address": "a"
+        }
+      ]
+    },
+    "output": {
+      "success": true,
+      "execution": 80,
+      "emitters": [
+        "a"
+      ]
+    }
   }
 }
