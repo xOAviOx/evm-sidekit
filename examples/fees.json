@@ -63,5 +63,18 @@
       "priority": 2,
       "total": 3600
     }
+  },
+  "effective-no-room": {
+    "input": {
+      "base": 15,
+      "tip": 4,
+      "cap": 15,
+      "gas": 50
+    },
+    "output": {
+      "effective": 15,
+      "priority": 0,
+      "total": 750
+    }
   }
 }
