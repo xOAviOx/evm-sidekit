@@ -33,5 +33,21 @@
       "gaps": [],
       "first_gap": 2
     }
+  },
+  "missing": {
+    "input": [
+      3,
+      5
+    ],
+    "output": {
+      "duplicates": [],
+      "gaps": [
+        [
+          4,
+          4
+        ]
+      ],
+      "first_gap": 4
+    }
   }
 }
