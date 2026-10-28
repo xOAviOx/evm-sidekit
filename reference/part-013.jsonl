@@ -16,3 +16,4 @@
 {"index": "333700-333799", "entries": [{"id": 333777, "hex_id": "0x517d1", "name": "Oone Chain Devnet", "short_name": "oonedev", "symbol": "tOONE", "decimals": 18, "status": "unspecified"}]}
 {"index": "333800-333899", "entries": [{"id": 333888, "hex_id": "0x51840", "name": "Polis Testnet", "short_name": "sparta", "symbol": "tPOLIS", "decimals": 18, "status": "unspecified"}]}
 {"index": "333900-333999", "entries": [{"id": 333999, "hex_id": "0x518af", "name": "Polis Mainnet", "short_name": "olympus", "symbol": "POLIS", "decimals": 18, "status": "unspecified"}]}
+{"index": "335700-335799", "entries": [{"id": 335700, "hex_id": "0x51f54", "name": "Scenium", "short_name": "scenium", "symbol": "SCEN", "decimals": 18, "status": "unspecified"}]}
