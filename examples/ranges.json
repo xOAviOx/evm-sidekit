@@ -313,5 +313,29 @@
         3
       ]
     }
+  },
+  "single": {
+    "input": {
+      "start": 3,
+      "end": 3,
+      "size": 1
+    },
+    "output": {
+      "batches": [
+        [
+          3,
+          3
+        ]
+      ],
+      "filters": [
+        {
+          "fromBlock": "0x3",
+          "toBlock": "0x3"
+        }
+      ],
+      "sizes": [
+        1
+      ]
+    }
   }
 }
