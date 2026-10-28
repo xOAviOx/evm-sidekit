@@ -27,3 +27,4 @@
 {"index": "380900-380999", "entries": [{"id": 380929, "hex_id": "0x5d001", "name": "Silent Data Mainnet", "short_name": "silent-data-mainnet", "symbol": "ETH", "decimals": 18, "status": "unspecified"}]}
 {"index": "381100-381199", "entries": [{"id": 381185, "hex_id": "0x5d101", "name": "Silent Data Testnet", "short_name": "silent-data-testnet", "symbol": "ETH", "decimals": 18, "status": "unspecified"}]}
 {"index": "381900-381999", "entries": [{"id": 381931, "hex_id": "0x5d3eb", "name": "Metal C-Chain", "short_name": "metal", "symbol": "METAL", "decimals": 18, "status": "unspecified"}, {"id": 381932, "hex_id": "0x5d3ec", "name": "Metal Tahoe C-Chain", "short_name": "Tahoe", "symbol": "METAL", "decimals": 18, "status": "unspecified"}]}
+{"index": "383300-383399", "entries": [{"id": 383353, "hex_id": "0x5d979", "name": "CheeseChain", "short_name": "CheeseChain", "symbol": "CHEESE", "decimals": 18, "status": "unspecified"}]}
