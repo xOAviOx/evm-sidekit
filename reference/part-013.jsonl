@@ -29,3 +29,4 @@
 {"index": "381900-381999", "entries": [{"id": 381931, "hex_id": "0x5d3eb", "name": "Metal C-Chain", "short_name": "metal", "symbol": "METAL", "decimals": 18, "status": "unspecified"}, {"id": 381932, "hex_id": "0x5d3ec", "name": "Metal Tahoe C-Chain", "short_name": "Tahoe", "symbol": "METAL", "decimals": 18, "status": "unspecified"}]}
 {"index": "383300-383399", "entries": [{"id": 383353, "hex_id": "0x5d979", "name": "CheeseChain", "short_name": "CheeseChain", "symbol": "CHEESE", "decimals": 18, "status": "unspecified"}]}
 {"index": "404000-404099", "entries": [{"id": 404040, "hex_id": "0x62a48", "name": "Tipboxcoin Mainnet", "short_name": "TPBXm", "symbol": "TPBX", "decimals": 18, "status": "unspecified"}]}
+{"index": "411900-411999", "entries": [{"id": 411994, "hex_id": "0x6495a", "name": "PLN Network", "short_name": "pln", "symbol": "PLN", "decimals": 18, "status": "unspecified"}]}
