@@ -42,3 +42,4 @@
 {"index": "440000-440099", "entries": [{"id": 440017, "hex_id": "0x6b6d1", "name": "Graphite Mainnet", "short_name": "graphite", "symbol": "@G", "decimals": 18, "status": "unspecified"}]}
 {"index": "444400-444499", "entries": [{"id": 444444, "hex_id": "0x6c81c", "name": "Syndr L3 Sepolia", "short_name": "syndr", "symbol": "ETH", "decimals": 18, "status": "unspecified"}]}
 {"index": "444700-444799", "entries": [{"id": 444777, "hex_id": "0x6c969", "name": "EnteleKRON Mainnet", "short_name": "entelekron", "symbol": "ENK", "decimals": 18, "status": "incubating"}]}
+{"index": "444900-444999", "entries": [{"id": 444900, "hex_id": "0x6c9e4", "name": "Weelink Testnet", "short_name": "wlkt", "symbol": "tWLK", "decimals": 18, "status": "unspecified"}]}
