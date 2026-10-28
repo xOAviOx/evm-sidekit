@@ -39,3 +39,4 @@
 {"index": "428400-428499", "entries": [{"id": 428428, "hex_id": "0x6898c", "name": "Incentium", "short_name": "ict", "symbol": "ICT", "decimals": 18, "status": "unspecified"}]}
 {"index": "431100-431199", "entries": [{"id": 431140, "hex_id": "0x69424", "name": "Markr Go", "short_name": "markr-go", "symbol": "AVAX", "decimals": 18, "status": "incubating"}]}
 {"index": "432200-432299", "entries": [{"id": 432201, "hex_id": "0x69849", "name": "Dexalot Subnet Testnet", "short_name": "dexalot-testnet", "symbol": "ALOT", "decimals": 18, "status": "unspecified"}, {"id": 432204, "hex_id": "0x6984c", "name": "Dexalot Subnet", "short_name": "dexalot", "symbol": "ALOT", "decimals": 18, "status": "unspecified"}]}
+{"index": "440000-440099", "entries": [{"id": 440017, "hex_id": "0x6b6d1", "name": "Graphite Mainnet", "short_name": "graphite", "symbol": "@G", "decimals": 18, "status": "unspecified"}]}
