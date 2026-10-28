@@ -17,3 +17,7 @@ class TestRanges(unittest.TestCase):
                 {"fromBlock": "0x5", "toBlock": "0x6"},
             ],
         )
+
+    def test_sizes(self):
+        result = ranges.sizes({"start": 2, "end": 6, "size": 3})
+        self.assertEqual(result, [3, 2])
