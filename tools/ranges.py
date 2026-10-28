@@ -12,3 +12,8 @@ def batches(data):
 def filters(data):
     """Build hexadecimal log filter bounds."""
     return [{"fromBlock": hex(a), "toBlock": hex(b)} for a, b in batches(data)]
+
+
+def sizes(data):
+    """Report blocks per batch."""
+    return [b - a + 1 for a, b in batches(data)]
