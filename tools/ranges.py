@@ -7,3 +7,8 @@ def batches(data):
     if not (0 <= a <= b and n > 0):
         raise ValueError("Expected 0<=a<=b and n>0")
     return [[i, min(i + n - 1, b)] for i in range(a, b + 1, n)]
+
+
+def filters(data):
+    """Build hexadecimal log filter bounds."""
+    return [{"fromBlock": hex(a), "toBlock": hex(b)} for a, b in batches(data)]
