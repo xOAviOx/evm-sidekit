@@ -5,3 +5,4 @@
 {"index": "314100-314199", "entries": [{"id": 314159, "hex_id": "0x4cb2f", "name": "Filecoin - Calibration testnet", "short_name": "filecoin-calibration", "symbol": "tFIL", "decimals": 18, "status": "unspecified"}]}
 {"index": "320200-320299", "entries": [{"id": 320261, "hex_id": "0x4e305", "name": "Numen Testnet", "short_name": "tnumn", "symbol": "tNUMN", "decimals": 18, "status": "unspecified"}]}
 {"index": "322200-322299", "entries": [{"id": 322202, "hex_id": "0x4ea9a", "name": "Parex Mainnet", "short_name": "parex", "symbol": "PRX", "decimals": 18, "status": "unspecified"}]}
+{"index": "323200-323299", "entries": [{"id": 323213, "hex_id": "0x4ee8d", "name": "Bloom Genesis Testnet", "short_name": "BGBC-Testnet", "symbol": "BGBC", "decimals": 18, "status": "unspecified"}]}
