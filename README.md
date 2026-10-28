@@ -40,3 +40,4 @@ when the commits were created.
 | [receipts](guides/receipts.md) | Summarize RPC transaction receipts |
 | [transactions](guides/transactions.md) | Analyze RPC transaction arrays |
 | [blocks](guides/blocks.md) | Compare a block height with a chain head |
+| [ranges](guides/ranges.md) | Break an inclusive block interval into RPC batches |
