@@ -30,3 +30,4 @@
 {"index": "383300-383399", "entries": [{"id": 383353, "hex_id": "0x5d979", "name": "CheeseChain", "short_name": "CheeseChain", "symbol": "CHEESE", "decimals": 18, "status": "unspecified"}]}
 {"index": "404000-404099", "entries": [{"id": 404040, "hex_id": "0x62a48", "name": "Tipboxcoin Mainnet", "short_name": "TPBXm", "symbol": "TPBX", "decimals": 18, "status": "unspecified"}]}
 {"index": "411900-411999", "entries": [{"id": 411994, "hex_id": "0x6495a", "name": "PLN Network", "short_name": "pln", "symbol": "PLN", "decimals": 18, "status": "unspecified"}]}
+{"index": "413400-413499", "entries": [{"id": 413413, "hex_id": "0x64ee5", "name": "AIE Testnet", "short_name": "aie", "symbol": "AIE", "decimals": 18, "status": "unspecified"}]}
