@@ -47,3 +47,4 @@
 {"index": "471100-471199", "entries": [{"id": 471100, "hex_id": "0x7303c", "name": "Patex Sepolia Testnet", "short_name": "psep", "symbol": "ETH", "decimals": 18, "status": "unspecified"}]}
 {"index": "473800-473899", "entries": [{"id": 473861, "hex_id": "0x73b05", "name": "Ultra Pro Mainnet", "short_name": "ultrapro", "symbol": "UPRO", "decimals": 18, "status": "unspecified"}]}
 {"index": "474100-474199", "entries": [{"id": 474142, "hex_id": "0x73c1e", "name": "OpenChain Mainnet", "short_name": "oc", "symbol": "OPC", "decimals": 10, "status": "unspecified"}]}
+{"index": "482100-482199", "entries": [{"id": 482120, "hex_id": "0x75b48", "name": "Bitcoin Swap", "short_name": "btcwchain", "symbol": "BTCw", "decimals": 18, "status": "active"}]}
