@@ -45,3 +45,4 @@
 {"index": "444900-444999", "entries": [{"id": 444900, "hex_id": "0x6c9e4", "name": "Weelink Testnet", "short_name": "wlkt", "symbol": "tWLK", "decimals": 18, "status": "unspecified"}]}
 {"index": "450800-450899", "entries": [{"id": 450815, "hex_id": "0x6e0ff", "name": "Maroo Testnet", "short_name": "maroo-testnet", "symbol": "tOKRW", "decimals": 18, "status": "unspecified"}]}
 {"index": "471100-471199", "entries": [{"id": 471100, "hex_id": "0x7303c", "name": "Patex Sepolia Testnet", "short_name": "psep", "symbol": "ETH", "decimals": 18, "status": "unspecified"}]}
+{"index": "473800-473899", "entries": [{"id": 473861, "hex_id": "0x73b05", "name": "Ultra Pro Mainnet", "short_name": "ultrapro", "symbol": "UPRO", "decimals": 18, "status": "unspecified"}]}
