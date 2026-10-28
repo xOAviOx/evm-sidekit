@@ -22,3 +22,4 @@
 {"index": "355100-355199", "entries": [{"id": 355110, "hex_id": "0x56b26", "name": "Bitfinity Network Mainnet", "short_name": "bitfinity-mainnet", "symbol": "BTF", "decimals": 18, "status": "unspecified"}, {"id": 355113, "hex_id": "0x56b29", "name": "Bitfinity Network Testnet", "short_name": "bitfinity-testnet", "symbol": "BTF", "decimals": 18, "status": "unspecified"}]}
 {"index": "360800-360899", "entries": [{"id": 360890, "hex_id": "0x581ba", "name": "LAVITA Mainnet", "short_name": "lavita-mainnet", "symbol": "vTFUEL", "decimals": 18, "status": "unspecified"}]}
 {"index": "363600-363699", "entries": [{"id": 363636, "hex_id": "0x58c74", "name": "Digit Soul Smart Chain 2", "short_name": "DS2", "symbol": "DGC", "decimals": 18, "status": "unspecified"}]}
+{"index": "369300-369399", "entries": [{"id": 369369, "hex_id": "0x5a2d9", "name": "Denergy Network", "short_name": "den-mainnet", "symbol": "WATT", "decimals": 18, "status": "unspecified"}]}
