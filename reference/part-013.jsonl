@@ -10,3 +10,4 @@
 {"index": "325000-325099", "entries": [{"id": 325000, "hex_id": "0x4f588", "name": "Camp Network Testnet V2", "short_name": "CampV2", "symbol": "ETH", "decimals": 18, "status": "unspecified"}]}
 {"index": "327100-327199", "entries": [{"id": 327126, "hex_id": "0x4fdd6", "name": "WABA Chain Mainnet", "short_name": "waba", "symbol": "WABA", "decimals": 18, "status": "unspecified"}]}
 {"index": "328500-328599", "entries": [{"id": 328527, "hex_id": "0x5034f", "name": "Nal Mainnet", "short_name": "nal", "symbol": "ETH", "decimals": 18, "status": "unspecified"}]}
+{"index": "330800-330899", "entries": [{"id": 330844, "hex_id": "0x50c5c", "name": "TTcoin Smart Chain Mainnet", "short_name": "tc", "symbol": "TC", "decimals": 18, "status": "unspecified"}]}
