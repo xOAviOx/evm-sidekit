@@ -3,3 +3,4 @@
 {"index": "309000-309099", "entries": [{"id": 309075, "hex_id": "0x4b753", "name": "One World Chain Mainnet", "short_name": "OWCTm", "symbol": "OWCT", "decimals": 18, "status": "unspecified"}]}
 {"index": "313300-313399", "entries": [{"id": 313313, "hex_id": "0x4c7e1", "name": "Sahara AI Testnet", "short_name": "saharatest", "symbol": "SAHARA", "decimals": 18, "status": "unspecified"}]}
 {"index": "314100-314199", "entries": [{"id": 314159, "hex_id": "0x4cb2f", "name": "Filecoin - Calibration testnet", "short_name": "filecoin-calibration", "symbol": "tFIL", "decimals": 18, "status": "unspecified"}]}
+{"index": "320200-320299", "entries": [{"id": 320261, "hex_id": "0x4e305", "name": "Numen Testnet", "short_name": "tnumn", "symbol": "tNUMN", "decimals": 18, "status": "unspecified"}]}
