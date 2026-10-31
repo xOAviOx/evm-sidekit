@@ -150,5 +150,21 @@
         4
       ]
     }
+  },
+  "single": {
+    "input": [
+      1,
+      2
+    ],
+    "output": {
+      "intervals": [
+        1
+      ],
+      "typical": 1,
+      "slowest": [
+        1,
+        2
+      ]
+    }
   }
 }
