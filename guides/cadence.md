@@ -13,3 +13,15 @@ python3 run.py cadence intervals '[100,112,136,148]'
 ```json
 [12, 24, 12]
 ```
+
+## `typical`
+
+Estimate cadence by median interval.
+
+```sh
+python3 run.py cadence typical '[100,112,136,148]'
+```
+
+```json
+12
+```
