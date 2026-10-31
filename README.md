@@ -41,3 +41,4 @@ when the commits were created.
 | [transactions](guides/transactions.md) | Analyze RPC transaction arrays |
 | [blocks](guides/blocks.md) | Compare a block height with a chain head |
 | [ranges](guides/ranges.md) | Break an inclusive block interval into RPC batches |
+| [cadence](guides/cadence.md) | Measure ordered block times in Unix seconds |
