@@ -25,3 +25,15 @@ python3 run.py cadence typical '[100,112,136,148]'
 ```json
 12
 ```
+
+## `slowest`
+
+Locate the endpoints of the longest interval.
+
+```sh
+python3 run.py cadence slowest '[100,112,136,148]'
+```
+
+```json
+[112, 136]
+```
