@@ -4,3 +4,4 @@
 {"index": "490000-490099", "entries": [{"id": 490000, "hex_id": "0x77a10", "name": "Autonomys Taurus Testnet", "short_name": "ATN-deprecated", "symbol": "AI3", "decimals": 18, "status": "deprecated"}, {"id": 490092, "hex_id": "0x77a6c", "name": "PUMPFI CHAIN TESTNET", "short_name": "pumpfi-testnet", "symbol": "PMPT", "decimals": 18, "status": "unspecified"}]}
 {"index": "504400-504499", "entries": [{"id": 504441, "hex_id": "0x7b279", "name": "Playdapp Network", "short_name": "PDA", "symbol": "PDA", "decimals": 18, "status": "unspecified"}]}
 {"index": "511100-511199", "entries": [{"id": 511111, "hex_id": "0x7cc87", "name": "Alpha Chain Testnet", "short_name": "alpha-testnet", "symbol": "ETH", "decimals": 18, "status": "unspecified"}]}
+{"index": "512500-512599", "entries": [{"id": 512512, "hex_id": "0x7d200", "name": "CMP-Testnet", "short_name": "cmp", "symbol": "CMP", "decimals": 18, "status": "unspecified"}]}
