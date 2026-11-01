@@ -1,3 +1,4 @@
 {"index": "484700-484799", "entries": [{"id": 484752, "hex_id": "0x76590", "name": "World Chain Sepolia Testnet Deprecated", "short_name": "wcsep-dep", "symbol": "ETH", "decimals": 18, "status": "deprecated"}]}
 {"index": "485500-485599", "entries": [{"id": 485590, "hex_id": "0x768d6", "name": "Gully Chain Testnet", "short_name": "gully-test", "symbol": "ETH", "decimals": 18, "status": "unspecified"}]}
 {"index": "486400-486499", "entries": [{"id": 486487, "hex_id": "0x76c57", "name": "Gobbl Testnet", "short_name": "gbl-testnet", "symbol": "GOBBL", "decimals": 18, "status": "unspecified"}]}
+{"index": "490000-490099", "entries": [{"id": 490000, "hex_id": "0x77a10", "name": "Autonomys Taurus Testnet", "short_name": "ATN-deprecated", "symbol": "AI3", "decimals": 18, "status": "deprecated"}, {"id": 490092, "hex_id": "0x77a6c", "name": "PUMPFI CHAIN TESTNET", "short_name": "pumpfi-testnet", "symbol": "PMPT", "decimals": 18, "status": "unspecified"}]}
