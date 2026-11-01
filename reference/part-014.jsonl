@@ -16,3 +16,4 @@
 {"index": "541700-541799", "entries": [{"id": 541764, "hex_id": "0x84444", "name": "OverProtocol Testnet", "short_name": "overprotocol-testnet", "symbol": "OVER", "decimals": 18, "status": "unspecified"}]}
 {"index": "543200-543299", "entries": [{"id": 543210, "hex_id": "0x849ea", "name": "ZERO Network", "short_name": "zero-network", "symbol": "ETH", "decimals": 18, "status": "deprecated"}]}
 {"index": "552900-552999", "entries": [{"id": 552981, "hex_id": "0x87015", "name": "One World Chain Testnet", "short_name": "OWCTt", "symbol": "OWCT", "decimals": 18, "status": "unspecified"}]}
+{"index": "555500-555599", "entries": [{"id": 555555, "hex_id": "0x87a23", "name": "Pentagon Testnet", "short_name": "pentagon-testnet", "symbol": "PEN", "decimals": 18, "status": "unspecified"}]}
