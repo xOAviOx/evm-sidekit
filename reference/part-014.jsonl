@@ -19,3 +19,4 @@
 {"index": "555500-555599", "entries": [{"id": 555555, "hex_id": "0x87a23", "name": "Pentagon Testnet", "short_name": "pentagon-testnet", "symbol": "PEN", "decimals": 18, "status": "unspecified"}]}
 {"index": "555600-555699", "entries": [{"id": 555666, "hex_id": "0x87a92", "name": "Eclipse Testnet", "short_name": "eclipset", "symbol": "ECLPS", "decimals": 18, "status": "unspecified"}]}
 {"index": "555700-555799", "entries": [{"id": 555777, "hex_id": "0x87b01", "name": "Xsolla ZK Sepolia Testnet", "short_name": "xsollazk-sepolia", "symbol": "ETH", "decimals": 18, "status": "unspecified"}]}
+{"index": "555800-555899", "entries": [{"id": 555888, "hex_id": "0x87b70", "name": "DustBoy IoT", "short_name": "DustBoy_IoT", "symbol": "DST", "decimals": 18, "status": "active"}]}
