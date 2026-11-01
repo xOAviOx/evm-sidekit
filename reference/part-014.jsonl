@@ -24,3 +24,4 @@
 {"index": "563300-563399", "entries": [{"id": 563321, "hex_id": "0x89879", "name": "PeerCash Testnet", "short_name": "pctest", "symbol": "PEER", "decimals": 18, "status": "unspecified"}]}
 {"index": "612000-612099", "entries": [{"id": 612044, "hex_id": "0x956cc", "name": "ONE Chain Testnet", "short_name": "tone", "symbol": "tONE", "decimals": 18, "status": "unspecified"}, {"id": 612055, "hex_id": "0x956d7", "name": "ONE Chain Mainnet", "short_name": "one", "symbol": "ONE", "decimals": 18, "status": "unspecified"}]}
 {"index": "620100-620199", "entries": [{"id": 620156, "hex_id": "0x9767c", "name": "PeerCash", "short_name": "peer", "symbol": "PEER", "decimals": 18, "status": "unspecified"}]}
+{"index": "621800-621899", "entries": [{"id": 621847, "hex_id": "0x97d17", "name": "DJT Testnet", "short_name": "DJT", "symbol": "DJT", "decimals": 18, "status": "unspecified"}]}
