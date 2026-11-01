@@ -38,3 +38,4 @@
 {"index": "685600-685699", "entries": [{"id": 685685, "hex_id": "0xa7675", "name": "Gensyn Testnet Deprecated", "short_name": "gensyn-testnet-deprecated", "symbol": "ETH", "decimals": 18, "status": "deprecated"}, {"id": 685689, "hex_id": "0xa7679", "name": "Gensyn Mainnet", "short_name": "gensyn-mainnet", "symbol": "ETH", "decimals": 18, "status": "active"}]}
 {"index": "686800-686899", "entries": [{"id": 686868, "hex_id": "0xa7b14", "name": "Won Network", "short_name": "WonChain", "symbol": "WON", "decimals": 18, "status": "unspecified"}]}
 {"index": "695500-695599", "entries": [{"id": 695569, "hex_id": "0xa9d11", "name": "Pyrope Testnet", "short_name": "pyrope", "symbol": "ETH", "decimals": 18, "status": "unspecified"}]}
+{"index": "696900-696999", "entries": [{"id": 696969, "hex_id": "0xaa289", "name": "Galadriel Devnet", "short_name": "galadriel-devnet", "symbol": "GAL", "decimals": 18, "status": "unspecified"}]}
