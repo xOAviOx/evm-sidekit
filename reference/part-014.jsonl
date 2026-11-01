@@ -30,3 +30,4 @@
 {"index": "631500-631599", "entries": [{"id": 631571, "hex_id": "0x9a313", "name": "Polter Testnet", "short_name": "poltergeist", "symbol": "GHST", "decimals": 18, "status": "active"}]}
 {"index": "641200-641299", "entries": [{"id": 641230, "hex_id": "0x9c8ce", "name": "Bear Network Chain Mainnet", "short_name": "BRNKC", "symbol": "BRNKC", "decimals": 18, "status": "unspecified"}]}
 {"index": "651900-651999", "entries": [{"id": 651940, "hex_id": "0x9f2a4", "name": "ALL Mainnet", "short_name": "ALL", "symbol": "ALL", "decimals": 18, "status": "unspecified"}]}
+{"index": "656400-656499", "entries": [{"id": 656476, "hex_id": "0xa045c", "name": "EDU Chain Testnet", "short_name": "open-campus-codex", "symbol": "EDU", "decimals": 18, "status": "unspecified"}]}
