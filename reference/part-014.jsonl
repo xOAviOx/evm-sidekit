@@ -43,3 +43,4 @@
 {"index": "706800-706899", "entries": [{"id": 706883, "hex_id": "0xac943", "name": "Fidesinnova", "short_name": "Fidesinnova", "symbol": "FDS", "decimals": 18, "status": "unspecified"}]}
 {"index": "710400-710499", "entries": [{"id": 710420, "hex_id": "0xad714", "name": "Tiltyard Mainnet Subnet", "short_name": "tiltyardmainnet", "symbol": "TILT", "decimals": 18, "status": "unspecified"}]}
 {"index": "710800-710899", "entries": [{"id": 710823, "hex_id": "0xad8a7", "name": "PYRAX Forge", "short_name": "pyrax-forge", "symbol": "PYRX", "decimals": 18, "status": "unspecified"}]}
+{"index": "713700-713799", "entries": [{"id": 713715, "hex_id": "0xae3f3", "name": "Sei Devnet", "short_name": "sei-devnet", "symbol": "SEI", "decimals": 18, "status": "deprecated"}]}
