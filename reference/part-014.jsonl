@@ -32,3 +32,4 @@
 {"index": "651900-651999", "entries": [{"id": 651940, "hex_id": "0x9f2a4", "name": "ALL Mainnet", "short_name": "ALL", "symbol": "ALL", "decimals": 18, "status": "unspecified"}]}
 {"index": "656400-656499", "entries": [{"id": 656476, "hex_id": "0xa045c", "name": "EDU Chain Testnet", "short_name": "open-campus-codex", "symbol": "EDU", "decimals": 18, "status": "unspecified"}]}
 {"index": "660200-660299", "entries": [{"id": 660279, "hex_id": "0xa1337", "name": "Xai Mainnet", "short_name": "xai", "symbol": "XAI", "decimals": 18, "status": "unspecified"}]}
+{"index": "666600-666699", "entries": [{"id": 666666, "hex_id": "0xa2c2a", "name": "Vision - Vpioneer Test Chain", "short_name": "vpioneer", "symbol": "VS", "decimals": 18, "status": "unspecified"}]}
