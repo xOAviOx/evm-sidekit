@@ -5,3 +5,4 @@
 {"index": "504400-504499", "entries": [{"id": 504441, "hex_id": "0x7b279", "name": "Playdapp Network", "short_name": "PDA", "symbol": "PDA", "decimals": 18, "status": "unspecified"}]}
 {"index": "511100-511199", "entries": [{"id": 511111, "hex_id": "0x7cc87", "name": "Alpha Chain Testnet", "short_name": "alpha-testnet", "symbol": "ETH", "decimals": 18, "status": "unspecified"}]}
 {"index": "512500-512599", "entries": [{"id": 512512, "hex_id": "0x7d200", "name": "CMP-Testnet", "short_name": "cmp", "symbol": "CMP", "decimals": 18, "status": "unspecified"}]}
+{"index": "513100-513199", "entries": [{"id": 513100, "hex_id": "0x7d44c", "name": "EthereumFair", "short_name": "ethf", "symbol": "ETHF", "decimals": 18, "status": "unspecified"}]}
