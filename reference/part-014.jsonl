@@ -42,3 +42,4 @@
 {"index": "698300-698399", "entries": [{"id": 698369, "hex_id": "0xaa801", "name": "Primea Network Mainnet", "short_name": "goldpn", "symbol": "GOLDPN", "decimals": 18, "status": "unspecified"}]}
 {"index": "706800-706899", "entries": [{"id": 706883, "hex_id": "0xac943", "name": "Fidesinnova", "short_name": "Fidesinnova", "symbol": "FDS", "decimals": 18, "status": "unspecified"}]}
 {"index": "710400-710499", "entries": [{"id": 710420, "hex_id": "0xad714", "name": "Tiltyard Mainnet Subnet", "short_name": "tiltyardmainnet", "symbol": "TILT", "decimals": 18, "status": "unspecified"}]}
+{"index": "710800-710899", "entries": [{"id": 710823, "hex_id": "0xad8a7", "name": "PYRAX Forge", "short_name": "pyrax-forge", "symbol": "PYRX", "decimals": 18, "status": "unspecified"}]}
