@@ -13,3 +13,15 @@ python3 run.py nonces duplicates '[1,2,4,4,5]'
 ```json
 [4]
 ```
+
+## `gaps`
+
+Locate closed ranges of missing nonces between observations.
+
+```sh
+python3 run.py nonces gaps '[1,2,4,4,5]'
+```
+
+```json
+[[3, 3]]
+```
