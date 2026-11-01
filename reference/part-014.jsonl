@@ -28,3 +28,4 @@
 {"index": "622200-622299", "entries": [{"id": 622277, "hex_id": "0x97ec5", "name": "Hypra Mainnet", "short_name": "hyp", "symbol": "HYP", "decimals": 18, "status": "unspecified"}]}
 {"index": "622400-622499", "entries": [{"id": 622463, "hex_id": "0x97f7f", "name": "Atlas", "short_name": "atlas-testnet", "symbol": "TON", "decimals": 18, "status": "unspecified"}]}
 {"index": "631500-631599", "entries": [{"id": 631571, "hex_id": "0x9a313", "name": "Polter Testnet", "short_name": "poltergeist", "symbol": "GHST", "decimals": 18, "status": "active"}]}
+{"index": "641200-641299", "entries": [{"id": 641230, "hex_id": "0x9c8ce", "name": "Bear Network Chain Mainnet", "short_name": "BRNKC", "symbol": "BRNKC", "decimals": 18, "status": "unspecified"}]}
