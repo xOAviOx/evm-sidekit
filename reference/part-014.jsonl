@@ -7,3 +7,4 @@
 {"index": "512500-512599", "entries": [{"id": 512512, "hex_id": "0x7d200", "name": "CMP-Testnet", "short_name": "cmp", "symbol": "CMP", "decimals": 18, "status": "unspecified"}]}
 {"index": "513100-513199", "entries": [{"id": 513100, "hex_id": "0x7d44c", "name": "EthereumFair", "short_name": "ethf", "symbol": "ETHF", "decimals": 18, "status": "unspecified"}]}
 {"index": "524200-524299", "entries": [{"id": 524287, "hex_id": "0x7ffff", "name": "Mersennet Privacy Testnet", "short_name": "mrsnp", "symbol": "MRSN", "decimals": 18, "status": "incubating"}]}
+{"index": "526900-526999", "entries": [{"id": 526916, "hex_id": "0x80a44", "name": "DoCoin Community Chain", "short_name": "DoCoin", "symbol": "DCT", "decimals": 18, "status": "unspecified"}]}
