@@ -146,5 +146,15 @@
       ],
       "first_gap": 2
     }
+  },
+  "genesis": {
+    "input": [
+      0
+    ],
+    "output": {
+      "duplicates": [],
+      "gaps": [],
+      "first_gap": 1
+    }
   }
 }
