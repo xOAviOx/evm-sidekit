@@ -45,3 +45,4 @@
 {"index": "710800-710899", "entries": [{"id": 710823, "hex_id": "0xad8a7", "name": "PYRAX Forge", "short_name": "pyrax-forge", "symbol": "PYRX", "decimals": 18, "status": "unspecified"}]}
 {"index": "713700-713799", "entries": [{"id": 713715, "hex_id": "0xae3f3", "name": "Sei Devnet", "short_name": "sei-devnet", "symbol": "SEI", "decimals": 18, "status": "deprecated"}]}
 {"index": "715100-715199", "entries": [{"id": 715131, "hex_id": "0xae97b", "name": "Zether Mainnet", "short_name": "zth", "symbol": "ZTH", "decimals": 18, "status": "unspecified"}]}
+{"index": "716700-716799", "entries": [{"id": 716777, "hex_id": "0xaefe9", "name": "GOAL Chain", "short_name": "gcm", "symbol": "GCM", "decimals": 18, "status": "unspecified"}]}
