@@ -27,3 +27,4 @@
 {"index": "621800-621899", "entries": [{"id": 621847, "hex_id": "0x97d17", "name": "DJT Testnet", "short_name": "DJT", "symbol": "DJT", "decimals": 18, "status": "unspecified"}]}
 {"index": "622200-622299", "entries": [{"id": 622277, "hex_id": "0x97ec5", "name": "Hypra Mainnet", "short_name": "hyp", "symbol": "HYP", "decimals": 18, "status": "unspecified"}]}
 {"index": "622400-622499", "entries": [{"id": 622463, "hex_id": "0x97f7f", "name": "Atlas", "short_name": "atlas-testnet", "symbol": "TON", "decimals": 18, "status": "unspecified"}]}
+{"index": "631500-631599", "entries": [{"id": 631571, "hex_id": "0x9a313", "name": "Polter Testnet", "short_name": "poltergeist", "symbol": "GHST", "decimals": 18, "status": "active"}]}
