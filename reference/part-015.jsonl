@@ -36,3 +36,4 @@
 {"index": "839900-839999", "entries": [{"id": 839999, "hex_id": "0xcd13f", "name": "exSat Testnet", "short_name": "txsat", "symbol": "BTC", "decimals": 18, "status": "unspecified"}]}
 {"index": "840000-840099", "entries": [{"id": 840000, "hex_id": "0xcd140", "name": "RUNEVM Testnet", "short_name": "runevm-test", "symbol": "tBTC", "decimals": 8, "status": "unspecified"}]}
 {"index": "846000-846099", "entries": [{"id": 846000, "hex_id": "0xce8b0", "name": "4GoodNetwork", "short_name": "bloqs4good", "symbol": "APTA", "decimals": 18, "status": "unspecified"}]}
+{"index": "853200-853299", "entries": [{"id": 853211, "hex_id": "0xd04db", "name": "Testethiq", "short_name": "testethiq", "symbol": "ETH", "decimals": 18, "status": "unspecified"}]}
