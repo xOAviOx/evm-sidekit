@@ -13,3 +13,8 @@ def counts(logs):
 def unindexed(logs):
     """Locate logs without topics."""
     return [i for i, r in enumerate(logs) if not r["topics"]]
+
+
+def depths(logs):
+    """Count topics in each event."""
+    return [len(r["topics"]) for r in logs]
