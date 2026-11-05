@@ -2,3 +2,4 @@
 {"index": "920000-920099", "entries": [{"id": 920000, "hex_id": "0xe09c0", "name": "Posichain Devnet Shard 0", "short_name": "psc-d-s0", "symbol": "POSI", "decimals": 18, "status": "unspecified"}, {"id": 920001, "hex_id": "0xe09c1", "name": "Posichain Devnet Shard 1", "short_name": "psc-d-s1", "symbol": "POSI", "decimals": 18, "status": "unspecified"}]}
 {"index": "923000-923099", "entries": [{"id": 923018, "hex_id": "0xe158a", "name": "FNCY Testnet", "short_name": "tFNCY", "symbol": "FNCY", "decimals": 18, "status": "unspecified"}]}
 {"index": "955000-955099", "entries": [{"id": 955081, "hex_id": "0xe92c9", "name": "Jono12 Subnet", "short_name": "jono12", "symbol": "JONO", "decimals": 18, "status": "unspecified"}]}
+{"index": "955300-955399", "entries": [{"id": 955305, "hex_id": "0xe93a9", "name": "Eluvio Content Fabric", "short_name": "elv", "symbol": "ELV", "decimals": 18, "status": "unspecified"}]}
