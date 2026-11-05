@@ -8,3 +8,8 @@ def counts(logs):
     return dict(
         collections.Counter(r["topics"][0].lower() for r in logs if r["topics"])
     )
+
+
+def unindexed(logs):
+    """Locate logs without topics."""
+    return [i for i, r in enumerate(logs) if not r["topics"]]
