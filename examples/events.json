@@ -200,5 +200,13 @@
         0
       ]
     }
+  },
+  "none": {
+    "input": [],
+    "output": {
+      "counts": {},
+      "unindexed": [],
+      "depths": []
+    }
   }
 }
