@@ -39,3 +39,4 @@
 {"index": "853200-853299", "entries": [{"id": 853211, "hex_id": "0xd04db", "name": "Testethiq", "short_name": "testethiq", "symbol": "ETH", "decimals": 18, "status": "unspecified"}]}
 {"index": "855400-855499", "entries": [{"id": 855456, "hex_id": "0xd0da0", "name": "Dodao", "short_name": "dodao", "symbol": "DODAO", "decimals": 18, "status": "unspecified"}]}
 {"index": "879100-879199", "entries": [{"id": 879151, "hex_id": "0xd6a2f", "name": "BlocX Mainnet", "short_name": "blx", "symbol": "BLX", "decimals": 18, "status": "unspecified"}]}
+{"index": "886600-886699", "entries": [{"id": 886699, "hex_id": "0xd87ab", "name": "Miracle Chain Testnet", "short_name": "MIRXTEST", "symbol": "PNIC", "decimals": 18, "status": "active"}]}
