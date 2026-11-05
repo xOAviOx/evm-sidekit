@@ -18,3 +18,4 @@
 {"index": "778800-778899", "entries": [{"id": 778889, "hex_id": "0xbe289", "name": "Unitsky String Technologies", "short_name": "ust", "symbol": "UST", "decimals": 18, "status": "unspecified"}]}
 {"index": "786700-786799", "entries": [{"id": 786786, "hex_id": "0xc0162", "name": "Zebro Smart Chain", "short_name": "zebro", "symbol": "ZEBRO", "decimals": 18, "status": "unspecified"}]}
 {"index": "787100-787199", "entries": [{"id": 787111, "hex_id": "0xc02a7", "name": "NVNM Chain Testnet", "short_name": "nvnm-testnet", "symbol": "mUSD", "decimals": 18, "status": "unspecified"}]}
+{"index": "787800-787899", "entries": [{"id": 787878, "hex_id": "0xc05a6", "name": "WANNA Chain", "short_name": "wanna", "symbol": "WANNA", "decimals": 18, "status": "unspecified"}]}
