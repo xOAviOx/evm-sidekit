@@ -44,3 +44,4 @@
 {"index": "888900-888999", "entries": [{"id": 888991, "hex_id": "0xd909f", "name": "Unite Testnet", "short_name": "unitetestnet", "symbol": "UNITE", "decimals": 18, "status": "active"}, {"id": 888999, "hex_id": "0xd90a7", "name": "Droox Chain", "short_name": "droox", "symbol": "DROOX", "decimals": 18, "status": "unspecified"}]}
 {"index": "900000-900099", "entries": [{"id": 900000, "hex_id": "0xdbba0", "name": "Posichain Mainnet Shard 0", "short_name": "psc-s0", "symbol": "POSI", "decimals": 18, "status": "unspecified"}]}
 {"index": "900100-900199", "entries": [{"id": 900190, "hex_id": "0xdbc5e", "name": "CryptoChain", "short_name": "cryptochain", "symbol": "CRTC", "decimals": 18, "status": "unspecified"}]}
+{"index": "910000-910099", "entries": [{"id": 910000, "hex_id": "0xde2b0", "name": "Posichain Testnet Shard 0", "short_name": "psc-t-s0", "symbol": "POSI", "decimals": 18, "status": "unspecified"}]}
