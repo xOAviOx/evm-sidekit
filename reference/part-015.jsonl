@@ -40,3 +40,4 @@
 {"index": "855400-855499", "entries": [{"id": 855456, "hex_id": "0xd0da0", "name": "Dodao", "short_name": "dodao", "symbol": "DODAO", "decimals": 18, "status": "unspecified"}]}
 {"index": "879100-879199", "entries": [{"id": 879151, "hex_id": "0xd6a2f", "name": "BlocX Mainnet", "short_name": "blx", "symbol": "BLX", "decimals": 18, "status": "unspecified"}]}
 {"index": "886600-886699", "entries": [{"id": 886699, "hex_id": "0xd87ab", "name": "Miracle Chain Testnet", "short_name": "MIRXTEST", "symbol": "PNIC", "decimals": 18, "status": "active"}]}
+{"index": "888800-888899", "entries": [{"id": 888882, "hex_id": "0xd9032", "name": "REXX Mainnet", "short_name": "REXX", "symbol": "REXX", "decimals": 18, "status": "unspecified"}, {"id": 888888, "hex_id": "0xd9038", "name": "Vision - Mainnet", "short_name": "vision", "symbol": "VS", "decimals": 18, "status": "unspecified"}]}
