@@ -46,3 +46,4 @@
 {"index": "900100-900199", "entries": [{"id": 900190, "hex_id": "0xdbc5e", "name": "CryptoChain", "short_name": "cryptochain", "symbol": "CRTC", "decimals": 18, "status": "unspecified"}]}
 {"index": "910000-910099", "entries": [{"id": 910000, "hex_id": "0xde2b0", "name": "Posichain Testnet Shard 0", "short_name": "psc-t-s0", "symbol": "POSI", "decimals": 18, "status": "unspecified"}]}
 {"index": "911800-911899", "entries": [{"id": 911867, "hex_id": "0xde9fb", "name": "Odyssey Testnet", "short_name": "odyssey-testnet", "symbol": "ETH", "decimals": 18, "status": "unspecified"}]}
+{"index": "912500-912599", "entries": [{"id": 912559, "hex_id": "0xdecaf", "name": "Astria EVM Dusknet", "short_name": "ria-dev", "symbol": "RIA", "decimals": 18, "status": "unspecified"}]}
