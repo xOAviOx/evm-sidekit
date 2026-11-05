@@ -15,3 +15,9 @@ class TestEvents(unittest.TestCase):
             [{"topics": ["0xaa", "0x01"]}, {"topics": []}, {"topics": ["0xaa"]}]
         )
         self.assertEqual(result, [1])
+
+    def test_depths(self):
+        result = events.depths(
+            [{"topics": ["0xaa", "0x01"]}, {"topics": []}, {"topics": ["0xaa"]}]
+        )
+        self.assertEqual(result, [2, 0, 1])
