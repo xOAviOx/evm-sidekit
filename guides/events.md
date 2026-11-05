@@ -25,3 +25,15 @@ python3 run.py events unindexed '[{"topics":[]},{"topics":["0xff"]}]'
 ```json
 [0]
 ```
+
+## `depths`
+
+Count topics in each event.
+
+```sh
+python3 run.py events depths '[{"topics":[]},{"topics":["0xff"]}]'
+```
+
+```json
+[0, 1]
+```
