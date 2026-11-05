@@ -47,3 +47,4 @@
 {"index": "715100-715199", "entries": [{"id": 715131, "hex_id": "0xae97b", "name": "Zether Mainnet", "short_name": "zth", "symbol": "ZTH", "decimals": 18, "status": "unspecified"}]}
 {"index": "716700-716799", "entries": [{"id": 716777, "hex_id": "0xaefe9", "name": "GOAL Chain", "short_name": "gcm", "symbol": "GCM", "decimals": 18, "status": "unspecified"}]}
 {"index": "721500-721599", "entries": [{"id": 721529, "hex_id": "0xb0279", "name": "ERAM Mainnet", "short_name": "ERAM", "symbol": "ERAM", "decimals": 18, "status": "unspecified"}]}
+{"index": "723100-723199", "entries": [{"id": 723107, "hex_id": "0xb08a3", "name": "TixChain Testnet", "short_name": "tixchain", "symbol": "TIX", "decimals": 18, "status": "unspecified"}]}
