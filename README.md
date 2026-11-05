@@ -43,3 +43,4 @@ when the commits were created.
 | [ranges](guides/ranges.md) | Break an inclusive block interval into RPC batches |
 | [cadence](guides/cadence.md) | Measure ordered block times in Unix seconds |
 | [nonces](guides/nonces.md) | Inspect an account nonce sequence |
+| [events](guides/events.md) | Inspect indexed log topics |
