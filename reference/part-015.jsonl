@@ -1,2 +1,3 @@
 {"index": "723400-723499", "entries": [{"id": 723487, "hex_id": "0xb0a1f", "name": "Radius Network", "short_name": "radius", "symbol": "RUSD", "decimals": 18, "status": "unspecified"}]}
 {"index": "726500-726599", "entries": [{"id": 726578, "hex_id": "0xb1632", "name": "HanChain Mainnet", "short_name": "hanchain", "symbol": "HAN", "decimals": 18, "status": "unspecified"}]}
+{"index": "737300-737399", "entries": [{"id": 737373, "hex_id": "0xb405d", "name": "bokuto", "short_name": "bokuto", "symbol": "ETH", "decimals": 18, "status": "unspecified"}]}
