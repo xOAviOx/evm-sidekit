@@ -16,3 +16,4 @@
 {"index": "777700-777799", "entries": [{"id": 777772, "hex_id": "0xbde2c", "name": "MANORA L2 Testnet", "short_name": "manora-testnet", "symbol": "MNR", "decimals": 18, "status": "unspecified"}, {"id": 777777, "hex_id": "0xbde31", "name": "Winr Protocol Mainnet", "short_name": "winr", "symbol": "WINR", "decimals": 18, "status": "unspecified"}]}
 {"index": "777800-777899", "entries": [{"id": 777888, "hex_id": "0xbdea0", "name": "Oone Chain Mainnet", "short_name": "oone", "symbol": "OONE", "decimals": 18, "status": "unspecified"}]}
 {"index": "778800-778899", "entries": [{"id": 778889, "hex_id": "0xbe289", "name": "Unitsky String Technologies", "short_name": "ust", "symbol": "UST", "decimals": 18, "status": "unspecified"}]}
+{"index": "786700-786799", "entries": [{"id": 786786, "hex_id": "0xc0162", "name": "Zebro Smart Chain", "short_name": "zebro", "symbol": "ZEBRO", "decimals": 18, "status": "unspecified"}]}
