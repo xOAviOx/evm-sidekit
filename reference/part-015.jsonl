@@ -34,3 +34,4 @@
 {"index": "838800-838899", "entries": [{"id": 838838, "hex_id": "0xcccb6", "name": "HyperCluster", "short_name": "HYPEC", "symbol": "HYPEC", "decimals": 18, "status": "unspecified"}]}
 {"index": "839300-839399", "entries": [{"id": 839320, "hex_id": "0xcce98", "name": "PRM Testnet", "short_name": "prmtest", "symbol": "PRM", "decimals": 18, "status": "unspecified"}]}
 {"index": "839900-839999", "entries": [{"id": 839999, "hex_id": "0xcd13f", "name": "exSat Testnet", "short_name": "txsat", "symbol": "BTC", "decimals": 18, "status": "unspecified"}]}
+{"index": "840000-840099", "entries": [{"id": 840000, "hex_id": "0xcd140", "name": "RUNEVM Testnet", "short_name": "runevm-test", "symbol": "tBTC", "decimals": 8, "status": "unspecified"}]}
