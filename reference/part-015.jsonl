@@ -11,3 +11,4 @@
 {"index": "764900-764999", "entries": [{"id": 764984, "hex_id": "0xbac38", "name": "Lamina1 Testnet", "short_name": "lamina1test", "symbol": "L1T", "decimals": 18, "status": "unspecified"}]}
 {"index": "767300-767399", "entries": [{"id": 767366, "hex_id": "0xbb586", "name": "Liberium", "short_name": "liberium", "symbol": "LIB", "decimals": 18, "status": "incubating"}, {"id": 767368, "hex_id": "0xbb588", "name": "Lamina1 Identity Testnet", "short_name": "lamina1idtest", "symbol": "L1IDT", "decimals": 18, "status": "unspecified"}]}
 {"index": "770100-770199", "entries": [{"id": 770101, "hex_id": "0xbc035", "name": "Ostia TestNet", "short_name": "ostia-devnet", "symbol": "tROME", "decimals": 18, "status": "incubating"}]}
+{"index": "776800-776899", "entries": [{"id": 776877, "hex_id": "0xbdaad", "name": "Modularium", "short_name": "mdlrm", "symbol": "MDM", "decimals": 18, "status": "unspecified"}]}
