@@ -2,3 +2,4 @@
 {"index": "726500-726599", "entries": [{"id": 726578, "hex_id": "0xb1632", "name": "HanChain Mainnet", "short_name": "hanchain", "symbol": "HAN", "decimals": 18, "status": "unspecified"}]}
 {"index": "737300-737399", "entries": [{"id": 737373, "hex_id": "0xb405d", "name": "bokuto", "short_name": "bokuto", "symbol": "ETH", "decimals": 18, "status": "unspecified"}]}
 {"index": "743100-743199", "entries": [{"id": 743111, "hex_id": "0xb56c7", "name": "Hemi Sepolia", "short_name": "hemi-sep", "symbol": "ETH", "decimals": 18, "status": "active"}]}
+{"index": "747400-747499", "entries": [{"id": 747474, "hex_id": "0xb67d2", "name": "katana", "short_name": "katana", "symbol": "ETH", "decimals": 18, "status": "unspecified"}]}
