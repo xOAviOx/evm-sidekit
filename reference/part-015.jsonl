@@ -32,3 +32,4 @@
 {"index": "821200-821299", "entries": [{"id": 821207, "hex_id": "0xc87d7", "name": "GembaBlockchain Testnet", "short_name": "gembatest", "symbol": "GMB", "decimals": 18, "status": "active"}]}
 {"index": "827400-827499", "entries": [{"id": 827431, "hex_id": "0xca027", "name": "CURVE Mainnet", "short_name": "CURVEm", "symbol": "CURVE", "decimals": 18, "status": "unspecified"}]}
 {"index": "838800-838899", "entries": [{"id": 838838, "hex_id": "0xcccb6", "name": "HyperCluster", "short_name": "HYPEC", "symbol": "HYPEC", "decimals": 18, "status": "unspecified"}]}
+{"index": "839300-839399", "entries": [{"id": 839320, "hex_id": "0xcce98", "name": "PRM Testnet", "short_name": "prmtest", "symbol": "PRM", "decimals": 18, "status": "unspecified"}]}
