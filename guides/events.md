@@ -13,3 +13,15 @@ python3 run.py events counts '[{"topics":[]},{"topics":["0xff"]}]'
 ```json
 {"0xff": 1}
 ```
+
+## `unindexed`
+
+Locate logs without topics.
+
+```sh
+python3 run.py events unindexed '[{"topics":[]},{"topics":["0xff"]}]'
+```
+
+```json
+[0]
+```
