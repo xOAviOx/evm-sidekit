@@ -29,3 +29,4 @@
 {"index": "812200-812299", "entries": [{"id": 812242, "hex_id": "0xc64d2", "name": "Codex Testnet", "short_name": "codex-testnet", "symbol": "ETH", "decimals": 18, "status": "unspecified"}]}
 {"index": "812300-812399", "entries": [{"id": 812397, "hex_id": "0xc656d", "name": "SG Verse Mainnet", "short_name": "SGV", "symbol": "OAS", "decimals": 18, "status": "unspecified"}]}
 {"index": "820500-820599", "entries": [{"id": 820522, "hex_id": "0xc852a", "name": "TSC Testnet", "short_name": "tTSC", "symbol": "tTAS", "decimals": 18, "status": "unspecified"}]}
+{"index": "821200-821299", "entries": [{"id": 821207, "hex_id": "0xc87d7", "name": "GembaBlockchain Testnet", "short_name": "gembatest", "symbol": "GMB", "decimals": 18, "status": "active"}]}
