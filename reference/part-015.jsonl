@@ -5,3 +5,4 @@
 {"index": "747400-747499", "entries": [{"id": 747474, "hex_id": "0xb67d2", "name": "katana", "short_name": "katana", "symbol": "ETH", "decimals": 18, "status": "unspecified"}]}
 {"index": "751200-751299", "entries": [{"id": 751230, "hex_id": "0xb767e", "name": "Bear Network Chain Testnet", "short_name": "BRNKCTEST", "symbol": "tBRNKC", "decimals": 18, "status": "unspecified"}]}
 {"index": "752000-752099", "entries": [{"id": 752024, "hex_id": "0xb7998", "name": "Ternoa Testnet", "short_name": "ternoa", "symbol": "CAPS", "decimals": 18, "status": "unspecified"}, {"id": 752025, "hex_id": "0xb7999", "name": "Ternoa", "short_name": "ternoa-mainnet", "symbol": "CAPS", "decimals": 18, "status": "unspecified"}]}
+{"index": "756600-756699", "entries": [{"id": 756689, "hex_id": "0xb8bd1", "name": "PAYSCAN CHAIN", "short_name": "payscan", "symbol": "PYZ", "decimals": 18, "status": "unspecified"}]}
