@@ -29,3 +29,4 @@
 {"index": "1449000-1449099", "entries": [{"id": 1449000, "hex_id": "0x161c28", "name": "XRPL EVM Sidechain Testnet", "short_name": "xrplevmtestnet", "symbol": "XRP", "decimals": 18, "status": "unspecified"}]}
 {"index": "1501800-1501899", "entries": [{"id": 1501869, "hex_id": "0x16eaad", "name": "Waterfall 9 Test Network", "short_name": "water9", "symbol": "WATER", "decimals": 18, "status": "unspecified"}]}
 {"index": "1612100-1612199", "entries": [{"id": 1612127, "hex_id": "0x18995f", "name": "PlayFi Albireo Testnet", "short_name": "alberio", "symbol": "ETH", "decimals": 18, "status": "unspecified"}]}
+{"index": "1618000-1618099", "entries": [{"id": 1618033, "hex_id": "0x18b071", "name": "Qedem", "short_name": "qdm", "symbol": "QDM", "decimals": 18, "status": "incubating"}]}
