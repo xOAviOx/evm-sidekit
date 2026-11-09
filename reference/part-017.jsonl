@@ -14,3 +14,4 @@
 {"index": "4457800-4457899", "entries": [{"id": 4457845, "hex_id": "0x440575", "name": "ZERO Testnet (Sepolia)", "short_name": "zero-sepolia", "symbol": "ETH", "decimals": 18, "status": "unspecified"}]}
 {"index": "5042000-5042099", "entries": [{"id": 5042002, "hex_id": "0x4cef52", "name": "Arc Network Testnet", "short_name": "arc-testnet", "symbol": "USDC", "decimals": 18, "status": "unspecified"}]}
 {"index": "5112000-5112099", "entries": [{"id": 5112023, "hex_id": "0x4e00d7", "name": "NumBlock Chain", "short_name": "NUMB", "symbol": "NUMB", "decimals": 18, "status": "unspecified"}]}
+{"index": "5167000-5167099", "entries": [{"id": 5167003, "hex_id": "0x4ed79b", "name": "MXC Wannsee zkEVM Testnet", "short_name": "MXCdiscontinued", "symbol": "MXC", "decimals": 18, "status": "unspecified"}, {"id": 5167004, "hex_id": "0x4ed79c", "name": "Moonchain Geneva Testnet", "short_name": "MXC", "symbol": "MXC", "decimals": 18, "status": "unspecified"}]}
