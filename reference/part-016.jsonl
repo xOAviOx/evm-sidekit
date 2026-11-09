@@ -32,3 +32,4 @@
 {"index": "1618000-1618099", "entries": [{"id": 1618033, "hex_id": "0x18b071", "name": "Qedem", "short_name": "qdm", "symbol": "QDM", "decimals": 18, "status": "incubating"}]}
 {"index": "1637400-1637499", "entries": [{"id": 1637450, "hex_id": "0x18fc4a", "name": "Xterio Testnet", "short_name": "xteriotest", "symbol": "tBNB", "decimals": 18, "status": "unspecified"}]}
 {"index": "1658000-1658099", "entries": [{"id": 1658000, "hex_id": "0x194c90", "name": "Bana Mainnet", "short_name": "bana", "symbol": "BWA", "decimals": 18, "status": "active"}]}
+{"index": "1698300-1698399", "entries": [{"id": 1698369, "hex_id": "0x19ea41", "name": "Primea Network Testnet", "short_name": "test-goldpn", "symbol": "GOLDPN", "decimals": 18, "status": "unspecified"}]}
