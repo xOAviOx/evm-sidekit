@@ -35,3 +35,4 @@
 {"index": "1698300-1698399", "entries": [{"id": 1698369, "hex_id": "0x19ea41", "name": "Primea Network Testnet", "short_name": "test-goldpn", "symbol": "GOLDPN", "decimals": 18, "status": "unspecified"}]}
 {"index": "1716100-1716199", "entries": [{"id": 1716125, "hex_id": "0x1a2f9d", "name": "QuantPay Chain", "short_name": "qpc", "symbol": "QPC", "decimals": 18, "status": "deprecated"}]}
 {"index": "1731300-1731399", "entries": [{"id": 1731313, "hex_id": "0x1a6af1", "name": "Turkey Demo Dev", "short_name": "TDD", "symbol": "ETH", "decimals": 18, "status": "unspecified"}]}
+{"index": "1998900-1998999", "entries": [{"id": 1998991, "hex_id": "0x1e808f", "name": "Xphere Testnet", "short_name": "xp-test", "symbol": "XPT", "decimals": 18, "status": "unspecified"}]}
