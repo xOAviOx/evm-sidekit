@@ -11,3 +11,4 @@
 {"index": "4281000-4281099", "entries": [{"id": 4281033, "hex_id": "0x4152c9", "name": "Worlds Caldera", "short_name": "worldscal", "symbol": "ETH", "decimals": 18, "status": "unspecified"}]}
 {"index": "4284200-4284299", "entries": [{"id": 4284265, "hex_id": "0x415f69", "name": "Zuux chain testnet", "short_name": "zuuxchain", "symbol": "ZUUX", "decimals": 18, "status": "unspecified"}]}
 {"index": "4444400-4444499", "entries": [{"id": 4444444, "hex_id": "0x43d11c", "name": "Altar Testnet", "short_name": "altarTestnet", "symbol": "ETH", "decimals": 18, "status": "unspecified"}]}
+{"index": "4457800-4457899", "entries": [{"id": 4457845, "hex_id": "0x440575", "name": "ZERO Testnet (Sepolia)", "short_name": "zero-sepolia", "symbol": "ETH", "decimals": 18, "status": "unspecified"}]}
