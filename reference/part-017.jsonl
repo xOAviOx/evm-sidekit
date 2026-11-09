@@ -43,3 +43,4 @@
 {"index": "7849300-7849399", "entries": [{"id": 7849306, "hex_id": "0x77c55a", "name": "Ozean Poseidon Testnet", "short_name": "ozean-poseidon", "symbol": "USDX", "decimals": 18, "status": "active"}]}
 {"index": "8000000-8000099", "entries": [{"id": 8000008, "hex_id": "0x7a1208", "name": "MAKI Chain", "short_name": "maki", "symbol": "ETH", "decimals": 18, "status": "unspecified"}]}
 {"index": "8000800-8000899", "entries": [{"id": 8000800, "hex_id": "0x7a1520", "name": "JMDT Testnet", "short_name": "tjmdt", "symbol": "tJMDT", "decimals": 18, "status": "unspecified"}]}
+{"index": "8007700-8007799", "entries": [{"id": 8007736, "hex_id": "0x7a3038", "name": "Plian Mainnet Subchain 1", "short_name": "plian-mainnet-l2", "symbol": "PI", "decimals": 18, "status": "unspecified"}]}
