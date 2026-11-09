@@ -21,3 +21,4 @@
 {"index": "1234500-1234599", "entries": [{"id": 1234567, "hex_id": "0x12d687", "name": "Sharecle Mainnet", "short_name": "shr", "symbol": "SHR", "decimals": 18, "status": "unspecified"}, {"id": 1234571, "hex_id": "0x12d68b", "name": "Primium Testnet", "short_name": "primium-testnet", "symbol": "DEX", "decimals": 18, "status": "unspecified"}]}
 {"index": "1261100-1261199", "entries": [{"id": 1261120, "hex_id": "0x133e40", "name": "zKatana", "short_name": "azktn", "symbol": "ETH", "decimals": 18, "status": "active"}]}
 {"index": "1313100-1313199", "entries": [{"id": 1313114, "hex_id": "0x14095a", "name": "Etho Protocol", "short_name": "etho", "symbol": "ETHO", "decimals": 18, "status": "unspecified"}]}
+{"index": "1313500-1313599", "entries": [{"id": 1313500, "hex_id": "0x140adc", "name": "Xerom", "short_name": "xero", "symbol": "XERO", "decimals": 18, "status": "unspecified"}]}
