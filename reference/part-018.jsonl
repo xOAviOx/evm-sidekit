@@ -3,3 +3,4 @@
 {"index": "9999900-9999999", "entries": [{"id": 9999999, "hex_id": "0x98967f", "name": "Fluence", "short_name": "fluence", "symbol": "FLT", "decimals": 18, "status": "unspecified"}]}
 {"index": "10058100-10058199", "entries": [{"id": 10058111, "hex_id": "0x99797f", "name": "Spotlight", "short_name": "spotlight", "symbol": "ETH", "decimals": 18, "status": "incubating"}, {"id": 10058112, "hex_id": "0x997980", "name": "Spotlight Sepolia Testnet", "short_name": "spotlightsep", "symbol": "ETH", "decimals": 18, "status": "incubating"}]}
 {"index": "10067200-10067299", "entries": [{"id": 10067275, "hex_id": "0x999d4b", "name": "Plian Testnet Subchain 1", "short_name": "plian-testnet-l2", "symbol": "TPI", "decimals": 18, "status": "unspecified"}]}
+{"index": "10101000-10101099", "entries": [{"id": 10101010, "hex_id": "0x9a2112", "name": "Soverun Mainnet", "short_name": "SVRNm", "symbol": "SVRN", "decimals": 18, "status": "unspecified"}]}
