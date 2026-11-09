@@ -37,3 +37,4 @@
 {"index": "1731300-1731399", "entries": [{"id": 1731313, "hex_id": "0x1a6af1", "name": "Turkey Demo Dev", "short_name": "TDD", "symbol": "ETH", "decimals": 18, "status": "unspecified"}]}
 {"index": "1998900-1998999", "entries": [{"id": 1998991, "hex_id": "0x1e808f", "name": "Xphere Testnet", "short_name": "xp-test", "symbol": "XPT", "decimals": 18, "status": "unspecified"}]}
 {"index": "2000200-2000299", "entries": [{"id": 2000251, "hex_id": "0x1e857b", "name": "Aegis Testnet", "short_name": "aegis-testnet", "symbol": "AEG", "decimals": 18, "status": "unspecified"}]}
+{"index": "2019700-2019799", "entries": [{"id": 2019775, "hex_id": "0x1ed1bf", "name": "Jovay Sepolia Testnet", "short_name": "jovay-sepolia", "symbol": "ETH", "decimals": 18, "status": "active"}]}
