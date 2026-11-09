@@ -16,3 +16,4 @@
 {"index": "5112000-5112099", "entries": [{"id": 5112023, "hex_id": "0x4e00d7", "name": "NumBlock Chain", "short_name": "NUMB", "symbol": "NUMB", "decimals": 18, "status": "unspecified"}]}
 {"index": "5167000-5167099", "entries": [{"id": 5167003, "hex_id": "0x4ed79b", "name": "MXC Wannsee zkEVM Testnet", "short_name": "MXCdiscontinued", "symbol": "MXC", "decimals": 18, "status": "unspecified"}, {"id": 5167004, "hex_id": "0x4ed79c", "name": "Moonchain Geneva Testnet", "short_name": "MXC", "symbol": "MXC", "decimals": 18, "status": "unspecified"}]}
 {"index": "5200200-5200299", "entries": [{"id": 5200207, "hex_id": "0x4f594f", "name": "OYO Network", "short_name": "oyo", "symbol": "OYO", "decimals": 18, "status": "unspecified"}]}
+{"index": "5201400-5201499", "entries": [{"id": 5201420, "hex_id": "0x4f5e0c", "name": "Electroneum Testnet", "short_name": "etn-testnet", "symbol": "ETN", "decimals": 18, "status": "unspecified"}]}
