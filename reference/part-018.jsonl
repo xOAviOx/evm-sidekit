@@ -12,3 +12,4 @@
 {"index": "11155100-11155199", "entries": [{"id": 11155111, "hex_id": "0xaa36a7", "name": "Ethereum Sepolia", "short_name": "sep", "symbol": "ETH", "decimals": 18, "status": "unspecified"}]}
 {"index": "11155400-11155499", "entries": [{"id": 11155420, "hex_id": "0xaa37dc", "name": "OP Sepolia Testnet", "short_name": "opsep", "symbol": "ETH", "decimals": 18, "status": "unspecified"}]}
 {"index": "11155900-11155999", "entries": [{"id": 11155931, "hex_id": "0xaa39db", "name": "RISE Testnet", "short_name": "rise-testnet", "symbol": "ETH", "decimals": 18, "status": "unspecified"}]}
+{"index": "11166100-11166199", "entries": [{"id": 11166111, "hex_id": "0xaa619f", "name": "R0AR Testnet", "short_name": "R0AR-Test-Chain", "symbol": "ETH", "decimals": 18, "status": "unspecified"}]}
