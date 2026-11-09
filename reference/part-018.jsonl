@@ -5,3 +5,4 @@
 {"index": "10067200-10067299", "entries": [{"id": 10067275, "hex_id": "0x999d4b", "name": "Plian Testnet Subchain 1", "short_name": "plian-testnet-l2", "symbol": "TPI", "decimals": 18, "status": "unspecified"}]}
 {"index": "10101000-10101099", "entries": [{"id": 10101010, "hex_id": "0x9a2112", "name": "Soverun Mainnet", "short_name": "SVRNm", "symbol": "SVRN", "decimals": 18, "status": "unspecified"}]}
 {"index": "10111900-10111999", "entries": [{"id": 10111945, "hex_id": "0x9a4bc9", "name": "SATUCHAIN Mainnet", "short_name": "satumainnet", "symbol": "STU", "decimals": 18, "status": "unspecified"}]}
+{"index": "10241000-10241099", "entries": [{"id": 10241024, "hex_id": "0x9c4400", "name": "AlienX Mainnet", "short_name": "AlienX", "symbol": "ETH", "decimals": 18, "status": "unspecified"}, {"id": 10241025, "hex_id": "0x9c4401", "name": "ALIENX Hal Testnet", "short_name": "ALIENXHal", "symbol": "ETH", "decimals": 18, "status": "unspecified"}]}
