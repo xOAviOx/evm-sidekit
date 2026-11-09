@@ -37,3 +37,4 @@
 {"index": "7668300-7668399", "entries": [{"id": 7668378, "hex_id": "0x75029a", "name": "QL1 Testnet", "short_name": "tqom", "symbol": "QOM", "decimals": 18, "status": "incubating"}]}
 {"index": "7762900-7762999", "entries": [{"id": 7762959, "hex_id": "0x76740f", "name": "Musicoin", "short_name": "music", "symbol": "MUSIC", "decimals": 18, "status": "unspecified"}]}
 {"index": "7771700-7771799", "entries": [{"id": 7771777, "hex_id": "0x769681", "name": "VALYGO Smartchain", "short_name": "vyo", "symbol": "VYO", "decimals": 18, "status": "unspecified"}]}
+{"index": "7773700-7773799", "entries": [{"id": 7773777, "hex_id": "0x769e51", "name": "VALYGO NFT", "short_name": "vyonft", "symbol": "VYO", "decimals": 18, "status": "unspecified"}]}
