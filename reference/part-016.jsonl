@@ -23,3 +23,4 @@
 {"index": "1313100-1313199", "entries": [{"id": 1313114, "hex_id": "0x14095a", "name": "Etho Protocol", "short_name": "etho", "symbol": "ETHO", "decimals": 18, "status": "unspecified"}]}
 {"index": "1313500-1313599", "entries": [{"id": 1313500, "hex_id": "0x140adc", "name": "Xerom", "short_name": "xero", "symbol": "XERO", "decimals": 18, "status": "unspecified"}]}
 {"index": "1337700-1337799", "entries": [{"id": 1337702, "hex_id": "0x146966", "name": "Kintsugi", "short_name": "kintsugi", "symbol": "kiETH", "decimals": 18, "status": "unspecified"}]}
+{"index": "1337800-1337899", "entries": [{"id": 1337802, "hex_id": "0x1469ca", "name": "Kiln", "short_name": "kiln", "symbol": "ETH", "decimals": 18, "status": "unspecified"}, {"id": 1337803, "hex_id": "0x1469cb", "name": "Zhejiang", "short_name": "zhejiang", "symbol": "ETH", "decimals": 18, "status": "unspecified"}]}
