@@ -46,3 +46,4 @@
 {"index": "8007700-8007799", "entries": [{"id": 8007736, "hex_id": "0x7a3038", "name": "Plian Mainnet Subchain 1", "short_name": "plian-mainnet-l2", "symbol": "PI", "decimals": 18, "status": "unspecified"}]}
 {"index": "8008100-8008199", "entries": [{"id": 8008135, "hex_id": "0x7a31c7", "name": "Fhenix Helium", "short_name": "fhe-helium", "symbol": "tFHE", "decimals": 18, "status": "unspecified"}]}
 {"index": "8080800-8080899", "entries": [{"id": 8080808, "hex_id": "0x7b4da8", "name": "Hokum", "short_name": "hokum", "symbol": "ETH", "decimals": 18, "status": "unspecified"}]}
+{"index": "8601100-8601199", "entries": [{"id": 8601152, "hex_id": "0x833e40", "name": "Waterfall 8 Test Network", "short_name": "waterfall", "symbol": "WATER", "decimals": 18, "status": "unspecified"}]}
