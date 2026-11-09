@@ -20,3 +20,4 @@
 {"index": "12227300-12227399", "entries": [{"id": 12227331, "hex_id": "0xba9303", "name": "NeoX Testnet T3", "short_name": "neox", "symbol": "GAS", "decimals": 18, "status": "deprecated"}, {"id": 12227332, "hex_id": "0xba9304", "name": "Neo X Testnet T4", "short_name": "neox-t4", "symbol": "GAS", "decimals": 18, "status": "active"}]}
 {"index": "13068200-13068299", "entries": [{"id": 13068200, "hex_id": "0xc767a8", "name": "COTI Devnet", "short_name": "coti-devnet", "symbol": "COTI2", "decimals": 18, "status": "unspecified"}]}
 {"index": "13371300-13371399", "entries": [{"id": 13371337, "hex_id": "0xcc07c9", "name": "PepChain Churchill", "short_name": "tpep", "symbol": "TPEP", "decimals": 18, "status": "unspecified"}]}
+{"index": "13600000-13600099", "entries": [{"id": 13600000, "hex_id": "0xcf8500", "name": "Humanity", "short_name": "hp", "symbol": "H", "decimals": 18, "status": "active"}]}
