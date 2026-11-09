@@ -14,3 +14,4 @@
 {"index": "11155900-11155999", "entries": [{"id": 11155931, "hex_id": "0xaa39db", "name": "RISE Testnet", "short_name": "rise-testnet", "symbol": "ETH", "decimals": 18, "status": "unspecified"}]}
 {"index": "11166100-11166199", "entries": [{"id": 11166111, "hex_id": "0xaa619f", "name": "R0AR Testnet", "short_name": "R0AR-Test-Chain", "symbol": "ETH", "decimals": 18, "status": "unspecified"}]}
 {"index": "12020400-12020499", "entries": [{"id": 12020498, "hex_id": "0xb76b12", "name": "Lummio Network", "short_name": "lummio", "symbol": "LRPO", "decimals": 18, "status": "unspecified"}]}
+{"index": "12052000-12052099", "entries": [{"id": 12052024, "hex_id": "0xb7e638", "name": "Memento Testnet (deprecated)", "short_name": "memento-test", "symbol": "ETH", "decimals": 18, "status": "deprecated"}]}
