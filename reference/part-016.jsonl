@@ -38,3 +38,4 @@
 {"index": "1998900-1998999", "entries": [{"id": 1998991, "hex_id": "0x1e808f", "name": "Xphere Testnet", "short_name": "xp-test", "symbol": "XPT", "decimals": 18, "status": "unspecified"}]}
 {"index": "2000200-2000299", "entries": [{"id": 2000251, "hex_id": "0x1e857b", "name": "Aegis Testnet", "short_name": "aegis-testnet", "symbol": "AEG", "decimals": 18, "status": "unspecified"}]}
 {"index": "2019700-2019799", "entries": [{"id": 2019775, "hex_id": "0x1ed1bf", "name": "Jovay Sepolia Testnet", "short_name": "jovay-sepolia", "symbol": "ETH", "decimals": 18, "status": "active"}]}
+{"index": "2021300-2021399", "entries": [{"id": 2021398, "hex_id": "0x1ed816", "name": "DeBank Testnet", "short_name": "dbk", "symbol": "USD", "decimals": 18, "status": "unspecified"}]}
