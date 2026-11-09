@@ -40,3 +40,4 @@
 {"index": "7773700-7773799", "entries": [{"id": 7773777, "hex_id": "0x769e51", "name": "VALYGO NFT", "short_name": "vyonft", "symbol": "VYO", "decimals": 18, "status": "unspecified"}]}
 {"index": "7777000-7777099", "entries": [{"id": 7777002, "hex_id": "0x76aaea", "name": "Arithmos", "short_name": "arithmos", "symbol": "ARITHM", "decimals": 18, "status": "active"}]}
 {"index": "7777700-7777799", "entries": [{"id": 7777777, "hex_id": "0x76adf1", "name": "Zora", "short_name": "zora", "symbol": "ETH", "decimals": 18, "status": "unspecified"}]}
+{"index": "7849300-7849399", "entries": [{"id": 7849306, "hex_id": "0x77c55a", "name": "Ozean Poseidon Testnet", "short_name": "ozean-poseidon", "symbol": "USDX", "decimals": 18, "status": "active"}]}
