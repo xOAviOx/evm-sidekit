@@ -46,3 +46,4 @@
 {"index": "2206100-2206199", "entries": [{"id": 2206132, "hex_id": "0x21a9b4", "name": "PlatON Dev Testnet2", "short_name": "platondev2", "symbol": "lat", "decimals": 18, "status": "unspecified"}]}
 {"index": "2222200-2222299", "entries": [{"id": 2222222, "hex_id": "0x21e88e", "name": "Coinweb BNB shard", "short_name": "cweb-bnb", "symbol": "CWEB", "decimals": 18, "status": "unspecified"}]}
 {"index": "2481600-2481699", "entries": [{"id": 2481632, "hex_id": "0x25dde0", "name": "Recall Testnet", "short_name": "trecall", "symbol": "RECALL", "decimals": 18, "status": "unspecified"}]}
+{"index": "2611500-2611599", "entries": [{"id": 2611555, "hex_id": "0x27d963", "name": "DPU Chain", "short_name": "DPU", "symbol": "DGC", "decimals": 18, "status": "unspecified"}]}
