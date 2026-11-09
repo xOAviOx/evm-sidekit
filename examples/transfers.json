@@ -231,5 +231,13 @@
         "c": 0
       }
     }
+  },
+  "empty": {
+    "input": [],
+    "output": {
+      "volume": 0,
+      "participants": [],
+      "net": {}
+    }
   }
 }
