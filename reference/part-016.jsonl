@@ -8,3 +8,4 @@
 {"index": "984100-984199", "entries": [{"id": 984122, "hex_id": "0xf043a", "name": "Forma", "short_name": "forma", "symbol": "TIA", "decimals": 18, "status": "unspecified"}, {"id": 984123, "hex_id": "0xf043b", "name": "Forma Sketchpad", "short_name": "sketchpad", "symbol": "TIA", "decimals": 18, "status": "unspecified"}]}
 {"index": "988200-988299", "entries": [{"id": 988207, "hex_id": "0xf142f", "name": "Ecrox Chain Mainnet", "short_name": "ecrox", "symbol": "ECROX", "decimals": 18, "status": "unspecified"}]}
 {"index": "998800-998899", "entries": [{"id": 998899, "hex_id": "0xf3df3", "name": "Supernet Testnet", "short_name": "supernetchain", "symbol": "CHAIN", "decimals": 18, "status": "unspecified"}]}
+{"index": "999900-999999", "entries": [{"id": 999999, "hex_id": "0xf423f", "name": "AmChain", "short_name": "AMC", "symbol": "AMC", "decimals": 18, "status": "unspecified"}]}
