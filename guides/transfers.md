@@ -25,3 +25,15 @@ python3 run.py transfers participants '[["a","b",3],["b","c",1]]'
 ```json
 ["a", "b", "c"]
 ```
+
+## `net`
+
+Calculate net changes by normalized account.
+
+```sh
+python3 run.py transfers net '[["a","b",3],["b","c",1]]'
+```
+
+```json
+{"a": -3, "b": 2, "c": 1}
+```
