@@ -9,3 +9,4 @@
 {"index": "4000000-4000099", "entries": [{"id": 4000003, "hex_id": "0x3d0903", "name": "AltLayer Zero Gas Network", "short_name": "alt-zerogas", "symbol": "ZERO", "decimals": 18, "status": "unspecified"}]}
 {"index": "4278600-4278699", "entries": [{"id": 4278608, "hex_id": "0x414950", "name": "Arcadia Mainnet", "short_name": "aip", "symbol": "AIP", "decimals": 18, "status": "unspecified"}]}
 {"index": "4281000-4281099", "entries": [{"id": 4281033, "hex_id": "0x4152c9", "name": "Worlds Caldera", "short_name": "worldscal", "symbol": "ETH", "decimals": 18, "status": "unspecified"}]}
+{"index": "4284200-4284299", "entries": [{"id": 4284265, "hex_id": "0x415f69", "name": "Zuux chain testnet", "short_name": "zuuxchain", "symbol": "ZUUX", "decimals": 18, "status": "unspecified"}]}
