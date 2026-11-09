@@ -16,3 +16,4 @@
 {"index": "1024000-1024099", "entries": [{"id": 1024087, "hex_id": "0xfa057", "name": "MyRx PQC Testnet", "short_name": "myrxpqt", "symbol": "tMRXPQ", "decimals": 18, "status": "unspecified"}]}
 {"index": "1100700-1100799", "entries": [{"id": 1100789, "hex_id": "0x10cbf5", "name": "Netmind Chain Testnet", "short_name": "nmtTest", "symbol": "NMT", "decimals": 18, "status": "unspecified"}]}
 {"index": "1122000-1122099", "entries": [{"id": 1122005, "hex_id": "0x111ed5", "name": "DogeOS", "short_name": "dogeos", "symbol": "DOGE", "decimals": 18, "status": "incubating"}]}
+{"index": "1127400-1127499", "entries": [{"id": 1127469, "hex_id": "0x11342d", "name": "Tiltyard Subnet", "short_name": "tiltyard", "symbol": "TILTG", "decimals": 18, "status": "unspecified"}]}
