@@ -17,3 +17,4 @@
 {"index": "12052000-12052099", "entries": [{"id": 12052024, "hex_id": "0xb7e638", "name": "Memento Testnet (deprecated)", "short_name": "memento-test", "symbol": "ETH", "decimals": 18, "status": "deprecated"}]}
 {"index": "12082000-12082099", "entries": [{"id": 12082025, "hex_id": "0xb85b69", "name": "ONFA Chain Mainnet", "short_name": "onfachain", "symbol": "OFC", "decimals": 18, "status": "unspecified"}]}
 {"index": "12142800-12142899", "entries": [{"id": 12142816, "hex_id": "0xb948e0", "name": "Winmar Chain Mainnet", "short_name": "winmar", "symbol": "WMC", "decimals": 18, "status": "unspecified"}]}
+{"index": "12227300-12227399", "entries": [{"id": 12227331, "hex_id": "0xba9303", "name": "NeoX Testnet T3", "short_name": "neox", "symbol": "GAS", "decimals": 18, "status": "deprecated"}, {"id": 12227332, "hex_id": "0xba9304", "name": "Neo X Testnet T4", "short_name": "neox-t4", "symbol": "GAS", "decimals": 18, "status": "active"}]}
