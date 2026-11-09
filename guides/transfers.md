@@ -13,3 +13,15 @@ python3 run.py transfers volume '[["a","b",3],["b","c",1]]'
 ```json
 4
 ```
+
+## `participants`
+
+List unique sender and recipient identifiers.
+
+```sh
+python3 run.py transfers participants '[["a","b",3],["b","c",1]]'
+```
+
+```json
+["a", "b", "c"]
+```
