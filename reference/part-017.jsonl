@@ -25,3 +25,4 @@
 {"index": "6038300-6038399", "entries": [{"id": 6038361, "hex_id": "0x5c2359", "name": "Astar zKyoto", "short_name": "azkyt", "symbol": "ETH", "decimals": 18, "status": "unspecified"}]}
 {"index": "6231900-6231999", "entries": [{"id": 6231991, "hex_id": "0x5f17b7", "name": "Block Chain LOL Berachain Testnet", "short_name": "block-chain-lol-testnet", "symbol": "HARRY", "decimals": 18, "status": "unspecified"}]}
 {"index": "6281900-6281999", "entries": [{"id": 6281971, "hex_id": "0x5fdaf3", "name": "DogeOS Chikyu Testnet", "short_name": "dogeos-chikyu", "symbol": "DOGE", "decimals": 18, "status": "unspecified"}]}
+{"index": "6567700-6567799", "entries": [{"id": 6567731, "hex_id": "0x643733", "name": "ACI Network Testnet", "short_name": "aci-testnet", "symbol": "ETH", "decimals": 18, "status": "incubating"}]}
