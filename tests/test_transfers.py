@@ -1,0 +1,9 @@
+import unittest
+
+from tools import transfers
+
+
+class TestTransfers(unittest.TestCase):
+    def test_volume(self):
+        result = transfers.volume([["a", "b", 5], ["b", "a", 2]])
+        self.assertEqual(result, 7)
