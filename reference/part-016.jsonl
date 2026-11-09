@@ -44,3 +44,4 @@
 {"index": "2121200-2121299", "entries": [{"id": 2121217, "hex_id": "0x205e01", "name": "GGCHAIN Mainnet", "short_name": "ggchain", "symbol": "GG", "decimals": 18, "status": "unspecified"}]}
 {"index": "2203100-2203199", "entries": [{"id": 2203181, "hex_id": "0x219e2d", "name": "PlatON Dev Testnet Deprecated", "short_name": "platondev", "symbol": "lat", "decimals": 18, "status": "deprecated"}]}
 {"index": "2206100-2206199", "entries": [{"id": 2206132, "hex_id": "0x21a9b4", "name": "PlatON Dev Testnet2", "short_name": "platondev2", "symbol": "lat", "decimals": 18, "status": "unspecified"}]}
+{"index": "2222200-2222299", "entries": [{"id": 2222222, "hex_id": "0x21e88e", "name": "Coinweb BNB shard", "short_name": "cweb-bnb", "symbol": "CWEB", "decimals": 18, "status": "unspecified"}]}
