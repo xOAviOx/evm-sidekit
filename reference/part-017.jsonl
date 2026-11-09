@@ -22,3 +22,4 @@
 {"index": "5511500-5511599", "entries": [{"id": 5511555, "hex_id": "0x541983", "name": "PointPay Testnet", "short_name": "PPTEST", "symbol": "PXP", "decimals": 18, "status": "unspecified"}]}
 {"index": "5555500-5555599", "entries": [{"id": 5555555, "hex_id": "0x54c563", "name": "Imversed Mainnet", "short_name": "imversed", "symbol": "IMV", "decimals": 18, "status": "unspecified"}, {"id": 5555558, "hex_id": "0x54c566", "name": "Imversed Testnet", "short_name": "imversed-testnet", "symbol": "IMV", "decimals": 18, "status": "unspecified"}]}
 {"index": "5734900-5734999", "entries": [{"id": 5734951, "hex_id": "0x578227", "name": "Jovay Mainnet", "short_name": "jovay", "symbol": "ETH", "decimals": 18, "status": "active"}]}
+{"index": "6038300-6038399", "entries": [{"id": 6038361, "hex_id": "0x5c2359", "name": "Astar zKyoto", "short_name": "azkyt", "symbol": "ETH", "decimals": 18, "status": "unspecified"}]}
