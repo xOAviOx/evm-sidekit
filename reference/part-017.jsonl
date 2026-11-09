@@ -32,3 +32,4 @@
 {"index": "7000700-7000799", "entries": [{"id": 7000700, "hex_id": "0x6ad27c", "name": "JMDT Mainnet", "short_name": "jmdt", "symbol": "JMDT", "decimals": 18, "status": "unspecified"}]}
 {"index": "7080900-7080999", "entries": [{"id": 7080969, "hex_id": "0x6c0c09", "name": "Humanity Protocol testnet", "short_name": "thp", "symbol": "tHP", "decimals": 18, "status": "active"}]}
 {"index": "7082400-7082499", "entries": [{"id": 7082400, "hex_id": "0x6c11a0", "name": "COTI Testnet", "short_name": "coti-testnet", "symbol": "COTI", "decimals": 18, "status": "unspecified"}]}
+{"index": "7225800-7225899", "entries": [{"id": 7225878, "hex_id": "0x6e4216", "name": "Saakuru Mainnet", "short_name": "saakuru", "symbol": "OAS", "decimals": 18, "status": "unspecified"}]}
