@@ -13,3 +13,4 @@
 {"index": "1001000-1001099", "entries": [{"id": 1001001, "hex_id": "0xf4629", "name": "Dexpace", "short_name": "dexpace", "symbol": "DEX", "decimals": 18, "status": "unspecified"}]}
 {"index": "1001900-1001999", "entries": [{"id": 1001996, "hex_id": "0xf4a0c", "name": "Wirex Pay Testnet", "short_name": "wirex-testnet", "symbol": "ETH", "decimals": 18, "status": "unspecified"}]}
 {"index": "1008600-1008699", "entries": [{"id": 1008686, "hex_id": "0xf642e", "name": "Naga Testnet", "short_name": "Naga", "symbol": "Naga", "decimals": 18, "status": "unspecified"}]}
+{"index": "1024000-1024099", "entries": [{"id": 1024087, "hex_id": "0xfa057", "name": "MyRx PQC Testnet", "short_name": "myrxpqt", "symbol": "tMRXPQ", "decimals": 18, "status": "unspecified"}]}
