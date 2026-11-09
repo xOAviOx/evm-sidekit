@@ -44,3 +44,4 @@ when the commits were created.
 | [cadence](guides/cadence.md) | Measure ordered block times in Unix seconds |
 | [nonces](guides/nonces.md) | Inspect an account nonce sequence |
 | [events](guides/events.md) | Inspect indexed log topics |
+| [transfers](guides/transfers.md) | Aggregate decoded transfers for one token |

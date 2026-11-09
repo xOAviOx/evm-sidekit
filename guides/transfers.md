@@ -1,0 +1,15 @@
+# Aggregate decoded transfers for one token
+
+[All projects](../README.md) · [Source](../tools/transfers.py) · [Tests](../tests/test_transfers.py)
+
+## `volume`
+
+Sum raw transferred amounts including repeated movements.
+
+```sh
+python3 run.py transfers volume '[["a","b",3],["b","c",1]]'
+```
+
+```json
+4
+```
