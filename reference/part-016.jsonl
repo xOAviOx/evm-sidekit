@@ -42,3 +42,4 @@
 {"index": "2022000-2022099", "entries": [{"id": 2022091, "hex_id": "0x1edacb", "name": "Alterscope Testnet", "short_name": "AlterscopeTest", "symbol": "RISKT", "decimals": 18, "status": "incubating"}]}
 {"index": "2099100-2099199", "entries": [{"id": 2099156, "hex_id": "0x2007d4", "name": "Plian Mainnet Main", "short_name": "plian-mainnet", "symbol": "PI", "decimals": 18, "status": "unspecified"}]}
 {"index": "2121200-2121299", "entries": [{"id": 2121217, "hex_id": "0x205e01", "name": "GGCHAIN Mainnet", "short_name": "ggchain", "symbol": "GG", "decimals": 18, "status": "unspecified"}]}
+{"index": "2203100-2203199", "entries": [{"id": 2203181, "hex_id": "0x219e2d", "name": "PlatON Dev Testnet Deprecated", "short_name": "platondev", "symbol": "lat", "decimals": 18, "status": "deprecated"}]}
