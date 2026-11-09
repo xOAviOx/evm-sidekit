@@ -10,3 +10,4 @@
 {"index": "11142200-11142299", "entries": [{"id": 11142220, "hex_id": "0xaa044c", "name": "Celo Sepolia Testnet", "short_name": "celo-sep", "symbol": "CELO", "decimals": 18, "status": "unspecified"}]}
 {"index": "11145500-11145599", "entries": [{"id": 11145513, "hex_id": "0xaa1129", "name": "Blessnet Sepolia", "short_name": "bless-sepolia", "symbol": "BLESS", "decimals": 18, "status": "unspecified"}]}
 {"index": "11155100-11155199", "entries": [{"id": 11155111, "hex_id": "0xaa36a7", "name": "Ethereum Sepolia", "short_name": "sep", "symbol": "ETH", "decimals": 18, "status": "unspecified"}]}
+{"index": "11155400-11155499", "entries": [{"id": 11155420, "hex_id": "0xaa37dc", "name": "OP Sepolia Testnet", "short_name": "opsep", "symbol": "ETH", "decimals": 18, "status": "unspecified"}]}
