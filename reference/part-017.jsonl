@@ -35,3 +35,4 @@
 {"index": "7225800-7225899", "entries": [{"id": 7225878, "hex_id": "0x6e4216", "name": "Saakuru Mainnet", "short_name": "saakuru", "symbol": "OAS", "decimals": 18, "status": "unspecified"}]}
 {"index": "7355300-7355399", "entries": [{"id": 7355310, "hex_id": "0x703bae", "name": "OpenVessel", "short_name": "vsl", "symbol": "VETH", "decimals": 18, "status": "unspecified"}]}
 {"index": "7668300-7668399", "entries": [{"id": 7668378, "hex_id": "0x75029a", "name": "QL1 Testnet", "short_name": "tqom", "symbol": "QOM", "decimals": 18, "status": "incubating"}]}
+{"index": "7762900-7762999", "entries": [{"id": 7762959, "hex_id": "0x76740f", "name": "Musicoin", "short_name": "music", "symbol": "MUSIC", "decimals": 18, "status": "unspecified"}]}
