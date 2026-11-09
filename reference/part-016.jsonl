@@ -11,3 +11,4 @@
 {"index": "999900-999999", "entries": [{"id": 999999, "hex_id": "0xf423f", "name": "AmChain", "short_name": "AMC", "symbol": "AMC", "decimals": 18, "status": "unspecified"}]}
 {"index": "1000000-1000099", "entries": [{"id": 1000001, "hex_id": "0xf4241", "name": "WebChain ETK", "short_name": "wvm", "symbol": "ETK", "decimals": 18, "status": "unspecified"}]}
 {"index": "1001000-1001099", "entries": [{"id": 1001001, "hex_id": "0xf4629", "name": "Dexpace", "short_name": "dexpace", "symbol": "DEX", "decimals": 18, "status": "unspecified"}]}
+{"index": "1001900-1001999", "entries": [{"id": 1001996, "hex_id": "0xf4a0c", "name": "Wirex Pay Testnet", "short_name": "wirex-testnet", "symbol": "ETH", "decimals": 18, "status": "unspecified"}]}
