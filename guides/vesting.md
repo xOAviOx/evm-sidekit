@@ -25,3 +25,15 @@ python3 run.py vesting locked '{"amount":1000,"elapsed":7,"cliff":2,"duration":1
 ```json
 417
 ```
+
+## `available`
+
+Subtract already claimed units.
+
+```sh
+python3 run.py vesting available '{"amount":1000,"elapsed":7,"cliff":2,"duration":12,"claimed":100}'
+```
+
+```json
+483
+```
