@@ -45,3 +45,4 @@ when the commits were created.
 | [nonces](guides/nonces.md) | Inspect an account nonce sequence |
 | [events](guides/events.md) | Inspect indexed log topics |
 | [transfers](guides/transfers.md) | Aggregate decoded transfers for one token |
+| [vesting](guides/vesting.md) | Model linear integer unlocks with catch up at the cliff |
