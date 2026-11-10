@@ -15,3 +15,9 @@ class TestVesting(unittest.TestCase):
             {"amount": 99, "elapsed": 5, "cliff": 2, "duration": 10, "claimed": 10}
         )
         self.assertEqual(result, 50)
+
+    def test_available(self):
+        result = vesting.available(
+            {"amount": 99, "elapsed": 5, "cliff": 2, "duration": 10, "claimed": 10}
+        )
+        self.assertEqual(result, 39)
