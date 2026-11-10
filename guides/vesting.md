@@ -13,3 +13,15 @@ python3 run.py vesting unlocked '{"amount":1000,"elapsed":7,"cliff":2,"duration"
 ```json
 583
 ```
+
+## `locked`
+
+Compute remaining unvested units.
+
+```sh
+python3 run.py vesting locked '{"amount":1000,"elapsed":7,"cliff":2,"duration":12,"claimed":100}'
+```
+
+```json
+417
+```
