@@ -9,3 +9,9 @@ class TestVesting(unittest.TestCase):
             {"amount": 99, "elapsed": 5, "cliff": 2, "duration": 10, "claimed": 10}
         )
         self.assertEqual(result, 49)
+
+    def test_locked(self):
+        result = vesting.locked(
+            {"amount": 99, "elapsed": 5, "cliff": 2, "duration": 10, "claimed": 10}
+        )
+        self.assertEqual(result, 50)
