@@ -124,5 +124,19 @@
       "locked": 100,
       "available": 0
     }
+  },
+  "before-cliff": {
+    "input": {
+      "amount": 100,
+      "elapsed": 1,
+      "cliff": 2,
+      "duration": 10,
+      "claimed": 0
+    },
+    "output": {
+      "unlocked": 0,
+      "locked": 100,
+      "available": 0
+    }
   }
 }
