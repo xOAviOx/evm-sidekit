@@ -12,3 +12,11 @@ def unlocked(data):
 def locked(data):
     """Compute remaining unvested units."""
     return data["amount"] - unlocked(data)
+
+
+def available(data):
+    """Subtract already claimed units."""
+    n = unlocked(data)
+    if not (0 <= data["claimed"] <= n):
+        raise ValueError("Expected 0<=data['claimed']<=n")
+    return n - data["claimed"]
