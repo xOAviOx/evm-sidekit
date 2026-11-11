@@ -13,3 +13,15 @@ python3 run.py allocation floor '{"total":100,"weights":[2,2,3]}'
 ```json
 [28, 28, 42]
 ```
+
+## `dust`
+
+Count undistributed units after rounding.
+
+```sh
+python3 run.py allocation dust '{"total":100,"weights":[2,2,3]}'
+```
+
+```json
+2
+```
