@@ -25,3 +25,15 @@ python3 run.py allocation dust '{"total":100,"weights":[2,2,3]}'
 ```json
 2
 ```
+
+## `exact`
+
+Assign remainders by size breaking ties by input order.
+
+```sh
+python3 run.py allocation exact '{"total":100,"weights":[2,2,3]}'
+```
+
+```json
+[29, 28, 43]
+```
