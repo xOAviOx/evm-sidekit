@@ -8,3 +8,8 @@ def floor(data):
         raise ValueError("Expected min(w)>=0 and sum(w)>0 and data['total']>=0")
     s = sum(w)
     return [data["total"] * v // s for v in w]
+
+
+def dust(data):
+    """Count undistributed units after rounding."""
+    return data["total"] - sum(floor(data))
