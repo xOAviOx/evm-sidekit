@@ -11,3 +11,7 @@ class TestAllocation(unittest.TestCase):
     def test_dust(self):
         result = allocation.dust({"total": 10, "weights": [1, 2, 1]})
         self.assertEqual(result, 1)
+
+    def test_exact(self):
+        result = allocation.exact({"total": 10, "weights": [1, 2, 1]})
+        self.assertEqual(result, [3, 5, 2])
