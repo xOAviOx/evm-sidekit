@@ -167,5 +167,22 @@
         4
       ]
     }
+  },
+  "single": {
+    "input": {
+      "total": 5,
+      "weights": [
+        2
+      ]
+    },
+    "output": {
+      "floor": [
+        5
+      ],
+      "dust": 0,
+      "exact": [
+        5
+      ]
+    }
   }
 }
