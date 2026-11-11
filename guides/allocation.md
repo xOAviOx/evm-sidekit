@@ -1,0 +1,15 @@
+# Divide integer units among weighted recipients
+
+[All projects](../README.md) · [Source](../tools/allocation.py) · [Tests](../tests/test_allocation.py)
+
+## `floor`
+
+Round each proportional share down.
+
+```sh
+python3 run.py allocation floor '{"total":100,"weights":[2,2,3]}'
+```
+
+```json
+[28, 28, 42]
+```
