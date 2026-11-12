@@ -47,3 +47,4 @@ when the commits were created.
 | [transfers](guides/transfers.md) | Aggregate decoded transfers for one token |
 | [vesting](guides/vesting.md) | Model linear integer unlocks with catch up at the cliff |
 | [allocation](guides/allocation.md) | Divide integer units among weighted recipients |
+| [ballot](guides/ballot.md) | Evaluate votes where abstentions count for quorum |
