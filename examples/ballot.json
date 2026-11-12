@@ -115,5 +115,18 @@
       "quorate": true,
       "passes": false
     }
+  },
+  "tied": {
+    "input": {
+      "yes": 2,
+      "no": 2,
+      "abstain": 0,
+      "quorum": 4
+    },
+    "output": {
+      "cast": 4,
+      "quorate": true,
+      "passes": false
+    }
   }
 }
