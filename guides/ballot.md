@@ -25,3 +25,15 @@ python3 run.py ballot quorate '{"yes":80,"no":15,"abstain":7,"quorum":100}'
 ```json
 true
 ```
+
+## `passes`
+
+Require quorum and strictly more yes than no votes.
+
+```sh
+python3 run.py ballot passes '{"yes":80,"no":15,"abstain":7,"quorum":100}'
+```
+
+```json
+true
+```
