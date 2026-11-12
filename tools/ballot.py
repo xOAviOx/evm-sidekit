@@ -9,3 +9,8 @@ def cast(votes):
 def quorate(votes):
     """Check the minimum participation threshold."""
     return cast(votes) >= votes["quorum"]
+
+
+def passes(votes):
+    """Require quorum and strictly more yes than no votes."""
+    return quorate(votes) and votes["yes"] > votes["no"]
