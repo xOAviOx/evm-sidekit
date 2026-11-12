@@ -13,3 +13,15 @@ python3 run.py ballot cast '{"yes":80,"no":15,"abstain":7,"quorum":100}'
 ```json
 102
 ```
+
+## `quorate`
+
+Check the minimum participation threshold.
+
+```sh
+python3 run.py ballot quorate '{"yes":80,"no":15,"abstain":7,"quorum":100}'
+```
+
+```json
+true
+```
