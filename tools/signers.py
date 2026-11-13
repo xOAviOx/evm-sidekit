@@ -6,3 +6,10 @@ def matched(data):
     return len(
         set(map(str.lower, data["owners"])) & set(map(str.lower, data["approved"]))
     )
+
+
+def unknown(data):
+    """List approvals outside the owner set."""
+    return sorted(
+        set(map(str.lower, data["approved"])) - set(map(str.lower, data["owners"]))
+    )
