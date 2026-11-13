@@ -25,3 +25,15 @@ python3 run.py signers unknown '{"owners":["a","b","c"],"approved":["b","d"],"th
 ```json
 ["d"]
 ```
+
+## `needed`
+
+Count additional distinct owners required.
+
+```sh
+python3 run.py signers needed '{"owners":["a","b","c"],"approved":["b","d"],"threshold":2}'
+```
+
+```json
+1
+```
