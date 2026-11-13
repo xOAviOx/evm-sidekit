@@ -169,5 +169,25 @@
       "unknown": [],
       "needed": 0
     }
+  },
+  "unknown": {
+    "input": {
+      "owners": [
+        "a",
+        "b",
+        "c"
+      ],
+      "approved": [
+        "d"
+      ],
+      "threshold": 1
+    },
+    "output": {
+      "matched": 0,
+      "unknown": [
+        "d"
+      ],
+      "needed": 1
+    }
   }
 }
