@@ -13,3 +13,8 @@ def unknown(data):
     return sorted(
         set(map(str.lower, data["approved"])) - set(map(str.lower, data["owners"]))
     )
+
+
+def needed(data):
+    """Count additional distinct owners required."""
+    return max(0, data["threshold"] - matched(data))
