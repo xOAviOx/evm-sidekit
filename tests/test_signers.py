@@ -1,0 +1,11 @@
+import unittest
+
+from tools import signers
+
+
+class TestSigners(unittest.TestCase):
+    def test_matched(self):
+        result = signers.matched(
+            {"owners": ["a", "b"], "approved": ["A", "a", "x"], "threshold": 2}
+        )
+        self.assertEqual(result, 1)
