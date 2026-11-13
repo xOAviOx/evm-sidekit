@@ -48,3 +48,4 @@ when the commits were created.
 | [vesting](guides/vesting.md) | Model linear integer unlocks with catch up at the cliff |
 | [allocation](guides/allocation.md) | Divide integer units among weighted recipients |
 | [ballot](guides/ballot.md) | Evaluate votes where abstentions count for quorum |
+| [signers](guides/signers.md) | Review address lists for threshold approvals without verifying signatures |

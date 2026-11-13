@@ -1,0 +1,15 @@
+# Review address lists for threshold approvals without verifying signatures
+
+[All projects](../README.md) · [Source](../tools/signers.py) · [Tests](../tests/test_signers.py)
+
+## `matched`
+
+Count distinct approved owners by normalized identifier.
+
+```sh
+python3 run.py signers matched '{"owners":["a","b","c"],"approved":["b","d"],"threshold":2}'
+```
+
+```json
+1
+```
