@@ -15,3 +15,9 @@ class TestSigners(unittest.TestCase):
             {"owners": ["a", "b"], "approved": ["A", "a", "x"], "threshold": 2}
         )
         self.assertEqual(result, ["x"])
+
+    def test_needed(self):
+        result = signers.needed(
+            {"owners": ["a", "b"], "approved": ["A", "a", "x"], "threshold": 2}
+        )
+        self.assertEqual(result, 1)
