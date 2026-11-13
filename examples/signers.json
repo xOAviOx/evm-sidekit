@@ -131,5 +131,25 @@
       "unknown": [],
       "needed": 0
     }
+  },
+  "repeated": {
+    "input": {
+      "owners": [
+        "a",
+        "b",
+        "c"
+      ],
+      "approved": [
+        "a",
+        "a",
+        "a"
+      ],
+      "threshold": 2
+    },
+    "output": {
+      "matched": 1,
+      "unknown": [],
+      "needed": 1
+    }
   }
 }
