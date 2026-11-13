@@ -114,5 +114,22 @@
       "unknown": [],
       "needed": 1
     }
+  },
+  "met": {
+    "input": {
+      "owners": [
+        "a",
+        "b"
+      ],
+      "approved": [
+        "a"
+      ],
+      "threshold": 1
+    },
+    "output": {
+      "matched": 1,
+      "unknown": [],
+      "needed": 0
+    }
   }
 }
