@@ -99,5 +99,20 @@
       "unknown": [],
       "needed": 0
     }
+  },
+  "empty": {
+    "input": {
+      "owners": [
+        "a",
+        "b"
+      ],
+      "approved": [],
+      "threshold": 1
+    },
+    "output": {
+      "matched": 0,
+      "unknown": [],
+      "needed": 1
+    }
   }
 }
