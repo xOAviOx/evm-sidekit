@@ -151,5 +151,23 @@
       "unknown": [],
       "needed": 1
     }
+  },
+  "case": {
+    "input": {
+      "owners": [
+        "A",
+        "b"
+      ],
+      "approved": [
+        "a",
+        "B"
+      ],
+      "threshold": 2
+    },
+    "output": {
+      "matched": 2,
+      "unknown": [],
+      "needed": 0
+    }
   }
 }
