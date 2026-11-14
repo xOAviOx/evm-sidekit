@@ -25,3 +25,15 @@ python3 run.py collectibles uri '{"id":42,"template":"ipfs://sample/{id}.json"}'
 ```json
 "ipfs://sample/000000000000000000000000000000000000000000000000000000000000002a.json"
 ```
+
+## `filename`
+
+Extract the final path component.
+
+```sh
+python3 run.py collectibles filename '{"id":42,"template":"ipfs://sample/{id}.json"}'
+```
+
+```json
+"000000000000000000000000000000000000000000000000000000000000002a.json"
+```
