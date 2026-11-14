@@ -13,3 +13,15 @@ python3 run.py collectibles identifier '{"id":42,"template":"ipfs://sample/{id}.
 ```json
 "000000000000000000000000000000000000000000000000000000000000002a"
 ```
+
+## `uri`
+
+Expand the id placeholder.
+
+```sh
+python3 run.py collectibles uri '{"id":42,"template":"ipfs://sample/{id}.json"}'
+```
+
+```json
+"ipfs://sample/000000000000000000000000000000000000000000000000000000000000002a.json"
+```
