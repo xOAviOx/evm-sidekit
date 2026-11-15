@@ -27,3 +27,15 @@ class TestMetadata(unittest.TestCase):
             }
         )
         self.assertEqual(result, ["Size"])
+
+    def test_repeated(self):
+        result = metadata.repeated(
+            {
+                "attributes": [
+                    {"trait_type": "Size", "value": 4},
+                    {"trait_type": "Size", "value": 5},
+                    {},
+                ]
+            }
+        )
+        self.assertEqual(result, ["Size"])
