@@ -29,3 +29,4 @@
 {"index": "17081900-17081999", "entries": [{"id": 17081945, "hex_id": "0x104a659", "name": "SATUCHAIN Testnet", "short_name": "satutestnet", "symbol": "tSTU", "decimals": 18, "status": "unspecified"}]}
 {"index": "18071900-18071999", "entries": [{"id": 18071918, "hex_id": "0x113c16e", "name": "Mande Network Mainnet", "short_name": "Mande", "symbol": "MAND", "decimals": 18, "status": "unspecified"}]}
 {"index": "18289400-18289499", "entries": [{"id": 18289463, "hex_id": "0x1171337", "name": "IOLite", "short_name": "ilt", "symbol": "ILT", "decimals": 18, "status": "unspecified"}]}
+{"index": "18896200-18896299", "entries": [{"id": 18896214, "hex_id": "0x1205556", "name": "Crynux on Base", "short_name": "crynux-base", "symbol": "CNX", "decimals": 18, "status": "unspecified"}, {"id": 18896215, "hex_id": "0x1205557", "name": "Crynux on RH", "short_name": "crynux-rh", "symbol": "CNX", "decimals": 18, "status": "unspecified"}]}
