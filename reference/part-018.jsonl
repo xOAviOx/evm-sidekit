@@ -36,3 +36,4 @@
 {"index": "20181200-20181299", "entries": [{"id": 20181205, "hex_id": "0x133f0d5", "name": "quarkblockchain", "short_name": "qki", "symbol": "QKI", "decimals": 18, "status": "unspecified"}]}
 {"index": "20201000-20201099", "entries": [{"id": 20201022, "hex_id": "0x1343e3e", "name": "Pego Network", "short_name": "pg", "symbol": "PG", "decimals": 18, "status": "unspecified"}]}
 {"index": "20221000-20221099", "entries": [{"id": 20221001, "hex_id": "0x1348c49", "name": "SoonChain Sepolia Devnet", "short_name": "Soon-Devnet", "symbol": "ETH", "decimals": 18, "status": "unspecified"}]}
+{"index": "20230800-20230899", "entries": [{"id": 20230825, "hex_id": "0x134b2a9", "name": "Vcity Testnet", "short_name": "Vcitytestnet", "symbol": "VCT", "decimals": 18, "status": "unspecified"}]}
