@@ -12,3 +12,4 @@
 {"index": "33626200-33626299", "entries": [{"id": 33626250, "hex_id": "0x201188a", "name": "Toliman Suave Testnet", "short_name": "suave-toliman", "symbol": "TEEth", "decimals": 18, "status": "unspecified"}]}
 {"index": "33772200-33772299", "entries": [{"id": 33772211, "hex_id": "0x20352b3", "name": "Xone Testnet", "short_name": "tXOC", "symbol": "XOC", "decimals": 18, "status": "unspecified"}]}
 {"index": "34949000-34949099", "entries": [{"id": 34949059, "hex_id": "0x21547c3", "name": "citronus-citro", "short_name": "citronus-citro", "symbol": "CITRO", "decimals": 18, "status": "active"}]}
+{"index": "35855400-35855499", "entries": [{"id": 35855456, "hex_id": "0x2231c60", "name": "Joys Digital Mainnet", "short_name": "JOYS", "symbol": "JOYS", "decimals": 18, "status": "unspecified"}]}
