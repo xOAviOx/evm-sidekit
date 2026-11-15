@@ -114,5 +114,21 @@
       "names": [],
       "repeated": []
     }
+  },
+  "missing-type": {
+    "input": {
+      "attributes": [
+        {
+          "value": 2
+        }
+      ]
+    },
+    "output": {
+      "incomplete": [
+        0
+      ],
+      "names": [],
+      "repeated": []
+    }
   }
 }
