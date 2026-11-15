@@ -1,2 +1,3 @@
 {"index": "20482000-20482099", "entries": [{"id": 20482050, "hex_id": "0x1388802", "name": "Hokum Testnet", "short_name": "hokum-testnet", "symbol": "ETH", "decimals": 18, "status": "unspecified"}]}
 {"index": "21000000-21000099", "entries": [{"id": 21000000, "hex_id": "0x1406f40", "name": "Corn", "short_name": "corn", "symbol": "BTCN", "decimals": 18, "status": "unspecified"}, {"id": 21000001, "hex_id": "0x1406f41", "name": "Corn Testnet", "short_name": "corn-testnet", "symbol": "BTCN", "decimals": 18, "status": "unspecified"}]}
+{"index": "21072000-21072099", "entries": [{"id": 21072026, "hex_id": "0x141889a", "name": "Zagros Mainnet", "short_name": "zagros", "symbol": "ZAGROS", "decimals": 18, "status": "unspecified"}]}
