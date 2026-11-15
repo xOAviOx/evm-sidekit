@@ -47,3 +47,4 @@
 {"index": "20260100-20260199", "entries": [{"id": 20260131, "hex_id": "0x1352523", "name": "Meta Assets Chain", "short_name": "ma", "symbol": "MA", "decimals": 18, "status": "unspecified"}]}
 {"index": "20260500-20260599", "entries": [{"id": 20260532, "hex_id": "0x13526b4", "name": "GridMind Testnet", "short_name": "gridmindt", "symbol": "tGRD", "decimals": 18, "status": "incubating"}]}
 {"index": "20261100-20261199", "entries": [{"id": 20261118, "hex_id": "0x13528fe", "name": "Incentium Testnet", "short_name": "ict-testnet", "symbol": "ICT", "decimals": 18, "status": "active"}]}
+{"index": "20261200-20261299", "entries": [{"id": 20261206, "hex_id": "0x1352956", "name": "Dendritic Testnet", "short_name": "dnd-test", "symbol": "AXON", "decimals": 18, "status": "unspecified"}, {"id": 20261212, "hex_id": "0x135295c", "name": "NodeLoc", "short_name": "nloc", "symbol": "NLOC", "decimals": 18, "status": "unspecified"}]}
