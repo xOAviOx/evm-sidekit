@@ -27,3 +27,4 @@
 {"index": "16969600-16969699", "entries": [{"id": 16969696, "hex_id": "0x102efe0", "name": "Privix Chain Mainnet", "short_name": "mpsc", "symbol": "PRIVIX", "decimals": 18, "status": "unspecified"}]}
 {"index": "17000900-17000999", "entries": [{"id": 17000920, "hex_id": "0x10369d8", "name": "Lambda Chain Testnet", "short_name": "tlambda", "symbol": "ETH", "decimals": 18, "status": "unspecified"}]}
 {"index": "17081900-17081999", "entries": [{"id": 17081945, "hex_id": "0x104a659", "name": "SATUCHAIN Testnet", "short_name": "satutestnet", "symbol": "tSTU", "decimals": 18, "status": "unspecified"}]}
+{"index": "18071900-18071999", "entries": [{"id": 18071918, "hex_id": "0x113c16e", "name": "Mande Network Mainnet", "short_name": "Mande", "symbol": "MAND", "decimals": 18, "status": "unspecified"}]}
