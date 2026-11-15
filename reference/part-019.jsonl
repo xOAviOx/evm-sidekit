@@ -4,3 +4,4 @@
 {"index": "22052000-22052099", "entries": [{"id": 22052002, "hex_id": "0x1507ca2", "name": "Excelon Mainnet", "short_name": "xlon", "symbol": "xlon", "decimals": 18, "status": "unspecified"}]}
 {"index": "24132000-24132099", "entries": [{"id": 24132016, "hex_id": "0x17039b0", "name": "XMTP", "short_name": "xmtp", "symbol": "USDC", "decimals": 18, "status": "incubating"}]}
 {"index": "24772400-24772499", "entries": [{"id": 24772477, "hex_id": "0x179ff7d", "name": "6Degree of Outreach - Testnet", "short_name": "6dotest", "symbol": "6DO-T", "decimals": 18, "status": "unspecified"}]}
+{"index": "27082000-27082099", "entries": [{"id": 27082017, "hex_id": "0x19d3d21", "name": "Excoincial Chain Volta-Testnet", "short_name": "exlvolta", "symbol": "TEXL", "decimals": 18, "status": "unspecified"}, {"id": 27082022, "hex_id": "0x19d3d26", "name": "Excoincial Chain Mainnet", "short_name": "exl", "symbol": "EXL", "decimals": 18, "status": "unspecified"}]}
