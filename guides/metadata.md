@@ -13,3 +13,15 @@ python3 run.py metadata incomplete '{"attributes":[{"trait_type":"Color","value"
 ```json
 []
 ```
+
+## `names`
+
+List known trait types in first seen order.
+
+```sh
+python3 run.py metadata names '{"attributes":[{"trait_type":"Color","value":"Blue"}]}'
+```
+
+```json
+["Color"]
+```
