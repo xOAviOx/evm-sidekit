@@ -1,0 +1,17 @@
+import unittest
+
+from tools import metadata
+
+
+class TestMetadata(unittest.TestCase):
+    def test_incomplete(self):
+        result = metadata.incomplete(
+            {
+                "attributes": [
+                    {"trait_type": "Size", "value": 4},
+                    {"trait_type": "Size", "value": 5},
+                    {},
+                ]
+            }
+        )
+        self.assertEqual(result, [2])
