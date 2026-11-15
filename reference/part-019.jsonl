@@ -14,3 +14,4 @@
 {"index": "34949000-34949099", "entries": [{"id": 34949059, "hex_id": "0x21547c3", "name": "citronus-citro", "short_name": "citronus-citro", "symbol": "CITRO", "decimals": 18, "status": "active"}]}
 {"index": "35855400-35855499", "entries": [{"id": 35855456, "hex_id": "0x2231c60", "name": "Joys Digital Mainnet", "short_name": "JOYS", "symbol": "JOYS", "decimals": 18, "status": "unspecified"}]}
 {"index": "37084600-37084699", "entries": [{"id": 37084624, "hex_id": "0x235ddd0", "name": "SKALE Nebula Hub Testnet", "short_name": "nebula-testnet", "symbol": "sFUEL", "decimals": 18, "status": "unspecified"}]}
+{"index": "39916800-39916899", "entries": [{"id": 39916801, "hex_id": "0x2611501", "name": "Kingdom Chain", "short_name": "kchain", "symbol": "KOZI", "decimals": 18, "status": "unspecified"}]}
