@@ -1,5 +1,7 @@
 """Audit NFT attribute arrays."""
 
+import collections
+
 
 def incomplete(item):
     """Find traits missing a type or value."""
@@ -17,3 +19,14 @@ def names(item):
             r["trait_type"] for r in item["attributes"] if r.get("trait_type")
         )
     )
+
+
+def repeated(item):
+    """Find types used more than once."""
+    return [
+        k
+        for k, v in collections.Counter(
+            r.get("trait_type") for r in item["attributes"]
+        ).items()
+        if k and v > 1
+    ]
