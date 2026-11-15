@@ -43,3 +43,4 @@
 {"index": "20250200-20250299", "entries": [{"id": 20250217, "hex_id": "0x134fe69", "name": "Xphere Mainnet", "short_name": "xp", "symbol": "XP", "decimals": 18, "status": "unspecified"}]}
 {"index": "20250400-20250499", "entries": [{"id": 20250407, "hex_id": "0x134ff27", "name": "PlatON Dev Testnet", "short_name": "platondev3", "symbol": "lat", "decimals": 18, "status": "unspecified"}]}
 {"index": "20250800-20250899", "entries": [{"id": 20250825, "hex_id": "0x13500c9", "name": "Vcitychain Mainnet", "short_name": "vcity", "symbol": "VCITY", "decimals": 18, "status": "unspecified"}]}
+{"index": "20256700-20256799", "entries": [{"id": 20256789, "hex_id": "0x1351815", "name": "ETP Mainnet", "short_name": "ETP", "symbol": "ETP", "decimals": 18, "status": "unspecified"}]}
