@@ -15,3 +15,15 @@ class TestMetadata(unittest.TestCase):
             }
         )
         self.assertEqual(result, [2])
+
+    def test_names(self):
+        result = metadata.names(
+            {
+                "attributes": [
+                    {"trait_type": "Size", "value": 4},
+                    {"trait_type": "Size", "value": 5},
+                    {},
+                ]
+            }
+        )
+        self.assertEqual(result, ["Size"])
