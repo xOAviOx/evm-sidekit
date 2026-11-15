@@ -25,3 +25,4 @@
 {"index": "14288600-14288699", "entries": [{"id": 14288640, "hex_id": "0xda0700", "name": "Anduschain Mainnet", "short_name": "anduschain-mainnet", "symbol": "DEB", "decimals": 18, "status": "unspecified"}]}
 {"index": "16658400-16658499", "entries": [{"id": 16658437, "hex_id": "0xfe3005", "name": "Plian Testnet Main", "short_name": "plian-testnet", "symbol": "TPI", "decimals": 18, "status": "unspecified"}]}
 {"index": "16969600-16969699", "entries": [{"id": 16969696, "hex_id": "0x102efe0", "name": "Privix Chain Mainnet", "short_name": "mpsc", "symbol": "PRIVIX", "decimals": 18, "status": "unspecified"}]}
+{"index": "17000900-17000999", "entries": [{"id": 17000920, "hex_id": "0x10369d8", "name": "Lambda Chain Testnet", "short_name": "tlambda", "symbol": "ETH", "decimals": 18, "status": "unspecified"}]}
