@@ -148,5 +148,22 @@
       ],
       "repeated": []
     }
+  },
+  "null-value": {
+    "input": {
+      "attributes": [
+        {
+          "trait_type": "a",
+          "value": null
+        }
+      ]
+    },
+    "output": {
+      "incomplete": [],
+      "names": [
+        "a"
+      ],
+      "repeated": []
+    }
   }
 }
