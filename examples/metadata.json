@@ -130,5 +130,23 @@
       "names": [],
       "repeated": []
     }
+  },
+  "missing-value": {
+    "input": {
+      "attributes": [
+        {
+          "trait_type": "a"
+        }
+      ]
+    },
+    "output": {
+      "incomplete": [
+        0
+      ],
+      "names": [
+        "a"
+      ],
+      "repeated": []
+    }
   }
 }
