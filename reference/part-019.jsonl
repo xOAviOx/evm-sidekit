@@ -10,3 +10,4 @@
 {"index": "29032000-29032099", "entries": [{"id": 29032022, "hex_id": "0x1bafe56", "name": "Flachain Mainnet", "short_name": "fla", "symbol": "FLA", "decimals": 18, "status": "unspecified"}]}
 {"index": "31415900-31415999", "entries": [{"id": 31415926, "hex_id": "0x1df5e76", "name": "Filecoin - Local testnet", "short_name": "filecoin-local", "symbol": "tFIL", "decimals": 18, "status": "incubating"}]}
 {"index": "33626200-33626299", "entries": [{"id": 33626250, "hex_id": "0x201188a", "name": "Toliman Suave Testnet", "short_name": "suave-toliman", "symbol": "TEEth", "decimals": 18, "status": "unspecified"}]}
+{"index": "33772200-33772299", "entries": [{"id": 33772211, "hex_id": "0x20352b3", "name": "Xone Testnet", "short_name": "tXOC", "symbol": "XOC", "decimals": 18, "status": "unspecified"}]}
