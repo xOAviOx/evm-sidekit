@@ -165,5 +165,22 @@
       ],
       "repeated": []
     }
+  },
+  "zero-value": {
+    "input": {
+      "attributes": [
+        {
+          "trait_type": "a",
+          "value": 0
+        }
+      ]
+    },
+    "output": {
+      "incomplete": [],
+      "names": [
+        "a"
+      ],
+      "repeated": []
+    }
   }
 }
