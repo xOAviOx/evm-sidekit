@@ -50,3 +50,4 @@ when the commits were created.
 | [ballot](guides/ballot.md) | Evaluate votes where abstentions count for quorum |
 | [signers](guides/signers.md) | Review address lists for threshold approvals without verifying signatures |
 | [collectibles](guides/collectibles.md) | Render ERC 1155 metadata identifiers |
+| [metadata](guides/metadata.md) | Audit NFT attribute arrays |
