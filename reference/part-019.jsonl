@@ -2,3 +2,4 @@
 {"index": "21000000-21000099", "entries": [{"id": 21000000, "hex_id": "0x1406f40", "name": "Corn", "short_name": "corn", "symbol": "BTCN", "decimals": 18, "status": "unspecified"}, {"id": 21000001, "hex_id": "0x1406f41", "name": "Corn Testnet", "short_name": "corn-testnet", "symbol": "BTCN", "decimals": 18, "status": "unspecified"}]}
 {"index": "21072000-21072099", "entries": [{"id": 21072026, "hex_id": "0x141889a", "name": "Zagros Mainnet", "short_name": "zagros", "symbol": "ZAGROS", "decimals": 18, "status": "unspecified"}]}
 {"index": "22052000-22052099", "entries": [{"id": 22052002, "hex_id": "0x1507ca2", "name": "Excelon Mainnet", "short_name": "xlon", "symbol": "xlon", "decimals": 18, "status": "unspecified"}]}
+{"index": "24132000-24132099", "entries": [{"id": 24132016, "hex_id": "0x17039b0", "name": "XMTP", "short_name": "xmtp", "symbol": "USDC", "decimals": 18, "status": "incubating"}]}
