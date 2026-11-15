@@ -40,3 +40,4 @@
 {"index": "20240300-20240399", "entries": [{"id": 20240324, "hex_id": "0x134d7c4", "name": "DeBank Sepolia Testnet", "short_name": "dbkse", "symbol": "USD", "decimals": 18, "status": "unspecified"}]}
 {"index": "20240600-20240699", "entries": [{"id": 20240603, "hex_id": "0x134d8db", "name": "DBK Chain", "short_name": "dbkchain", "symbol": "ETH", "decimals": 18, "status": "unspecified"}]}
 {"index": "20241100-20241199", "entries": [{"id": 20241133, "hex_id": "0x134daed", "name": "Swan Proxima Testnet", "short_name": "Proxima", "symbol": "sETH", "decimals": 18, "status": "unspecified"}]}
+{"index": "20250200-20250299", "entries": [{"id": 20250217, "hex_id": "0x134fe69", "name": "Xphere Mainnet", "short_name": "xp", "symbol": "XP", "decimals": 18, "status": "unspecified"}]}
