@@ -104,5 +104,15 @@
       ],
       "repeated": []
     }
+  },
+  "none": {
+    "input": {
+      "attributes": []
+    },
+    "output": {
+      "incomplete": [],
+      "names": [],
+      "repeated": []
+    }
   }
 }
