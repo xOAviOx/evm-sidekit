@@ -45,3 +45,4 @@
 {"index": "20250800-20250899", "entries": [{"id": 20250825, "hex_id": "0x13500c9", "name": "Vcitychain Mainnet", "short_name": "vcity", "symbol": "VCITY", "decimals": 18, "status": "unspecified"}]}
 {"index": "20256700-20256799", "entries": [{"id": 20256789, "hex_id": "0x1351815", "name": "ETP Mainnet", "short_name": "ETP", "symbol": "ETP", "decimals": 18, "status": "unspecified"}]}
 {"index": "20260100-20260199", "entries": [{"id": 20260131, "hex_id": "0x1352523", "name": "Meta Assets Chain", "short_name": "ma", "symbol": "MA", "decimals": 18, "status": "unspecified"}]}
+{"index": "20260500-20260599", "entries": [{"id": 20260532, "hex_id": "0x13526b4", "name": "GridMind Testnet", "short_name": "gridmindt", "symbol": "tGRD", "decimals": 18, "status": "incubating"}]}
