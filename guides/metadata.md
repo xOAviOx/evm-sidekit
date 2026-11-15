@@ -25,3 +25,15 @@ python3 run.py metadata names '{"attributes":[{"trait_type":"Color","value":"Blu
 ```json
 ["Color"]
 ```
+
+## `repeated`
+
+Find types used more than once.
+
+```sh
+python3 run.py metadata repeated '{"attributes":[{"trait_type":"Color","value":"Blue"}]}'
+```
+
+```json
+[]
+```
