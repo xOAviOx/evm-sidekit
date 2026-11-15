@@ -7,3 +7,4 @@
 {"index": "27082000-27082099", "entries": [{"id": 27082017, "hex_id": "0x19d3d21", "name": "Excoincial Chain Volta-Testnet", "short_name": "exlvolta", "symbol": "TEXL", "decimals": 18, "status": "unspecified"}, {"id": 27082022, "hex_id": "0x19d3d26", "name": "Excoincial Chain Mainnet", "short_name": "exl", "symbol": "EXL", "decimals": 18, "status": "unspecified"}]}
 {"index": "28122000-28122099", "entries": [{"id": 28122024, "hex_id": "0x1ad1ba8", "name": "Ancient8 Testnet", "short_name": "a8", "symbol": "ETH", "decimals": 18, "status": "unspecified"}]}
 {"index": "28945400-28945499", "entries": [{"id": 28945486, "hex_id": "0x1b9ac4e", "name": "Auxilium Network Mainnet", "short_name": "auxi", "symbol": "AUX", "decimals": 18, "status": "unspecified"}]}
+{"index": "29032000-29032099", "entries": [{"id": 29032022, "hex_id": "0x1bafe56", "name": "Flachain Mainnet", "short_name": "fla", "symbol": "FLA", "decimals": 18, "status": "unspecified"}]}
