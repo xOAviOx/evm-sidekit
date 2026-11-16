@@ -28,3 +28,4 @@
 {"index": "888888800-888888899", "entries": [{"id": 888888888, "hex_id": "0x34fb5e38", "name": "Ancient8", "short_name": "ancient8", "symbol": "ETH", "decimals": 18, "status": "unspecified"}]}
 {"index": "889910200-889910299", "entries": [{"id": 889910245, "hex_id": "0x350af3e5", "name": "PTCESCAN Testnet", "short_name": "PTCE", "symbol": "PTCE", "decimals": 18, "status": "unspecified"}, {"id": 889910246, "hex_id": "0x350af3e6", "name": "PTCESCAN Mainnet", "short_name": "POLYTECH", "symbol": "PTCE", "decimals": 18, "status": "unspecified"}]}
 {"index": "973164800-973164899", "entries": [{"id": 973164827, "hex_id": "0x3a01511b", "name": "MobileNode Chain", "short_name": "mobilenode", "symbol": "MNC", "decimals": 18, "status": "unspecified"}]}
+{"index": "974399100-974399199", "entries": [{"id": 974399131, "hex_id": "0x3a14269b", "name": "SKALE Calypso Hub Testnet", "short_name": "calypso-testnet", "symbol": "sFUEL", "decimals": 18, "status": "unspecified"}]}
