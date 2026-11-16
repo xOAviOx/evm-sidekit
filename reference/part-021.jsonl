@@ -20,3 +20,4 @@
 {"index": "1918988900-1918988999", "entries": [{"id": 1918988905, "hex_id": "0x72617269", "name": "RARI Chain Testnet", "short_name": "rari-testnet", "symbol": "ETH", "decimals": 18, "status": "unspecified"}]}
 {"index": "1952959400-1952959499", "entries": [{"id": 1952959480, "hex_id": "0x7467cbf8", "name": "Lumia Testnet", "short_name": "lumiatestnet", "symbol": "LUMIA", "decimals": 18, "status": "unspecified"}]}
 {"index": "2021121100-2021121199", "entries": [{"id": 2021121117, "hex_id": "0x7877dc5d", "name": "DataHopper", "short_name": "hop", "symbol": "HOP", "decimals": 18, "status": "unspecified"}]}
+{"index": "2026092600-2026092699", "entries": [{"id": 2026092601, "hex_id": "0x78c3b839", "name": "MFENX Native 2026", "short_name": "mfenx2026", "symbol": "JULIAN", "decimals": 18, "status": "incubating"}]}
