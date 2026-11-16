@@ -47,3 +47,4 @@
 {"index": "1350216200-1350216299", "entries": [{"id": 1350216234, "hex_id": "0x507aaa2a", "name": "SKALE Titan Hub", "short_name": "titan-mainnet", "symbol": "sFUEL", "decimals": 18, "status": "unspecified"}]}
 {"index": "1351057100-1351057199", "entries": [{"id": 1351057110, "hex_id": "0x50877ed6", "name": "Chaos (SKALE Testnet)", "short_name": "chaos-tenet", "symbol": "sFUEL", "decimals": 18, "status": "unspecified"}]}
 {"index": "1380012600-1380012699", "entries": [{"id": 1380012617, "hex_id": "0x52415249", "name": "RARI Chain Mainnet", "short_name": "rari-mainnet", "symbol": "ETH", "decimals": 18, "status": "unspecified"}]}
+{"index": "1380996100-1380996199", "entries": [{"id": 1380996178, "hex_id": "0x52505452", "name": "RaptorChain", "short_name": "rptr", "symbol": "RPTR", "decimals": 18, "status": "unspecified"}]}
