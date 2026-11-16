@@ -2,3 +2,4 @@
 {"index": "202402181600-202402181699", "entries": [{"id": 202402181627, "hex_id": "0x2f201c31fb", "name": "GM Network Testnet", "short_name": "gmnetwork-testnet", "symbol": "ETH", "decimals": 18, "status": "unspecified"}]}
 {"index": "383414847800-383414847899", "entries": [{"id": 383414847825, "hex_id": "0x59454e4951", "name": "Zeniq", "short_name": "zeniq", "symbol": "ZENIQ", "decimals": 18, "status": "unspecified"}]}
 {"index": "666301171900-666301171999", "entries": [{"id": 666301171999, "hex_id": "0x9b22a5091f", "name": "PDC Mainnet", "short_name": "ipdc", "symbol": "PDC", "decimals": 18, "status": "unspecified"}]}
+{"index": "666301179900-666301179999", "entries": [{"id": 666301179999, "hex_id": "0x9b22a5285f", "name": "SmartPay Mobile Money", "short_name": "SmartPay", "symbol": "SMM", "decimals": 18, "status": "unspecified"}]}
