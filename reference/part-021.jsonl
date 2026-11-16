@@ -30,3 +30,4 @@
 {"index": "3125659100-3125659199", "entries": [{"id": 3125659152, "hex_id": "0xba4dc610", "name": "Pirl", "short_name": "pirl", "symbol": "PIRL", "decimals": 18, "status": "unspecified"}]}
 {"index": "3416255100-3416255199", "entries": [{"id": 3416255149, "hex_id": "0xcb9feaad", "name": "Ultima Mainnet", "short_name": "ultima", "symbol": "ULTIMA", "decimals": 6, "status": "unspecified"}]}
 {"index": "3448148100-3448148199", "entries": [{"id": 3448148188, "hex_id": "0xcd8690dc", "name": "Tron Nile", "short_name": "tron-nile", "symbol": "TRX", "decimals": 6, "status": "unspecified"}]}
+{"index": "4216137000-4216137099", "entries": [{"id": 4216137055, "hex_id": "0xfb4d255f", "name": "OneLedger Testnet Frankenstein", "short_name": "frankenstein", "symbol": "OLT", "decimals": 18, "status": "unspecified"}]}
