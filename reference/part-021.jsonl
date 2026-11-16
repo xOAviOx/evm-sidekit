@@ -3,3 +3,4 @@
 {"index": "1417429100-1417429199", "entries": [{"id": 1417429182, "hex_id": "0x547c40be", "name": "Zephyr Testnet", "short_name": "zephyr", "symbol": "Z", "decimals": 18, "status": "unspecified"}]}
 {"index": "1444673400-1444673499", "entries": [{"id": 1444673419, "hex_id": "0x561bf78b", "name": "SKALE Europa Hub Testnet", "short_name": "europa-testnet", "symbol": "sFUEL", "decimals": 18, "status": "unspecified"}]}
 {"index": "1482601600-1482601699", "entries": [{"id": 1482601649, "hex_id": "0x585eb4b1", "name": "SKALE Nebula Hub", "short_name": "nebula-mainnet", "symbol": "sFUEL", "decimals": 18, "status": "unspecified"}]}
+{"index": "1511670400-1511670499", "entries": [{"id": 1511670449, "hex_id": "0x5a1a42b1", "name": "GPT Mainnet", "short_name": "GPT", "symbol": "GPT", "decimals": 18, "status": "unspecified"}]}
