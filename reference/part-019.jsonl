@@ -24,3 +24,4 @@
 {"index": "52164800-52164899", "entries": [{"id": 52164803, "hex_id": "0x31bf8c3", "name": "Fluence Testnet", "short_name": "fluence-testnet", "symbol": "tFLT", "decimals": 18, "status": "unspecified"}]}
 {"index": "61022400-61022499", "entries": [{"id": 61022448, "hex_id": "0x3a320f0", "name": "dKargo Warehouse Testnet", "short_name": "dkargowarehouse", "symbol": "DKA", "decimals": 18, "status": "unspecified"}]}
 {"index": "61717500-61717599", "entries": [{"id": 61717561, "hex_id": "0x3adbc39", "name": "Aquachain", "short_name": "aqua", "symbol": "AQUA", "decimals": 18, "status": "unspecified"}]}
+{"index": "65000000-65000099", "entries": [{"id": 65000000, "hex_id": "0x3dfd240", "name": "Autonity Mainnet", "short_name": "aut", "symbol": "ATN", "decimals": 18, "status": "unspecified"}]}
