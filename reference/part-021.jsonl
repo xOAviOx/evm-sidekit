@@ -5,3 +5,4 @@
 {"index": "1482601600-1482601699", "entries": [{"id": 1482601649, "hex_id": "0x585eb4b1", "name": "SKALE Nebula Hub", "short_name": "nebula-mainnet", "symbol": "sFUEL", "decimals": 18, "status": "unspecified"}]}
 {"index": "1511670400-1511670499", "entries": [{"id": 1511670449, "hex_id": "0x5a1a42b1", "name": "GPT Mainnet", "short_name": "GPT", "symbol": "GPT", "decimals": 18, "status": "unspecified"}]}
 {"index": "1517929500-1517929599", "entries": [{"id": 1517929550, "hex_id": "0x5a79c44e", "name": "Deprecated SKALE Titan Hub Testnet", "short_name": "deprecated-titan-testnet", "symbol": "sFUEL", "decimals": 18, "status": "deprecated"}]}
+{"index": "1523903200-1523903299", "entries": [{"id": 1523903251, "hex_id": "0x5ad4eb13", "name": "Haust Network Testnet", "short_name": "HaustTestnet", "symbol": "HAUST", "decimals": 18, "status": "deprecated"}]}
