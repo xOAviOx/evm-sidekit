@@ -30,3 +30,4 @@
 {"index": "973164800-973164899", "entries": [{"id": 973164827, "hex_id": "0x3a01511b", "name": "MobileNode Chain", "short_name": "mobilenode", "symbol": "MNC", "decimals": 18, "status": "unspecified"}]}
 {"index": "974399100-974399199", "entries": [{"id": 974399131, "hex_id": "0x3a14269b", "name": "SKALE Calypso Hub Testnet", "short_name": "calypso-testnet", "symbol": "sFUEL", "decimals": 18, "status": "unspecified"}]}
 {"index": "994873000-994873099", "entries": [{"id": 994873017, "hex_id": "0x3b4c8eb9", "name": "Lumia Mainnet", "short_name": "lumia-mainnet", "symbol": "LUMIA", "decimals": 18, "status": "unspecified"}]}
+{"index": "999999900-999999999", "entries": [{"id": 999999999, "hex_id": "0x3b9ac9ff", "name": "Zora Sepolia Testnet", "short_name": "zsep", "symbol": "ETH", "decimals": 18, "status": "unspecified"}]}
