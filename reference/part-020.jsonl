@@ -1,1 +1,2 @@
 {"index": "161221100-161221199", "entries": [{"id": 161221135, "hex_id": "0x99c0a0f", "name": "Plume Testnet (Legacy)", "short_name": "plume-testnet-legacy", "symbol": "ETH", "decimals": 18, "status": "deprecated"}]}
+{"index": "168587700-168587799", "entries": [{"id": 168587773, "hex_id": "0xa0c71fd", "name": "Blast Sepolia Testnet", "short_name": "blastsepolia", "symbol": "ETH", "decimals": 18, "status": "unspecified"}]}
