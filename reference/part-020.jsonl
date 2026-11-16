@@ -36,3 +36,4 @@
 {"index": "1122334400-1122334499", "entries": [{"id": 1122334455, "hex_id": "0x42e576f7", "name": "IPOS Network", "short_name": "ipos", "symbol": "IPOS", "decimals": 18, "status": "unspecified"}]}
 {"index": "1146703400-1146703499", "entries": [{"id": 1146703430, "hex_id": "0x44594e46", "name": "CyberdeckNet", "short_name": "cyb", "symbol": "CYB", "decimals": 18, "status": "active"}]}
 {"index": "1187947900-1187947999", "entries": [{"id": 1187947933, "hex_id": "0x46cea59d", "name": "SKALE Base", "short_name": "skale-base", "symbol": "CREDIT", "decimals": 18, "status": "unspecified"}]}
+{"index": "1213549900-1213549999", "entries": [{"id": 1213549903, "hex_id": "0x48554d4f", "name": "Mirasmanda", "short_name": "mirasmanda", "symbol": "GAS", "decimals": 18, "status": "unspecified"}]}
