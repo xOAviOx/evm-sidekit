@@ -11,3 +11,7 @@ class TestChainId(unittest.TestCase):
     def test_caip(self):
         result = chain_id.caip(1)
         self.assertEqual(result, "eip155:1")
+
+    def test_legacy(self):
+        result = chain_id.legacy(1)
+        self.assertEqual(result, [37, 38])
