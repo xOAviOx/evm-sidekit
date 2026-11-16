@@ -6,3 +6,11 @@ def rpc(number):
     if not (type(number) is int and number > 0):
         raise ValueError("Expected type(number) is int and number>0")
     return hex(number)
+
+
+def caip(number):
+    """Format an eip155 namespace reference."""
+    rpc(number)
+    if not (len(str(number)) <= 32):
+        raise ValueError("Expected len(str(number))<=32")
+    return f"eip155:{number}"
