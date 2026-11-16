@@ -12,3 +12,4 @@
 {"index": "324705600-324705699", "entries": [{"id": 324705682, "hex_id": "0x135a9d92", "name": "SKALE Base Sepolia", "short_name": "skale-base-sepolia", "symbol": "CREDIT", "decimals": 18, "status": "unspecified"}]}
 {"index": "328527600-328527699", "entries": [{"id": 328527624, "hex_id": "0x1394ef08", "name": "Nal Sepolia Testnet", "short_name": "nalsep", "symbol": "ETH", "decimals": 18, "status": "unspecified"}]}
 {"index": "333000300-333000399", "entries": [{"id": 333000333, "hex_id": "0x13d92e8d", "name": "Meld", "short_name": "meld", "symbol": "gMELD", "decimals": 18, "status": "unspecified"}]}
+{"index": "344106900-344106999", "entries": [{"id": 344106930, "hex_id": "0x1482a7b2", "name": "Deprecated SKALE Calypso Hub Testnet", "short_name": "deprected-calypso-testnet", "symbol": "sFUEL", "decimals": 18, "status": "deprecated"}]}
