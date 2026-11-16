@@ -40,3 +40,4 @@
 {"index": "89346100-89346199", "entries": [{"id": 89346162, "hex_id": "0x5535072", "name": "Reya Cronos", "short_name": "reya-cronos", "symbol": "ETH", "decimals": 18, "status": "unspecified"}]}
 {"index": "91562000-91562099", "entries": [{"id": 91562037, "hex_id": "0x5752035", "name": "MST Testnet", "short_name": "mst-testnet", "symbol": "tMSTC", "decimals": 18, "status": "unspecified"}]}
 {"index": "94204200-94204299", "entries": [{"id": 94204209, "hex_id": "0x59d7131", "name": "Polygon Blackberry", "short_name": "polygon-blackberry", "symbol": "ETH", "decimals": 18, "status": "active"}]}
+{"index": "96969600-96969699", "entries": [{"id": 96969696, "hex_id": "0x5c7a3e0", "name": " Privix Chain Testnet", "short_name": "tpsc", "symbol": "PRIVIX", "decimals": 18, "status": "unspecified"}]}
