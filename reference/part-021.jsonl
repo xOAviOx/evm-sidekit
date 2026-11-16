@@ -43,3 +43,4 @@
 {"index": "88153591500-88153591599", "entries": [{"id": 88153591557, "hex_id": "0x14865d0f05", "name": "Arbitrum Blueberry", "short_name": "arb-blueberry", "symbol": "CGT", "decimals": 18, "status": "active"}]}
 {"index": "96737205100-96737205199", "entries": [{"id": 96737205180, "hex_id": "0x1685fc9bbc", "name": "ALDChain Testnet", "short_name": "ald", "symbol": "ALD", "decimals": 18, "status": "unspecified"}]}
 {"index": "107107114100-107107114199", "entries": [{"id": 107107114116, "hex_id": "0x18f014dc84", "name": "Kakarot Sepolia Deprecated", "short_name": "kkrt-sepolia-deprecated", "symbol": "ETH", "decimals": 18, "status": "unspecified"}]}
+{"index": "111222333400-111222333499", "entries": [{"id": 111222333444, "hex_id": "0x19e55e2004", "name": "Alphabet Mainnet", "short_name": "alphabet", "symbol": "ALT", "decimals": 18, "status": "unspecified"}]}
