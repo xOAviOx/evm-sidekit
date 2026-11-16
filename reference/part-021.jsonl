@@ -24,3 +24,4 @@
 {"index": "2030232700-2030232799", "entries": [{"id": 2030232745, "hex_id": "0x7902e4a9", "name": "Lumia Beam Testnet", "short_name": "lumia-beam-testnet", "symbol": "LUMIA", "decimals": 18, "status": "unspecified"}]}
 {"index": "2046399100-2046399199", "entries": [{"id": 2046399126, "hex_id": "0x79f99296", "name": "SKALE Europa Hub", "short_name": "europa", "symbol": "sFUEL", "decimals": 18, "status": "unspecified"}]}
 {"index": "2478899400-2478899499", "entries": [{"id": 2478899481, "hex_id": "0x93c10119", "name": "Accumulate Kermit", "short_name": "Kermit", "symbol": "ACME", "decimals": 18, "status": "unspecified"}]}
+{"index": "2494104900-2494104999", "entries": [{"id": 2494104990, "hex_id": "0x94a9059e", "name": "Tron Shasta", "short_name": "tron-shasta", "symbol": "TRX", "decimals": 6, "status": "unspecified"}]}
