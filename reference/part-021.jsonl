@@ -7,3 +7,4 @@
 {"index": "1517929500-1517929599", "entries": [{"id": 1517929550, "hex_id": "0x5a79c44e", "name": "Deprecated SKALE Titan Hub Testnet", "short_name": "deprecated-titan-testnet", "symbol": "sFUEL", "decimals": 18, "status": "deprecated"}]}
 {"index": "1523903200-1523903299", "entries": [{"id": 1523903251, "hex_id": "0x5ad4eb13", "name": "Haust Network Testnet", "short_name": "HaustTestnet", "symbol": "HAUST", "decimals": 18, "status": "deprecated"}]}
 {"index": "1564830800-1564830899", "entries": [{"id": 1564830818, "hex_id": "0x5d456c62", "name": "SKALE Calypso Hub", "short_name": "calypso-mainnet", "symbol": "sFUEL", "decimals": 18, "status": "unspecified"}]}
+{"index": "1570754600-1570754699", "entries": [{"id": 1570754601, "hex_id": "0x5d9fd029", "name": "Haust Testnet", "short_name": "hst-test", "symbol": "HAUST", "decimals": 18, "status": "deprecated"}]}
