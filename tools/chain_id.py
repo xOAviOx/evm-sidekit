@@ -14,3 +14,9 @@ def caip(number):
     if not (len(str(number)) <= 32):
         raise ValueError("Expected len(str(number))<=32")
     return f"eip155:{number}"
+
+
+def legacy(number):
+    """Compute the two EIP 155 legacy v values."""
+    rpc(number)
+    return [number * 2 + 35, number * 2 + 36]
