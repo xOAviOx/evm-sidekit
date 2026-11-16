@@ -25,3 +25,15 @@ python3 run.py chain_id caip 137
 ```json
 "eip155:137"
 ```
+
+## `legacy`
+
+Compute the two EIP 155 legacy v values.
+
+```sh
+python3 run.py chain_id legacy 137
+```
+
+```json
+[309, 310]
+```
