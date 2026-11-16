@@ -16,7 +16,7 @@ class ReferenceTests(unittest.TestCase):
 
     def test_queries(self):
         self.assertEqual(list(find("0x89")), list(find("137")))
-        self.assertEqual(list(find("137"))[0]["name"], "Polygon Mainnet")
-        self.assertEqual(list(find("1"))[0]["name"], "Ethereum Mainnet")
+        self.assertEqual(next(find("137"))["name"], "Polygon Mainnet")
+        self.assertEqual(next(find("1"))["name"], "Ethereum Mainnet")
         self.assertTrue(list(find("arbitrum one")))
         self.assertEqual(list(find("9999999999999999999999")), [])
