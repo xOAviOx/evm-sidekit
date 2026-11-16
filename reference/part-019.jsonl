@@ -36,3 +36,4 @@
 {"index": "82696700-82696799", "entries": [{"id": 82696765, "hex_id": "0x4edda3d", "name": "Recyclefarm Carbon Network Sepolia", "short_name": "recasep", "symbol": "ETH", "decimals": 18, "status": "unspecified"}]}
 {"index": "88558800-88558899", "entries": [{"id": 88558801, "hex_id": "0x5474cd1", "name": "Backstop Testnet", "short_name": "backstop-testnet", "symbol": "ZBS", "decimals": 18, "status": "unspecified"}]}
 {"index": "88888800-88888899", "entries": [{"id": 88888888, "hex_id": "0x54c5638", "name": "T.E.A.M Blockchain", "short_name": "team", "symbol": "$TEAM", "decimals": 18, "status": "unspecified"}]}
+{"index": "89127300-89127399", "entries": [{"id": 89127398, "hex_id": "0x54ff9e6", "name": "Krown Testnet", "short_name": "krown-testnet", "symbol": "KROWN", "decimals": 18, "status": "unspecified"}]}
