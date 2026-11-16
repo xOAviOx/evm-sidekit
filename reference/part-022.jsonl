@@ -3,3 +3,4 @@
 {"index": "383414847800-383414847899", "entries": [{"id": 383414847825, "hex_id": "0x59454e4951", "name": "Zeniq", "short_name": "zeniq", "symbol": "ZENIQ", "decimals": 18, "status": "unspecified"}]}
 {"index": "666301171900-666301171999", "entries": [{"id": 666301171999, "hex_id": "0x9b22a5091f", "name": "PDC Mainnet", "short_name": "ipdc", "symbol": "PDC", "decimals": 18, "status": "unspecified"}]}
 {"index": "666301179900-666301179999", "entries": [{"id": 666301179999, "hex_id": "0x9b22a5285f", "name": "SmartPay Mobile Money", "short_name": "SmartPay", "symbol": "SMM", "decimals": 18, "status": "unspecified"}]}
+{"index": "6022140761000-6022140761099", "entries": [{"id": 6022140761023, "hex_id": "0x57a238f93bf", "name": "Molereum Network", "short_name": "mole", "symbol": "MOLE", "decimals": 18, "status": "unspecified"}]}
