@@ -27,3 +27,4 @@
 {"index": "2494104900-2494104999", "entries": [{"id": 2494104990, "hex_id": "0x94a9059e", "name": "Tron Shasta", "short_name": "tron-shasta", "symbol": "TRX", "decimals": 6, "status": "unspecified"}]}
 {"index": "2863311500-2863311599", "entries": [{"id": 2863311531, "hex_id": "0xaaaaaaab", "name": "Ancient8 Testnet (deprecated)", "short_name": "a8old", "symbol": "ETH", "decimals": 18, "status": "deprecated"}]}
 {"index": "3078101000-3078101099", "entries": [{"id": 3078101055, "hex_id": "0xb778183f", "name": "GUT Network", "short_name": "gut", "symbol": "GUT", "decimals": 18, "status": "unspecified"}]}
+{"index": "3125659100-3125659199", "entries": [{"id": 3125659152, "hex_id": "0xba4dc610", "name": "Pirl", "short_name": "pirl", "symbol": "PIRL", "decimals": 18, "status": "unspecified"}]}
