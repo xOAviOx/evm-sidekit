@@ -37,3 +37,4 @@
 {"index": "11297108000-11297108099", "entries": [{"id": 11297108099, "hex_id": "0x2a15c3083", "name": "Palm Testnet", "short_name": "tpalm", "symbol": "PALM", "decimals": 18, "status": "unspecified"}]}
 {"index": "11297108100-11297108199", "entries": [{"id": 11297108109, "hex_id": "0x2a15c308d", "name": "Palm", "short_name": "palm", "symbol": "PALM", "decimals": 18, "status": "unspecified"}]}
 {"index": "28872323000-28872323099", "entries": [{"id": 28872323069, "hex_id": "0x6b8ecaffd", "name": "GitSwarm Test Network", "short_name": "GS-ETH", "symbol": "GS-ETH", "decimals": 18, "status": "incubating"}]}
+{"index": "37714555400-37714555499", "entries": [{"id": 37714555429, "hex_id": "0x8c7f67225", "name": "Xai Testnet v2", "short_name": "xaitestnet", "symbol": "sXAI", "decimals": 18, "status": "unspecified"}]}
