@@ -35,3 +35,4 @@
 {"index": "79479900-79479999", "entries": [{"id": 79479957, "hex_id": "0x4bcc495", "name": "SX Toronto Rollup", "short_name": "SXR-Testnet", "symbol": "SX", "decimals": 18, "status": "unspecified"}]}
 {"index": "82696700-82696799", "entries": [{"id": 82696765, "hex_id": "0x4edda3d", "name": "Recyclefarm Carbon Network Sepolia", "short_name": "recasep", "symbol": "ETH", "decimals": 18, "status": "unspecified"}]}
 {"index": "88558800-88558899", "entries": [{"id": 88558801, "hex_id": "0x5474cd1", "name": "Backstop Testnet", "short_name": "backstop-testnet", "symbol": "ZBS", "decimals": 18, "status": "unspecified"}]}
+{"index": "88888800-88888899", "entries": [{"id": 88888888, "hex_id": "0x54c5638", "name": "T.E.A.M Blockchain", "short_name": "team", "symbol": "$TEAM", "decimals": 18, "status": "unspecified"}]}
