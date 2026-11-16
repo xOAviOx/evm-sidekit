@@ -45,3 +45,4 @@
 {"index": "99415700-99415799", "entries": [{"id": 99415706, "hex_id": "0x5ecf69a", "name": "Joys Digital TestNet", "short_name": "TOYS", "symbol": "TOYS", "decimals": 18, "status": "unspecified"}]}
 {"index": "100000000-100000099", "entries": [{"id": 100000000, "hex_id": "0x5f5e100", "name": "Ethos", "short_name": "ETHOS", "symbol": "ETHOS", "decimals": 18, "status": "unspecified"}]}
 {"index": "100100100-100100199", "entries": [{"id": 100100101, "hex_id": "0x5f76805", "name": "Dexpace Devnet 01", "short_name": "dexpace-devnet-01", "symbol": "DEX", "decimals": 18, "status": "incubating"}]}
+{"index": "108160600-108160699", "entries": [{"id": 108160679, "hex_id": "0x67266a7", "name": "Oraichain Mainnet", "short_name": "Oraichain", "symbol": "ORAI", "decimals": 18, "status": "unspecified"}]}
