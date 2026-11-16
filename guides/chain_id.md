@@ -13,3 +13,15 @@ python3 run.py chain_id rpc 137
 ```json
 "0x89"
 ```
+
+## `caip`
+
+Format an eip155 namespace reference.
+
+```sh
+python3 run.py chain_id caip 137
+```
+
+```json
+"eip155:137"
+```
