@@ -32,3 +32,4 @@
 {"index": "3448148100-3448148199", "entries": [{"id": 3448148188, "hex_id": "0xcd8690dc", "name": "Tron Nile", "short_name": "tron-nile", "symbol": "TRX", "decimals": 6, "status": "unspecified"}]}
 {"index": "4216137000-4216137099", "entries": [{"id": 4216137055, "hex_id": "0xfb4d255f", "name": "OneLedger Testnet Frankenstein", "short_name": "frankenstein", "symbol": "OLT", "decimals": 18, "status": "unspecified"}]}
 {"index": "7078815900-7078815999", "entries": [{"id": 7078815900, "hex_id": "0x1a5ee289c", "name": "Mekong", "short_name": "mekong", "symbol": "ETH", "decimals": 18, "status": "incubating"}]}
+{"index": "7088110700-7088110799", "entries": [{"id": 7088110746, "hex_id": "0x1a67bfc9a", "name": "pectra-devnet-5", "short_name": "pectra5", "symbol": "ETH", "decimals": 18, "status": "incubating"}]}
