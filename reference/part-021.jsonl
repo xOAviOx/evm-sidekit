@@ -45,3 +45,4 @@
 {"index": "107107114100-107107114199", "entries": [{"id": 107107114116, "hex_id": "0x18f014dc84", "name": "Kakarot Sepolia Deprecated", "short_name": "kkrt-sepolia-deprecated", "symbol": "ETH", "decimals": 18, "status": "unspecified"}]}
 {"index": "111222333400-111222333499", "entries": [{"id": 111222333444, "hex_id": "0x19e55e2004", "name": "Alphabet Mainnet", "short_name": "alphabet", "symbol": "ALT", "decimals": 18, "status": "unspecified"}]}
 {"index": "111551119000-111551119099", "entries": [{"id": 111551119090, "hex_id": "0x19f8f6fef2", "name": "Thanos Sepolia", "short_name": "thanos-sepolia", "symbol": "TON", "decimals": 18, "status": "unspecified"}]}
+{"index": "123420000200-123420000299", "entries": [{"id": 123420000220, "hex_id": "0x1cbc67bfdc", "name": "Fluence Stage", "short_name": "fluence-stage", "symbol": "tFLT", "decimals": 18, "status": "unspecified"}]}
