@@ -64,5 +64,16 @@
         50
       ]
     }
+  },
+  "mainnet": {
+    "input": 1,
+    "output": {
+      "rpc": "0x1",
+      "caip": "eip155:1",
+      "legacy": [
+        37,
+        38
+      ]
+    }
   }
 }
