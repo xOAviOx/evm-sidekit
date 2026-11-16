@@ -7,3 +7,4 @@
 {"index": "16604737732100-16604737732199", "entries": [{"id": 16604737732183, "hex_id": "0xf1a177e7e57", "name": "Flame Testnet", "short_name": "flame-testnet", "symbol": "TIA", "decimals": 18, "status": "unspecified"}]}
 {"index": "123354377739500-123354377739599", "entries": [{"id": 123354377739506, "hex_id": "0x7030addddcf2", "name": "STRATO", "short_name": "strato", "symbol": "STRATO", "decimals": 18, "status": "unspecified"}]}
 {"index": "195049586845800-195049586845899", "entries": [{"id": 195049586845898, "hex_id": "0xb165855668ca", "name": "STRATO Helium Testnet", "short_name": "strato-testnet", "symbol": "STRATO", "decimals": 18, "status": "incubating"}]}
+{"index": "428962654539500-428962654539599", "entries": [{"id": 428962654539583, "hex_id": "0x18623a6a54f3f", "name": "Yominet", "short_name": "yomi", "symbol": "ETH", "decimals": 18, "status": "unspecified"}]}
