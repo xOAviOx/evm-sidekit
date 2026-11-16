@@ -42,3 +42,4 @@
 {"index": "94204200-94204299", "entries": [{"id": 94204209, "hex_id": "0x59d7131", "name": "Polygon Blackberry", "short_name": "polygon-blackberry", "symbol": "ETH", "decimals": 18, "status": "active"}]}
 {"index": "96969600-96969699", "entries": [{"id": 96969696, "hex_id": "0x5c7a3e0", "name": " Privix Chain Testnet", "short_name": "tpsc", "symbol": "PRIVIX", "decimals": 18, "status": "unspecified"}]}
 {"index": "97912000-97912099", "entries": [{"id": 97912060, "hex_id": "0x5d604fc", "name": "ChadChain", "short_name": "chad", "symbol": "CHAD", "decimals": 18, "status": "incubating"}]}
+{"index": "99415700-99415799", "entries": [{"id": 99415706, "hex_id": "0x5ecf69a", "name": "Joys Digital TestNet", "short_name": "TOYS", "symbol": "TOYS", "decimals": 18, "status": "unspecified"}]}
