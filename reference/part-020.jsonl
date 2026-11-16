@@ -24,3 +24,4 @@
 {"index": "666666600-666666699", "entries": [{"id": 666666666, "hex_id": "0x27bc86aa", "name": "Degen Chain", "short_name": "degen-chain", "symbol": "DEGEN", "decimals": 18, "status": "incubating"}]}
 {"index": "728126400-728126499", "entries": [{"id": 728126428, "hex_id": "0x2b6653dc", "name": "Tron Mainnet", "short_name": "tron", "symbol": "TRX", "decimals": 6, "status": "unspecified"}]}
 {"index": "737998400-737998499", "entries": [{"id": 737998412, "hex_id": "0x2bfcf64c", "name": "Tau Testnet", "short_name": "tau-testnet", "symbol": "TAU", "decimals": 18, "status": "unspecified"}]}
+{"index": "886229900-886229999", "entries": [{"id": 886229927, "hex_id": "0x34d2cba7", "name": "Memento Mainnet", "short_name": "memento", "symbol": "ETH", "decimals": 18, "status": "unspecified"}]}
