@@ -9,3 +9,4 @@
 {"index": "195049586845800-195049586845899", "entries": [{"id": 195049586845898, "hex_id": "0xb165855668ca", "name": "STRATO Helium Testnet", "short_name": "strato-testnet", "symbol": "STRATO", "decimals": 18, "status": "incubating"}]}
 {"index": "428962654539500-428962654539599", "entries": [{"id": 428962654539583, "hex_id": "0x18623a6a54f3f", "name": "Yominet", "short_name": "yomi", "symbol": "ETH", "decimals": 18, "status": "unspecified"}]}
 {"index": "868455272153000-868455272153099", "entries": [{"id": 868455272153094, "hex_id": "0x315db00000006", "name": "Godwoken Testnet (V1)", "short_name": "gw-testnet-v1-deprecated", "symbol": "CKB", "decimals": 8, "status": "deprecated"}]}
+{"index": "920637907288100-920637907288199", "entries": [{"id": 920637907288165, "hex_id": "0x34550b76e4065", "name": "Kakarot Starknet Sepolia", "short_name": "kkrt-starknet-sepolia", "symbol": "ETH", "decimals": 18, "status": "unspecified"}]}
