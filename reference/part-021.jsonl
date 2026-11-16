@@ -34,3 +34,4 @@
 {"index": "7078815900-7078815999", "entries": [{"id": 7078815900, "hex_id": "0x1a5ee289c", "name": "Mekong", "short_name": "mekong", "symbol": "ETH", "decimals": 18, "status": "incubating"}]}
 {"index": "7088110700-7088110799", "entries": [{"id": 7088110746, "hex_id": "0x1a67bfc9a", "name": "pectra-devnet-5", "short_name": "pectra5", "symbol": "ETH", "decimals": 18, "status": "incubating"}]}
 {"index": "8691942000-8691942099", "entries": [{"id": 8691942025, "hex_id": "0x206148289", "name": "ONFA Chain Testnet", "short_name": "onfatestnet", "symbol": "OFCT", "decimals": 18, "status": "unspecified"}]}
+{"index": "11297108000-11297108099", "entries": [{"id": 11297108099, "hex_id": "0x2a15c3083", "name": "Palm Testnet", "short_name": "tpalm", "symbol": "PALM", "decimals": 18, "status": "unspecified"}]}
