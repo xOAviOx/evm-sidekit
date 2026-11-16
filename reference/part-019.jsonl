@@ -47,3 +47,4 @@
 {"index": "100100100-100100199", "entries": [{"id": 100100101, "hex_id": "0x5f76805", "name": "Dexpace Devnet 01", "short_name": "dexpace-devnet-01", "symbol": "DEX", "decimals": 18, "status": "incubating"}]}
 {"index": "108160600-108160699", "entries": [{"id": 108160679, "hex_id": "0x67266a7", "name": "Oraichain Mainnet", "short_name": "Oraichain", "symbol": "ORAI", "decimals": 18, "status": "unspecified"}]}
 {"index": "111557500-111557599", "entries": [{"id": 111557560, "hex_id": "0x6a63bb8", "name": "Cyber Testnet", "short_name": "cysep", "symbol": "ETH", "decimals": 18, "status": "unspecified"}]}
+{"index": "123420100-123420199", "entries": [{"id": 123420111, "hex_id": "0x75b3dcf", "name": "OP Celestia Raspberry", "short_name": "opcelestia-raspberry", "symbol": "ETH", "decimals": 18, "status": "active"}]}
