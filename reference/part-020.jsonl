@@ -26,3 +26,4 @@
 {"index": "737998400-737998499", "entries": [{"id": 737998412, "hex_id": "0x2bfcf64c", "name": "Tau Testnet", "short_name": "tau-testnet", "symbol": "TAU", "decimals": 18, "status": "unspecified"}]}
 {"index": "886229900-886229999", "entries": [{"id": 886229927, "hex_id": "0x34d2cba7", "name": "Memento Mainnet", "short_name": "memento", "symbol": "ETH", "decimals": 18, "status": "unspecified"}]}
 {"index": "888888800-888888899", "entries": [{"id": 888888888, "hex_id": "0x34fb5e38", "name": "Ancient8", "short_name": "ancient8", "symbol": "ETH", "decimals": 18, "status": "unspecified"}]}
+{"index": "889910200-889910299", "entries": [{"id": 889910245, "hex_id": "0x350af3e5", "name": "PTCESCAN Testnet", "short_name": "PTCE", "symbol": "PTCE", "decimals": 18, "status": "unspecified"}, {"id": 889910246, "hex_id": "0x350af3e6", "name": "PTCESCAN Mainnet", "short_name": "POLYTECH", "symbol": "PTCE", "decimals": 18, "status": "unspecified"}]}
