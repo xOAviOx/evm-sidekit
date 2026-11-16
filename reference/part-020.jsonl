@@ -9,3 +9,4 @@
 {"index": "253368100-253368199", "entries": [{"id": 253368190, "hex_id": "0xf1a177e", "name": "Flame", "short_name": "flame", "symbol": "TIA", "decimals": 18, "status": "unspecified"}]}
 {"index": "278611300-278611399", "entries": [{"id": 278611351, "hex_id": "0x109b4597", "name": "Razor Skale Chain", "short_name": "razor", "symbol": "SFUEL", "decimals": 18, "status": "unspecified"}]}
 {"index": "311752600-311752699", "entries": [{"id": 311752642, "hex_id": "0x1294f7c2", "name": "OneLedger Mainnet", "short_name": "oneledger", "symbol": "OLT", "decimals": 18, "status": "unspecified"}]}
+{"index": "324705600-324705699", "entries": [{"id": 324705682, "hex_id": "0x135a9d92", "name": "SKALE Base Sepolia", "short_name": "skale-base-sepolia", "symbol": "CREDIT", "decimals": 18, "status": "unspecified"}]}
