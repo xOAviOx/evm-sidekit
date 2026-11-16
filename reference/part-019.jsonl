@@ -19,3 +19,4 @@
 {"index": "42424200-42424299", "entries": [{"id": 42424242, "hex_id": "0x28757b2", "name": "GenLayer Mainnet", "short_name": "genlayer", "symbol": "GEN", "decimals": 18, "status": "unspecified"}]}
 {"index": "43214900-43214999", "entries": [{"id": 43214913, "hex_id": "0x2936841", "name": "maistestsubnet", "short_name": "mais", "symbol": "MAI", "decimals": 18, "status": "unspecified"}]}
 {"index": "44477700-44477799", "entries": [{"id": 44477701, "hex_id": "0x2a6ad05", "name": "EnteleKRON Testnet", "short_name": "entelekron-testnet", "symbol": "tENK", "decimals": 18, "status": "incubating"}]}
+{"index": "50591800-50591899", "entries": [{"id": 50591822, "hex_id": "0x303f84e", "name": "Stavanger Public Testnet", "short_name": "stavanger", "symbol": "POL", "decimals": 18, "status": "unspecified"}]}
