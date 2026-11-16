@@ -34,3 +34,4 @@
 {"index": "1000000000-1000000099", "entries": [{"id": 1000000003, "hex_id": "0x3b9aca03", "name": "DeInfra Devnet3", "short_name": "deinfra-dev3", "symbol": "dSK", "decimals": 18, "status": "unspecified"}]}
 {"index": "1020352200-1020352299", "entries": [{"id": 1020352220, "hex_id": "0x3cd156dc", "name": "SKALE Titan Hub Testnet", "short_name": "titan-testnet", "symbol": "sFUEL", "decimals": 18, "status": "unspecified"}]}
 {"index": "1122334400-1122334499", "entries": [{"id": 1122334455, "hex_id": "0x42e576f7", "name": "IPOS Network", "short_name": "ipos", "symbol": "IPOS", "decimals": 18, "status": "unspecified"}]}
+{"index": "1146703400-1146703499", "entries": [{"id": 1146703430, "hex_id": "0x44594e46", "name": "CyberdeckNet", "short_name": "cyb", "symbol": "CYB", "decimals": 18, "status": "active"}]}
