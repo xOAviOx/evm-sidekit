@@ -16,3 +16,4 @@
 {"index": "37084600-37084699", "entries": [{"id": 37084624, "hex_id": "0x235ddd0", "name": "SKALE Nebula Hub Testnet", "short_name": "nebula-testnet", "symbol": "sFUEL", "decimals": 18, "status": "unspecified"}]}
 {"index": "39916800-39916899", "entries": [{"id": 39916801, "hex_id": "0x2611501", "name": "Kingdom Chain", "short_name": "kchain", "symbol": "KOZI", "decimals": 18, "status": "unspecified"}]}
 {"index": "42069000-42069099", "entries": [{"id": 42069000, "hex_id": "0x281ec08", "name": "BB84", "short_name": "bb84", "symbol": "ETH", "decimals": 18, "status": "unspecified"}]}
+{"index": "42424200-42424299", "entries": [{"id": 42424242, "hex_id": "0x28757b2", "name": "GenLayer Mainnet", "short_name": "genlayer", "symbol": "GEN", "decimals": 18, "status": "unspecified"}]}
