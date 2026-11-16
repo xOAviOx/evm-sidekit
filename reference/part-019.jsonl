@@ -31,3 +31,4 @@
 {"index": "68840100-68840199", "entries": [{"id": 68840142, "hex_id": "0x41a6ace", "name": "Frame Testnet", "short_name": "frametest", "symbol": "ETH", "decimals": 18, "status": "unspecified"}]}
 {"index": "76857700-76857799", "entries": [{"id": 76857769, "hex_id": "0x494c1a9", "name": "Lumera", "short_name": "lumera", "symbol": "LUME", "decimals": 18, "status": "unspecified"}]}
 {"index": "77777700-77777799", "entries": [{"id": 77777777, "hex_id": "0x4a2cb71", "name": "Cryptos Testnet Beta", "short_name": "cryptos-testnet-beta", "symbol": "CRPTOS", "decimals": 18, "status": "unspecified"}]}
+{"index": "77787700-77787799", "entries": [{"id": 77787778, "hex_id": "0x4a2f282", "name": "0xHash Testnet", "short_name": "HETH", "symbol": "HETH", "decimals": 18, "status": "unspecified"}]}
