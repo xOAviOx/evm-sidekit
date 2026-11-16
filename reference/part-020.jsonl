@@ -22,3 +22,4 @@
 {"index": "531050100-531050199", "entries": [{"id": 531050104, "hex_id": "0x1fa72e78", "name": "Sophon Testnet", "short_name": "sophon-testnet", "symbol": "SOPH", "decimals": 18, "status": "unspecified"}]}
 {"index": "661898400-661898499", "entries": [{"id": 661898459, "hex_id": "0x2773c4db", "name": "Smart Mainnet", "short_name": "smart", "symbol": "SMART", "decimals": 6, "status": "unspecified"}]}
 {"index": "666666600-666666699", "entries": [{"id": 666666666, "hex_id": "0x27bc86aa", "name": "Degen Chain", "short_name": "degen-chain", "symbol": "DEGEN", "decimals": 18, "status": "incubating"}]}
+{"index": "728126400-728126499", "entries": [{"id": 728126428, "hex_id": "0x2b6653dc", "name": "Tron Mainnet", "short_name": "tron", "symbol": "TRX", "decimals": 6, "status": "unspecified"}]}
