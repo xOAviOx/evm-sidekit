@@ -4,3 +4,4 @@
 {"index": "192837400-192837499", "entries": [{"id": 192837465, "hex_id": "0xb7e7759", "name": "Gather Mainnet Network", "short_name": "GTH", "symbol": "GTH", "decimals": 18, "status": "unspecified"}]}
 {"index": "203204200-203204299", "entries": [{"id": 203204205, "hex_id": "0xc1ca66d", "name": "MyRx PQC Mainnet", "short_name": "myrxpq", "symbol": "MRXPQ", "decimals": 18, "status": "unspecified"}]}
 {"index": "222000200-222000299", "entries": [{"id": 222000222, "hex_id": "0xd3b745e", "name": "Kanazawa", "short_name": "kanazawa", "symbol": "gMELD", "decimals": 18, "status": "unspecified"}]}
+{"index": "241320100-241320199", "entries": [{"id": 241320161, "hex_id": "0xe6240e1", "name": "XMTP Sepolia", "short_name": "xmtp-sepolia", "symbol": "USDC", "decimals": 18, "status": "incubating"}]}
