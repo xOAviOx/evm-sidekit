@@ -33,6 +33,32 @@ The [JSON fixtures](examples/) contain sample inputs and recorded outputs.
 The test suite replays these snapshots to catch changes in behavior. They
 supplement the independently specified unit tests.
 
+## Offline chain directory
+
+Look up a network by its decimal chain ID, hexadecimal RPC quantity or
+keywords. Numeric lookups are exact. Text searches match all query terms.
+
+```sh
+python3 reference.py 137
+python3 reference.py 0x89
+python3 reference.py arbitrum --limit 5
+```
+
+The directory uses a snapshot of 2,986 entries from
+[ethereum-lists/chains](https://github.com/ethereum-lists/chains)
+via [chainid.network](https://chainid.network/chains.json), retrieved on
+December 17, 2026. See the [MIT license](CHAINS-LICENSE).
+Each populated block of 100 IDs has a record. Only identification and
+currency fields are stored. An unspecified status means the source omitted
+it. Names and symbols can repeat and the snapshot includes inactive networks.
+
+
+The reference is an automated batch import. Each data commit adds one
+indexed record to the JSON Lines collection. Author dates were deliberately
+spread across earlier calendar dates for the profile graph. These dates
+do not represent separate work sessions. The committer timestamps record
+the actual import date.
+
 ## History
 
 This collection was generated with Codex on December 17, 2026. Earlier Git author
