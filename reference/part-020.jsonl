@@ -20,3 +20,4 @@
 {"index": "486217900-486217999", "entries": [{"id": 486217935, "hex_id": "0x1cfb18cf", "name": "Gather Devnet Network", "short_name": "dGTH", "symbol": "GTH", "decimals": 18, "status": "unspecified"}]}
 {"index": "503129900-503129999", "entries": [{"id": 503129905, "hex_id": "0x1dfd2731", "name": "Deprecated SKALE Nebula Hub Testnet", "short_name": "deprecated-nebula-testnet", "symbol": "sFUEL", "decimals": 18, "status": "deprecated"}]}
 {"index": "531050100-531050199", "entries": [{"id": 531050104, "hex_id": "0x1fa72e78", "name": "Sophon Testnet", "short_name": "sophon-testnet", "symbol": "SOPH", "decimals": 18, "status": "unspecified"}]}
+{"index": "661898400-661898499", "entries": [{"id": 661898459, "hex_id": "0x2773c4db", "name": "Smart Mainnet", "short_name": "smart", "symbol": "SMART", "decimals": 6, "status": "unspecified"}]}
