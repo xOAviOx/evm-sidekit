@@ -40,3 +40,4 @@
 {"index": "37714555400-37714555499", "entries": [{"id": 37714555429, "hex_id": "0x8c7f67225", "name": "Xai Testnet v2", "short_name": "xaitestnet", "symbol": "sXAI", "decimals": 18, "status": "unspecified"}]}
 {"index": "44474237200-44474237299", "entries": [{"id": 44474237230, "hex_id": "0xa5adf012e", "name": "Deriw Devnet", "short_name": "deriw-dev", "symbol": "Der", "decimals": 18, "status": "unspecified"}]}
 {"index": "60531373200-60531373299", "entries": [{"id": 60531373273, "hex_id": "0xe17f374d9", "name": "Latheon Testnet", "short_name": "lth-test", "symbol": "LTH", "decimals": 18, "status": "active"}]}
+{"index": "88153591500-88153591599", "entries": [{"id": 88153591557, "hex_id": "0x14865d0f05", "name": "Arbitrum Blueberry", "short_name": "arb-blueberry", "symbol": "CGT", "decimals": 18, "status": "active"}]}
