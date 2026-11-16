@@ -38,3 +38,4 @@
 {"index": "88888800-88888899", "entries": [{"id": 88888888, "hex_id": "0x54c5638", "name": "T.E.A.M Blockchain", "short_name": "team", "symbol": "$TEAM", "decimals": 18, "status": "unspecified"}]}
 {"index": "89127300-89127399", "entries": [{"id": 89127398, "hex_id": "0x54ff9e6", "name": "Krown Testnet", "short_name": "krown-testnet", "symbol": "KROWN", "decimals": 18, "status": "unspecified"}]}
 {"index": "89346100-89346199", "entries": [{"id": 89346162, "hex_id": "0x5535072", "name": "Reya Cronos", "short_name": "reya-cronos", "symbol": "ETH", "decimals": 18, "status": "unspecified"}]}
+{"index": "91562000-91562099", "entries": [{"id": 91562037, "hex_id": "0x5752035", "name": "MST Testnet", "short_name": "mst-testnet", "symbol": "tMSTC", "decimals": 18, "status": "unspecified"}]}
