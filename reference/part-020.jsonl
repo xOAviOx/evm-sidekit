@@ -40,3 +40,4 @@
 {"index": "1215655200-1215655299", "entries": [{"id": 1215655279, "hex_id": "0x48756d6f", "name": "Mirasmanda UAT Testnet", "short_name": "mirasmanda-uat", "symbol": "GAS", "decimals": 18, "status": "unspecified"}]}
 {"index": "1229800700-1229800799", "entries": [{"id": 1229800785, "hex_id": "0x494d4551", "name": "iTani Network Chain", "short_name": "itani", "symbol": "ITANI", "decimals": 18, "status": "unspecified"}]}
 {"index": "1262764300-1262764399", "entries": [{"id": 1262764370, "hex_id": "0x4b444152", "name": "KDAR Network", "short_name": "kdar", "symbol": "KDARG", "decimals": 18, "status": "unspecified"}]}
+{"index": "1273227400-1273227499", "entries": [{"id": 1273227453, "hex_id": "0x4be3e8bd", "name": "HUMAN Protocol", "short_name": "human-mainnet", "symbol": "sFUEL", "decimals": 18, "status": "unspecified"}]}
