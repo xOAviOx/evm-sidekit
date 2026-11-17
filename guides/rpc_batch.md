@@ -13,3 +13,15 @@ python3 run.py rpc_batch successes '[{"id":7,"result":"0x10"}]'
 ```json
 [[7, "0x10"]]
 ```
+
+## `failures`
+
+Collect error codes alongside request IDs.
+
+```sh
+python3 run.py rpc_batch failures '[{"id":7,"result":"0x10"}]'
+```
+
+```json
+[]
+```
