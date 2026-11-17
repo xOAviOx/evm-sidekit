@@ -15,3 +15,9 @@ class TestRpcBatch(unittest.TestCase):
             [{"id": 2, "error": {"code": -1}}, {"id": 1, "result": 0}]
         )
         self.assertEqual(result, [[2, -1]])
+
+    def test_duplicate_ids(self):
+        result = rpc_batch.duplicate_ids(
+            [{"id": 2, "error": {"code": -1}}, {"id": 1, "result": 0}]
+        )
+        self.assertEqual(result, [])
