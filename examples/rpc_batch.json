@@ -171,5 +171,13 @@
       ],
       "duplicate_ids": []
     }
+  },
+  "empty": {
+    "input": [],
+    "output": {
+      "successes": [],
+      "failures": [],
+      "duplicate_ids": []
+    }
   }
 }
