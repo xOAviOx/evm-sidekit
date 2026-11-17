@@ -25,3 +25,15 @@ python3 run.py rpc_batch failures '[{"id":7,"result":"0x10"}]'
 ```json
 []
 ```
+
+## `duplicate_ids`
+
+Find ambiguous response identifiers.
+
+```sh
+python3 run.py rpc_batch duplicate_ids '[{"id":7,"result":"0x10"}]'
+```
+
+```json
+[]
+```
