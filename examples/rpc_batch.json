@@ -179,5 +179,23 @@
       "failures": [],
       "duplicate_ids": []
     }
+  },
+  "null-result": {
+    "input": [
+      {
+        "id": 1,
+        "result": null
+      }
+    ],
+    "output": {
+      "successes": [
+        [
+          1,
+          null
+        ]
+      ],
+      "failures": [],
+      "duplicate_ids": []
+    }
   }
 }
