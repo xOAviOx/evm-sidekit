@@ -52,3 +52,4 @@ when the commits were created.
 | [collectibles](guides/collectibles.md) | Render ERC 1155 metadata identifiers |
 | [metadata](guides/metadata.md) | Audit NFT attribute arrays |
 | [chain_id](guides/chain_id.md) | Convert a positive EVM chain identifier |
+| [rpc_batch](guides/rpc_batch.md) | Inspect unordered JSON RPC batch responses |
